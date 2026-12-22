@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Success
+shader: ''
+parameters:
+  BaseColor:
+  - 0.07227185068231748
+  - 0.4286904966139066
+  - 0.14412847085805777
+  - 1
+  Roughness: 0.5
+  Metallic: 0

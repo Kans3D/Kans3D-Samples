@@ -1,0 +1,21 @@
+magic: KansMaterial
+version: 4
+name: CollisionPuffs
+shader: ''
+parameters:
+  BaseColor:
+  - 0.888
+  - 0.533
+  - 0.076
+  - 0.4
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor:
+  - 0.888
+  - 0.533
+  - 0.076
+  EmissiveIntensity: 0.8
+  VertexColorStrength: 1
+render:
+  alpha_mode: blend
+  double_sided: true

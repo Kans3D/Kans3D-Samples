@@ -1,0 +1,249 @@
+Version: 1
+ReferenceResolution:
+  - 1280
+  - 720
+ScaleMode: ScaleWithScreenSize
+Match: 0.5
+Widgets:
+  - ID: 1
+    Name: TitlePanel
+    Type: Panel
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+        - 0
+        - 0
+      AnchorsMax:
+        - 0
+        - 0
+      Pivot:
+        - 0
+        - 0
+      Position:
+        - 16
+        - 16
+      Size:
+        - 780
+        - 112
+      Offsets:
+        - 0
+        - 0
+        - 0
+        - 0
+      Rotation: 0
+      Scale:
+        - 1
+        - 1
+    SortOrder: 0
+    Properties:
+      BackgroundColor:
+        - 0
+        - 0
+        - 0
+        - 0.550000012
+    Children:
+      - ID: 2
+        Name: Title
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 16
+          Size:
+            - 748
+            - 36
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Font: 5600000000000001:0000000000000001
+          Text: Kans3D Physics Samples
+          Size: 28
+          Color:
+            - 1
+            - 1
+            - 1
+            - 1
+        Children:
+          []
+      - ID: 3
+        Name: Description
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 50
+          Size:
+            - 748
+            - 24
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Text: Press 1–8 to open a scene
+          Size: 16
+          Color:
+            - 0.815999985
+            - 0.815999985
+            - 0.815999985
+            - 1
+        Children:
+          []
+      - ID: 4
+        Name: Chinese
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 78
+          Size:
+            - 748
+            - 20
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Text: 按 1–8 打开场景
+          Size: 14
+          Color:
+            - 0.815999985
+            - 0.815999985
+            - 0.815999985
+            - 1
+          Language: zh-CN
+        Children:
+          []
+  - ID: 7
+    Name: SceneList
+    Type: Panel
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+        - 0
+        - 0
+      AnchorsMax:
+        - 0
+        - 0
+      Pivot:
+        - 0
+        - 0
+      Position:
+        - 16
+        - 500
+      Size:
+        - 330
+        - 204
+      Offsets:
+        - 0
+        - 0
+        - 0
+        - 0
+      Rotation: 0
+      Scale:
+        - 1
+        - 1
+    SortOrder: 0
+    Properties:
+      BackgroundColor:
+        - 0
+        - 0
+        - 0
+        - 0.550000012
+    Children:
+      - ID: 8
+        Name: Scenes
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 12
+          Size:
+            - 298
+            - 184
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Text: "1 RigidBodies\n2 Queries\n3 CharacterController\n4 Joints\n5 Ragdoll\n6 Vehicle\n7 Fields\n8 Hub"
+          Size: 16
+          Color:
+            - 0.815999985
+            - 0.815999985
+            - 0.815999985
+            - 1
+        Children:
+          []

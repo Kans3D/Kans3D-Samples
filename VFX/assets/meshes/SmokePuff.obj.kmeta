@@ -1,0 +1,11 @@
+version: 3
+source_id: 958e6886fe8917e7
+import:
+  importer: ""
+  settings:
+    animation.compression: optimal
+local_ids:
+  material:15:DefaultMaterial: 0000000000000001
+  mesh-object:9:SmokePuff: 0000000000000002
+  mesh:9:SmokePuff:material:15:DefaultMaterial: 0000000000000003
+  model:root: 0000000000000004

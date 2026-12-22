@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <NuGetAudit>false</NuGetAudit>
+    <IsAotCompatible>true</IsAotCompatible>
+    <AssemblyName>GameScripts</AssemblyName>
+    <KansScriptCoreDir Condition="'$(KansScriptCoreDir)' == ''">../../../Kans3D-Vulkan/build/linux-gcc/KansScriptCore/Debug</KansScriptCoreDir>
+    <KansScriptCoreDir Condition="$([MSBuild]::IsOSPlatform('Windows')) and '$(KansScriptCoreDir)' == '../../../Kans3D-Vulkan/build/linux-gcc/KansScriptCore/Debug'">../../../Kans3D-Vulkan/build/windows-msvc/KansEditor/Debug/Resources/Scripts</KansScriptCoreDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ScriptCore"><HintPath>$(KansScriptCoreDir)/ScriptCore.dll</HintPath><Private>false</Private></Reference>
+    <Analyzer Include="$(KansScriptCoreDir)/KansScriptCore.Generators.dll" />
+  </ItemGroup>
+</Project>

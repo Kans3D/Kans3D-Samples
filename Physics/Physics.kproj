@@ -1,0 +1,93 @@
+PhysicsSettings:
+  Gravity:
+  - 0
+  - -9.81000042
+  - 0
+  FixedTimeStep: 0.016666666666666666
+  MaxSubStepsPerFrame: 8
+  SolverPositionIterations: 4
+  SolverVelocityIterations: 1
+  BounceThreshold: 2
+  SleepThreshold: 0.00499999989
+  WorkerThreads: 0
+  LayerNames:
+  - Default
+  - FallingBalls
+  - Layer 2
+  - Layer 3
+  - Layer 4
+  - Layer 5
+  - Layer 6
+  - Layer 7
+  - Layer 8
+  - Layer 9
+  - Layer 10
+  - Layer 11
+  - Layer 12
+  - Layer 13
+  - Layer 14
+  - Layer 15
+  - Layer 16
+  - Layer 17
+  - Layer 18
+  - Layer 19
+  - Layer 20
+  - Layer 21
+  - Layer 22
+  - Layer 23
+  - Layer 24
+  - Layer 25
+  - Layer 26
+  - Layer 27
+  - Layer 28
+  - Layer 29
+  - Layer 30
+  - Suspended
+  CollisionMatrix:
+  - 2147483647
+  - 2147483645
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 2147483647
+  - 0
+  DebugDraw: 0
+  DefaultMaterial:
+    StaticFriction: 0.600000024
+    DynamicFriction: 0.600000024
+    Restitution: 0
+    FrictionCombine: 0
+    RestitutionCombine: 0
+  QueriesHitTriggers: false
+  EnableKinematicPairs: false
+  MaxContactsPerPair: 16
+Name: Physics
+FormatVersion: 1
+StartupScene: assets/scenes/Hub.kans
+AssetDirectory: assets
+CacheDirectory: Cache

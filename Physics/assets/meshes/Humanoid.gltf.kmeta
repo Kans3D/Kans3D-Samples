@@ -1,0 +1,17 @@
+version: 3
+source_id: 027a38567cd76913
+import:
+  importer: ""
+  settings:
+    animation.compression: optimal
+local_ids:
+  "material:0:": 0000000000000001
+  material:11:LimbsOrange: 0000000000000006
+  material:9:TorsoBlue: 0000000000000007
+  mesh-object:11:meshes[0]-0: 0000000000000008
+  mesh-object:9:meshes[0]: 0000000000000002
+  mesh:11:meshes[0]-0:material:9:TorsoBlue: 0000000000000009
+  mesh:11:meshes[0]-1:material:11:LimbsOrange: 000000000000000a
+  "mesh:9:meshes[0]:material:0:": 0000000000000003
+  model:root: 0000000000000004
+  skeleton:root: 0000000000000005

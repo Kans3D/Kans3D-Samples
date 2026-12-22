@@ -1,0 +1,8 @@
+version: 3
+source_id: 650000000000000f
+import:
+  importer: ""
+  settings:
+    {}
+local_ids:
+  vfxmodule:root: 0000000000000001

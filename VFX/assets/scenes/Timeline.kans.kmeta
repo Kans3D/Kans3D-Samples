@@ -1,0 +1,8 @@
+version: 3
+source_id: 6200000000000007
+import:
+  importer: ""
+  settings:
+    {}
+local_ids:
+  scene:root: 0000000000000001

@@ -1,0 +1,170 @@
+Version: 1
+ReferenceResolution:
+  - 1280
+  - 720
+ScaleMode: ScaleWithScreenSize
+Match: 0.5
+Widgets:
+  - ID: 1
+    Name: TitlePanel
+    Type: Panel
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+        - 0
+        - 0
+      AnchorsMax:
+        - 0
+        - 0
+      Pivot:
+        - 0
+        - 0
+      Position:
+        - 16
+        - 16
+      Size:
+        - 780
+        - 112
+      Offsets:
+        - 0
+        - 0
+        - 0
+        - 0
+      Rotation: 0
+      Scale:
+        - 1
+        - 1
+    SortOrder: 0
+    Properties:
+      BackgroundColor:
+        - 0
+        - 0
+        - 0
+        - 0.550000012
+    Children:
+      - ID: 2
+        Name: Title
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 16
+          Size:
+            - 748
+            - 36
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Font: 5600000000000001:0000000000000001
+          Text: Wind & Force Fields
+          Size: 28
+          Color:
+            - 1
+            - 1
+            - 1
+            - 1
+        Children:
+          []
+      - ID: 3
+        Name: Description
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 50
+          Size:
+            - 748
+            - 24
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Text: WindZone · Radial / Vortex ForceField
+          Size: 16
+          Color:
+            - 0.815999985
+            - 0.815999985
+            - 0.815999985
+            - 1
+        Children:
+          []
+      - ID: 4
+        Name: Chinese
+        Type: Text
+        Visible: true
+        Enabled: true
+        Rect:
+          AnchorsMin:
+            - 0
+            - 0
+          AnchorsMax:
+            - 0
+            - 0
+          Pivot:
+            - 0
+            - 0
+          Position:
+            - 16
+            - 78
+          Size:
+            - 748
+            - 20
+          Offsets:
+            - 0
+            - 0
+            - 0
+            - 0
+          Rotation: 0
+          Scale:
+            - 1
+            - 1
+        SortOrder: 0
+        Properties:
+          Text: 风区与径向、涡旋力场
+          Size: 14
+          Color:
+            - 0.815999985
+            - 0.815999985
+            - 0.815999985
+            - 1
+          Language: zh-CN
+        Children:
+          []

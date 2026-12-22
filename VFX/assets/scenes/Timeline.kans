@@ -1,0 +1,758 @@
+Version: 1
+Scene: Timeline
+PostProcess:
+  Exposure: 1
+  Bloom:
+    Enabled: true
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.600000024
+    Scatter: 0.699999988
+    Tint:
+      - 1
+      - 1
+      - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ""
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Map: assets/textures/overcast_soil_puresky_4k.hdr
+  DiffuseIntensity: 0.300000012
+  SpecularIntensity: 0.300000012
+  ShowSkybox: false
+  BackgroundColor:
+    - 0.023
+    - 0.023
+    - 0.023
+Entities:
+  - Entity: 100
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Position:
+        - 0
+        - -0.100000001
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 0.100000001
+          - 20
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwc3MzD0AAKDBAACgQc3MzD0AAKDBAACgQc3MzD0AAKBBAACgwc3MzD0AAKBB
+      FaceSizes: BAAAAA==
+      Indices: AwAAAAIAAAABAAAAAAAAAA==
+      Shape: {Type: Plane, Size: [40, 0.200000003, 40], Width: 40, Depth: 40, Height: 0.200000003, Radius: 20, Segments: 24}
+      Materials: [5300000000000001:0000000000000001]
+  - Entity: 101
+    TagComponent:
+      Tag: Backdrop
+    TransformComponent:
+      Position:
+        - 0
+        - 6
+        - -14
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 6
+          - 0.0500000007
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwQAAwMDNzEy9AACgwQAAwEDNzEy9AACgwQAAwEDNzEw9AACgwQAAwMDNzEw9AACgQQAAwMDNzEy9AACgQQAAwEDNzEy9AACgQQAAwEDNzEw9AACgQQAAwMDNzEw9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [40, 12, 0.100000001], Width: 40, Depth: 0.100000001, Height: 12, Radius: 20, Segments: 24}
+      Materials: [5300000000000004:0000000000000001]
+  - Entity: 102
+    TagComponent:
+      Tag: Main Camera
+    TransformComponent:
+      Position:
+        - 0
+        - 3
+        - 9
+      Rotation:
+        - -0.090659894
+        - -0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    CameraComponent:
+      ProjectionType: 0
+      PerspectiveFOV: 50
+      PerspectiveNearClip: 0.100000001
+      PerspectiveFarClip: 300
+      OrthographicSize: 10
+      OrthographicNearClip: -1
+      OrthographicFarClip: 1
+      AspectRatio: 1
+      Primary: true
+      FixedAspectRatio: false
+  - Entity: 103
+    TagComponent:
+      Tag: Sun
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - -0.87266463
+        - 0.610865235
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    DirLightComponent:
+      Direction:
+        - -0.368687749
+        - -0.766044378
+        - -0.526540816
+      Diffuse_Intensity:
+        - 0.5
+        - 0.478431374
+        - 0.449019611
+      Specular_Intensity:
+        - 0.5
+        - 0.478431374
+        - 0.449019611
+      Ambient_Intensity:
+        - 0
+        - 0
+        - 0
+      Shadows:
+        Enabled: true
+        Resolution: 2048
+        ConstantBias: 1.25
+        SlopeBias: 1.75
+        NormalOffset: 0.0199999996
+        Filter: 2
+        AngularRadius: 0.5
+        SourceRadius: 0.0500000007
+        Cascades: 4
+        Lambda: 0.75
+        MaxDistance: 80
+        Blend: 0.100000001
+  - Entity: 90
+    TagComponent:
+      Tag: Overlay
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    UIScreenComponent:
+      UI: 5400000000000007:0000000000000001
+      SortOrder: 0
+      Visible: true
+  - Entity: 104
+    TagComponent:
+      Tag: Pedestal Sparks
+    TransformComponent:
+      Position:
+        - -3.5
+        - 0.075000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: AACAP5qZmb0AAAAAvhR7P5qZmb3CxUc+XoNsP5qZmb0V78M+MdtUP5qZmb3aOQ4/8wQ1P5qZmb3zBDU/2jkOP5qZmb0x21Q/Fe/DPpqZmb1eg2w/wsVHPpqZmb2+FHs/MjGNJJqZmb0AAIA/wsVHvpqZmb2+FHs/Fe/DvpqZmb1eg2w/2jkOv5qZmb0x21Q/8wQ1v5qZmb3zBDU/MdtUv5qZmb3aOQ4/XoNsv5qZmb0V78M+vhR7v5qZmb3CxUc+AACAv5qZmb0yMQ0lvhR7v5qZmb3CxUe+XoNsv5qZmb0V78O+MdtUv5qZmb3aOQ6/8wQ1v5qZmb3zBDW/2jkOv5qZmb0x21S/Fe/DvpqZmb1eg2y/wsVHvpqZmb2+FHu/yslTpZqZmb0AAIC/wsVHPpqZmb2+FHu/Fe/DPpqZmb1eg2y/2jkOP5qZmb0x21S/8wQ1P5qZmb3zBDW/MdtUP5qZmb3aOQ6/XoNsP5qZmb0V78O+vhR7P5qZmb3CxUe+AACAP5qZmT0AAAAAvhR7P5qZmT3CxUc+XoNsP5qZmT0V78M+MdtUP5qZmT3aOQ4/8wQ1P5qZmT3zBDU/2jkOP5qZmT0x21Q/Fe/DPpqZmT1eg2w/wsVHPpqZmT2+FHs/MjGNJJqZmT0AAIA/wsVHvpqZmT2+FHs/Fe/DvpqZmT1eg2w/2jkOv5qZmT0x21Q/8wQ1v5qZmT3zBDU/MdtUv5qZmT3aOQ4/XoNsv5qZmT0V78M+vhR7v5qZmT3CxUc+AACAv5qZmT0yMQ0lvhR7v5qZmT3CxUe+XoNsv5qZmT0V78O+MdtUv5qZmT3aOQ6/8wQ1v5qZmT3zBDW/2jkOv5qZmT0x21S/Fe/DvpqZmT1eg2y/wsVHvpqZmT2+FHu/yslTpZqZmT0AAIC/wsVHPpqZmT2+FHu/Fe/DPpqZmT1eg2y/2jkOP5qZmT0x21S/8wQ1P5qZmT3zBDW/MdtUP5qZmT3aOQ6/XoNsP5qZmT0V78O+vhR7P5qZmT3CxUe+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [2, 0.150000006, 2], Width: 2, Depth: 2, Height: 0.150000006, Radius: 1, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 105
+    TagComponent:
+      Tag: Label Sparks
+    TransformComponent:
+      Position:
+        - -3.5
+        - 3.70000005
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Sparks
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 106
+    TagComponent:
+      Tag: Sparks
+    TransformComponent:
+      Position:
+        - -3.5
+        - 0.200000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ParticleSystemComponent:
+      FieldLayer: 0
+      CollisionMask: 4294967295
+      System: 6400000000000028:0000000000000001
+      AutoActivate: false
+      PreviewInEditMode: true
+      Loop: false
+      Prewarm: false
+      RandomSeed: false
+      SeedOverride: 17
+      UserParameters:
+        {}
+      TimeScale: 1
+  - Entity: 107
+    TagComponent:
+      Tag: Pedestal Burst
+    TransformComponent:
+      Position:
+        - 0
+        - 0.075000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: AACAP5qZmb0AAAAAvhR7P5qZmb3CxUc+XoNsP5qZmb0V78M+MdtUP5qZmb3aOQ4/8wQ1P5qZmb3zBDU/2jkOP5qZmb0x21Q/Fe/DPpqZmb1eg2w/wsVHPpqZmb2+FHs/MjGNJJqZmb0AAIA/wsVHvpqZmb2+FHs/Fe/DvpqZmb1eg2w/2jkOv5qZmb0x21Q/8wQ1v5qZmb3zBDU/MdtUv5qZmb3aOQ4/XoNsv5qZmb0V78M+vhR7v5qZmb3CxUc+AACAv5qZmb0yMQ0lvhR7v5qZmb3CxUe+XoNsv5qZmb0V78O+MdtUv5qZmb3aOQ6/8wQ1v5qZmb3zBDW/2jkOv5qZmb0x21S/Fe/DvpqZmb1eg2y/wsVHvpqZmb2+FHu/yslTpZqZmb0AAIC/wsVHPpqZmb2+FHu/Fe/DPpqZmb1eg2y/2jkOP5qZmb0x21S/8wQ1P5qZmb3zBDW/MdtUP5qZmb3aOQ6/XoNsP5qZmb0V78O+vhR7P5qZmb3CxUe+AACAP5qZmT0AAAAAvhR7P5qZmT3CxUc+XoNsP5qZmT0V78M+MdtUP5qZmT3aOQ4/8wQ1P5qZmT3zBDU/2jkOP5qZmT0x21Q/Fe/DPpqZmT1eg2w/wsVHPpqZmT2+FHs/MjGNJJqZmT0AAIA/wsVHvpqZmT2+FHs/Fe/DvpqZmT1eg2w/2jkOv5qZmT0x21Q/8wQ1v5qZmT3zBDU/MdtUv5qZmT3aOQ4/XoNsv5qZmT0V78M+vhR7v5qZmT3CxUc+AACAv5qZmT0yMQ0lvhR7v5qZmT3CxUe+XoNsv5qZmT0V78O+MdtUv5qZmT3aOQ6/8wQ1v5qZmT3zBDW/2jkOv5qZmT0x21S/Fe/DvpqZmT1eg2y/wsVHvpqZmT2+FHu/yslTpZqZmT0AAIC/wsVHPpqZmT2+FHu/Fe/DPpqZmT1eg2y/2jkOP5qZmT0x21S/8wQ1P5qZmT3zBDW/MdtUP5qZmT3aOQ6/XoNsP5qZmT0V78O+vhR7P5qZmT3CxUe+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [2, 0.150000006, 2], Width: 2, Depth: 2, Height: 0.150000006, Radius: 1, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 108
+    TagComponent:
+      Tag: Label Burst
+    TransformComponent:
+      Position:
+        - 0
+        - 3.70000005
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Burst
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 109
+    TagComponent:
+      Tag: Burst
+    TransformComponent:
+      Position:
+        - 0
+        - 0.200000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ParticleSystemComponent:
+      FieldLayer: 0
+      CollisionMask: 4294967295
+      System: 640000000000002a:0000000000000001
+      AutoActivate: false
+      PreviewInEditMode: true
+      Loop: false
+      Prewarm: false
+      RandomSeed: false
+      SeedOverride: 17
+      UserParameters:
+        {}
+      TimeScale: 1
+  - Entity: 110
+    TagComponent:
+      Tag: Pedestal Smoke
+    TransformComponent:
+      Position:
+        - 3.5
+        - 0.075000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: AACAP5qZmb0AAAAAvhR7P5qZmb3CxUc+XoNsP5qZmb0V78M+MdtUP5qZmb3aOQ4/8wQ1P5qZmb3zBDU/2jkOP5qZmb0x21Q/Fe/DPpqZmb1eg2w/wsVHPpqZmb2+FHs/MjGNJJqZmb0AAIA/wsVHvpqZmb2+FHs/Fe/DvpqZmb1eg2w/2jkOv5qZmb0x21Q/8wQ1v5qZmb3zBDU/MdtUv5qZmb3aOQ4/XoNsv5qZmb0V78M+vhR7v5qZmb3CxUc+AACAv5qZmb0yMQ0lvhR7v5qZmb3CxUe+XoNsv5qZmb0V78O+MdtUv5qZmb3aOQ6/8wQ1v5qZmb3zBDW/2jkOv5qZmb0x21S/Fe/DvpqZmb1eg2y/wsVHvpqZmb2+FHu/yslTpZqZmb0AAIC/wsVHPpqZmb2+FHu/Fe/DPpqZmb1eg2y/2jkOP5qZmb0x21S/8wQ1P5qZmb3zBDW/MdtUP5qZmb3aOQ6/XoNsP5qZmb0V78O+vhR7P5qZmb3CxUe+AACAP5qZmT0AAAAAvhR7P5qZmT3CxUc+XoNsP5qZmT0V78M+MdtUP5qZmT3aOQ4/8wQ1P5qZmT3zBDU/2jkOP5qZmT0x21Q/Fe/DPpqZmT1eg2w/wsVHPpqZmT2+FHs/MjGNJJqZmT0AAIA/wsVHvpqZmT2+FHs/Fe/DvpqZmT1eg2w/2jkOv5qZmT0x21Q/8wQ1v5qZmT3zBDU/MdtUv5qZmT3aOQ4/XoNsv5qZmT0V78M+vhR7v5qZmT3CxUc+AACAv5qZmT0yMQ0lvhR7v5qZmT3CxUe+XoNsv5qZmT0V78O+MdtUv5qZmT3aOQ6/8wQ1v5qZmT3zBDW/2jkOv5qZmT0x21S/Fe/DvpqZmT1eg2y/wsVHvpqZmT2+FHu/yslTpZqZmT0AAIC/wsVHPpqZmT2+FHu/Fe/DPpqZmT1eg2y/2jkOP5qZmT0x21S/8wQ1P5qZmT3zBDW/MdtUP5qZmT3aOQ6/XoNsP5qZmT0V78O+vhR7P5qZmT3CxUe+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [2, 0.150000006, 2], Width: 2, Depth: 2, Height: 0.150000006, Radius: 1, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 111
+    TagComponent:
+      Tag: Label Smoke
+    TransformComponent:
+      Position:
+        - 3.5
+        - 3.70000005
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Smoke
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 112
+    TagComponent:
+      Tag: Smoke
+    TransformComponent:
+      Position:
+        - 3.5
+        - 0.200000003
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ParticleSystemComponent:
+      FieldLayer: 0
+      CollisionMask: 4294967295
+      System: 640000000000002c:0000000000000001
+      AutoActivate: false
+      PreviewInEditMode: true
+      Loop: false
+      Prewarm: false
+      RandomSeed: false
+      SeedOverride: 17
+      UserParameters:
+        {}
+      TimeScale: 1
+  - Entity: 113
+    TagComponent:
+      Tag: Director
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TimelinePlayerComponent:
+      Timeline: 6800000000000001:0000000000000001
+      PlayOnStart: true
+      Loop: true
+      Speed: 1
+      WrapMode: Hold
+      Bindings:
+        Burst: 109
+        Camera: 102
+        Smoke: 112
+        Sparks: 106
+    ScriptComponent:
+      ClassName: Sample.TimelineControls
+  - Entity: 999
+    TagComponent:
+      Tag: Scene Navigator
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ScriptComponent:
+      ClassName: Sample.NavTimeline

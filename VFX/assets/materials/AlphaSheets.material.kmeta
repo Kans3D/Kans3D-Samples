@@ -1,0 +1,7 @@
+version: 3
+source_id: 530000000000000e
+local_ids:
+  material:root: 1
+import:
+  importer: ''
+  settings: {}

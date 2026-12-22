@@ -1,0 +1,11 @@
+version: 3
+source_id: 98ede1b2d2f81dfb
+import:
+  importer: ""
+  settings:
+    animation.compression: optimal
+local_ids:
+  material:15:DefaultMaterial: 0000000000000001
+  mesh-object:6:Debris: 0000000000000002
+  mesh:6:Debris:material:15:DefaultMaterial: 0000000000000003
+  model:root: 0000000000000004

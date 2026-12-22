@@ -1,0 +1,250 @@
+version: 1
+scenes:
+- scene: Hub.kans
+  steps: 180
+  checks:
+  - entity: Icon RigidBodies
+    kind: position
+    min:
+    - -7
+    - 0.79
+    - -4
+    max:
+    - -6.8
+    - 0.81
+    - -3.7
+  - entity: Icon RigidBodies
+    kind: script_field
+    field: Degrees
+    value: 60
+    tolerance: 0.01
+- scene: RigidBodies.kans
+  steps: 600
+  checks:
+  - entity: PyramidTop
+    kind: above
+    y: 2
+    step: 54
+  - entity: Dropped Sphere 0
+    kind: position
+    min:
+    - -4.61
+    - 5.99
+    - -2.01
+    max:
+    - -4.59
+    - 6.01
+    - -1.99
+    step: 54
+  - entity: IceBox
+    kind: moved
+    distance: 3
+    step: 180
+  - entity: IceBox
+    kind: above
+    y: 0.25
+    step: 180
+  - entity: RubberBox
+    kind: position
+    min:
+    - 2.5
+    - 2.6
+    - -4.2
+    max:
+    - 3.5
+    - 3.6
+    - -3
+  - entity: BouncyBox
+    kind: script_field
+    field: Bounces
+    min: 3
+  - entity: PyramidTop
+    kind: script_field
+    field: Sleeping
+    value: 1
+- scene: Queries.kans
+  steps: 240
+  checks:
+  - entity: Emitter
+    kind: script_field
+    field: QueryFrames
+    value: 240
+  - entity: Emitter
+    kind: script_field
+    field: RayHits
+    min: 1
+  - entity: Emitter
+    kind: script_field
+    field: SphereHits
+    min: 1
+  - entity: Trigger
+    kind: script_field
+    field: EnterCount
+    value: 3
+  - entity: Trigger
+    kind: script_field
+    field: ExitCount
+    value: 3
+  - entity: Ball 0
+    kind: position
+    min:
+    - -4.1
+    - 0.29
+    - 1.9
+    max:
+    - -3.9
+    - 0.5
+    - 2.1
+- scene: CharacterController.kans
+  steps: 4200
+  checks:
+  - entity: Character
+    kind: script_field
+    field: Reached20
+    value: 1
+  - entity: Character
+    kind: script_field
+    field: Reached40
+    value: 1
+  - entity: Character
+    kind: script_field
+    field: Blocked55
+    value: 1
+  - entity: Character
+    kind: script_field
+    field: SmallSteps
+    value: 1
+  - entity: Character
+    kind: script_field
+    field: HighStepsBlocked
+    value: 1
+  - entity: Character
+    kind: script_field
+    field: Pushed
+    value: 1
+  - entity: Pushable Box
+    kind: position
+    min:
+    - 1.8
+    - 0.49
+    - 2.8
+    max:
+    - 2.2
+    - 0.6
+    - 3.2
+- scene: Joints.kans
+  steps: 180
+  checks:
+  - entity: Chain Joint 0
+    kind: joint
+    broken: false
+  - entity: Door Hinge
+    kind: joint
+    broken: false
+  - entity: BridgeBreak
+    kind: joint
+    broken: false
+    step: 54
+  - entity: BridgeBreak
+    kind: joint
+    broken: true
+  - entity: Distance
+    kind: joint
+    broken: false
+  - entity: Chain Ball
+    kind: moved
+    distance: 0.1
+  - entity: Door
+    kind: moved
+    distance: 0.1
+  - entity: Pendulum
+    kind: script_field
+    field: RopeLength
+    value: 3
+    tolerance: 0.05
+- scene: Ragdoll.kans
+  steps: 180
+  checks:
+  - entity: Ragdoll
+    kind: script_field
+    field: Released
+    value: 1
+  - entity: Ragdoll
+    kind: moved
+    distance: 1
+  - entity: Ragdoll
+    kind: position
+    min:
+    - -1
+    - 4.6
+    - -4.1
+    max:
+    - 1
+    - 4.7
+    - 5
+  - entity: Ragdoll
+    kind: script_field
+    field: PelvisY
+    min: 0.1
+    max: 2
+  - entity: Ragdoll
+    kind: script_field
+    field: PelvisZ
+    min: -3
+    max: 5
+- scene: Vehicle.kans
+  steps: 240
+  checks:
+  - entity: Car
+    kind: moved
+    distance: 10
+  - entity: Car
+    kind: above
+    y: 0.2
+  - entity: Car
+    kind: script_field
+    field: Throttle
+    value: 0.7
+    tolerance: 0.001
+- scene: Fields.kans
+  steps: 180
+  checks:
+  - entity: WindBox
+    kind: position
+    min:
+    - -7.5
+    - 0.19
+    - -5
+    max:
+    - 0
+    - 5
+    - 1
+  - entity: WindBox
+    kind: moved
+    distance: 1
+  - entity: Attracted 0
+    kind: position
+    min:
+    - 0.5
+    - 0.2
+    - -6.5
+    max:
+    - 9.5
+    - 4
+    - 2.5
+  - entity: Attracted 0
+    kind: moved
+    distance: 1
+# Scene switching: a number key in the hub, an arrow key and Esc back to the hub; the camera keeps its authored pose.
+- scene: Hub.kans
+  output: Hub-switch
+  steps: 40
+  actions:
+  - {step: 3, kind: key, key: "1", frames: 2}
+  - {step: 12, kind: key, key: Right, frames: 2}
+  - {step: 22, kind: key, key: Escape, frames: 2}
+  checks:
+  - {kind: loaded_scene, value: assets/scenes/RigidBodies.kans, loads: 1, step: 10}
+  - {kind: loaded_scene, value: assets/scenes/Queries.kans, loads: 2, step: 20}
+  - {kind: loaded_scene, value: assets/scenes/Hub.kans, loads: 3, step: 30}
+  - {entity: Main Camera, kind: position, min: [-0.001, 6.499, 12.999], max: [0.001, 6.501, 13.001], step: 40}

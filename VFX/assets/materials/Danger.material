@@ -1,0 +1,14 @@
+magic: KansMaterial
+version: 4
+name: Danger
+shader: ''
+parameters:
+  BaseColor:
+  - 0.6938717612919899
+  - 0.06301001765316767
+  - 0.04970656598412723
+  - 1
+  Roughness: 0.5
+  Metallic: 0
+render:
+  double_sided: true

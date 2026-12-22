@@ -1,0 +1,441 @@
+Version: 1
+Name: SmokeVelocityVolume
+Parent: 0000000000000000:0000000000000000
+Target: GPU
+Space: World
+Capacity: 160
+Deterministic: true
+FixedBounds: null
+CullDistance: 0
+DistancePolicy: PauseSpawning
+Stages:
+  EmitterUpdate:
+  - Guid: 2d3198ba-27ba-5f41-b0b9-8661d1b6eec0
+    Script: b0a6b05789834e6d:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Rate:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 28
+  ParticleSpawn:
+  - Guid: InitializeParticle
+    Script: 82f92b6d396e781e:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Color:
+        Kind: Literal
+        Value:
+          Type: color
+          Value:
+          - 0.550000012
+          - 0.550000012
+          - 0.550000012
+          - 0.5
+      Module.Lifetime:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 5
+      Module.SpriteSize:
+        Kind: Literal
+        Value:
+          Type: vec2
+          Value:
+          - 0.649999976
+          - 0.649999976
+  - Guid: ShapeLocation
+    Script: 855edced6692321f:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Radius:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.400000006
+  - Guid: AddVelocity
+    Script: 9f78bb98bc9effbc:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Velocity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0
+          - 1.2
+          - 0
+  ParticleUpdate:
+  - Guid: ParticleState
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: 7a28baf6-f133-5e6c-bd46-33a666b03e63
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: 5ccbc429-361b-51b4-a2cf-bfa57931e503
+    Script: 732d200000000006:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Grid:
+        Kind: DataInterface
+        Binding:
+          Kind: Grid3D
+          Source: Emitter.Velocity
+          Resolution:
+          - 12
+          - 16
+          - 12
+          WorldBounds:
+          - 4
+          - 6
+          - 4
+          Attributes: []
+          Channel: Velocity
+          Asset: 0000000000000000:0000000000000000
+          Width: 0
+          Height: 0
+          Times: []
+          Values: []
+      Module.Tightness:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 1
+  - Guid: 7ce19551-cefa-51d0-9599-fe2dbcb4d5bb
+    Script: b86ec98ca2055941:0000000000000001
+    Enabled: true
+    Inputs: {}
+  SimulationStage:
+  - Guid: 9101d122-65cc-52a3-9ea5-a0e774eb7893
+    Name: SplatParticleVelocity
+    IterationSource:
+      Kind: Particles
+    Iterations: 1
+    Modules:
+    - Guid: bbede409-d263-5219-9acd-272495053069
+      Script: 732d200000000002:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Splat
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: c12f5493-e041-526c-8535-568074b0dc01
+    Name: GridResolveSplat
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: 1b780fa1-90e5-5684-b478-a3cef22358db
+      Script: 732d200000000003:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: fbedf0a4-2e6a-5ac0-ad0a-0a1e24aa0ab6
+    Name: GridApplyForceFields
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: 54f8297f-2ea3-5a08-8fc0-f7a77df54a70
+      Script: 732d200000000005:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: 54f5cb0d-ca24-5a06-aa8d-3d64df9bc168
+    Name: GridInjectColliders
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: 0d5cac94-39bd-57c0-bbce-d4bc9ae2f93c
+      Script: 732d200000000001:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: c7fb22a2-27aa-57f3-a352-916a7223f419
+    Name: GridAdvect
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: 7b03b7ea-979c-5194-828a-1164447086d4
+      Script: 732d200000000004:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: b2f2df71-8291-5a62-8248-e5b477d4e702
+    Name: GridDecay
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: b58db9e4-1254-54dc-b388-2caa4b087d15
+      Script: 233b8dd42ad050aa:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+        Module.Rate:
+          Kind: Literal
+          Value:
+            Type: float
+            Value: 0.200000003
+  - Guid: ac39fea2-ca3b-55d8-969a-b6a44e925178
+    Name: GridDiffuse
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Velocity
+    Iterations: 1
+    Modules:
+    - Guid: ca78afd1-fc55-5296-8a38-605661fa4f46
+      Script: b5f3f10bb437548f:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Amount:
+          Kind: Literal
+          Value:
+            Type: float
+            Value: 0.150000006
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Velocity
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Velocity
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+DataInterfaces:
+  Emitter.Velocity:
+    Kind: Grid3D
+    Resolution:
+    - 12
+    - 16
+    - 12
+    WorldBounds:
+    - 4
+    - 6
+    - 4
+    Attributes:
+    - Name: Velocity
+      Type: vec3
+    - Name: Splat
+      Type: vec4
+    - Name: Occupancy
+      Type: float
+    Asset: 0000000000000000:0000000000000000
+    Width: 0
+    Height: 0
+    Times: []
+    Values: []
+Attributes:
+- Name: Particles.Scale
+  Type: vec3
+  Default:
+    Type: vec3
+    Value:
+    - 0.899999976
+    - 0.899999976
+    - 0.899999976
+- Name: Particles.MeshOrientation
+  Type: quat
+  Default:
+    Type: quat
+    Value:
+    - 0
+    - 0
+    - 0
+    - 1
+- Name: Particles.MeshIndex
+  Type: int
+  Default:
+    Type: int
+    Value: 0
+Renderers:
+- Guid: velocity-smoke
+  Kind: Mesh
+  Material: ffffffffffffffff:0000000000000003
+  Facing: ViewPlane
+  Sort: EmitterOrder
+  SortAscending: false
+  CastShadows: false
+  LockedAxisEnable: false
+  LockedAxis:
+  - 0
+  - 0
+  - 1
+  Meshes:
+  - Mesh: 958e6886fe8917e7:0000000000000002
+    Scale:
+    - 1
+    - 1
+    - 1
+    PivotOffset:
+    - 0
+    - 0
+    - 0
+    MaterialOverrides:
+    - Slot: 0
+      Material: 5300000000000010:0000000000000001
+  Pivot:
+  - 0.5
+  - 0.5
+  FacingVector:
+  - 0
+  - 0
+  - 1
+  AlignmentVector:
+  - 0
+  - 1
+  - 0
+  Rows: 1
+  Columns: 1
+  LightingNormal: Spherical
+  LightingEvaluation: PerPixel
+  Curvature: 1
+  ReceiveShadows: true
+  FrameBlending: false
+  DepthFadeDistance: 0
+  Bindings:
+    Color: Particles.Color
+    DynamicMaterialParameter: Particles.DynamicMaterialParameter
+    MeshIndex: Particles.MeshIndex
+    MeshOrientation: Particles.MeshOrientation
+    Position: Particles.Position
+    Scale: Particles.Scale
+    SpriteRotation: Particles.SpriteRotation
+    SpriteSize: Particles.SpriteSize
+    SubImageIndex: Particles.SubImageIndex
+    Velocity: Particles.Velocity
+Overrides: []
+AssetID: 6300000000000021:0000000000000001

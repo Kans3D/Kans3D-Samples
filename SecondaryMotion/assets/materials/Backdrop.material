@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Backdrop
+shader: ''
+parameters:
+  BaseColor:
+  - 0.4793201831008268
+  - 0.4793201831008268
+  - 0.4793201831008268
+  - 1
+  Roughness: 0.9
+  Metallic: 0

@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Player
+shader: ''
+parameters:
+  BaseColor:
+  - 0.042311410620809675
+  - 0.19806931955994886
+  - 0.665387298282272
+  - 1
+  Roughness: 0.5
+  Metallic: 0

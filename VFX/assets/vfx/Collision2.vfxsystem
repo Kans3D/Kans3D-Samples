@@ -1,0 +1,22 @@
+Version: 1
+Stages:
+  {}
+UserParameters:
+  []
+Seed: 17
+WarmupTime: 0
+WarmupTickDelta: 0.0333333351
+MaxDeltaTime: 0.100000001
+Emitters:
+  - Guid: Sparks
+    Name: Sparks
+    Enabled: true
+    Reference: 630000000000001e:0000000000000001
+    Overrides:
+      []
+  - Guid: Puffs
+    Name: Puffs
+    Enabled: true
+    Reference: 630000000000001f:0000000000000001
+    Overrides:
+      []

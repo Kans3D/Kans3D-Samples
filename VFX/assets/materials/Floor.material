@@ -1,0 +1,17 @@
+magic: KansMaterial
+version: 4
+name: Floor
+shader: ''
+parameters:
+  BaseColor:
+  - 0.042311410620809675
+  - 0.042311410620809675
+  - 0.042311410620809675
+  - 1
+  Roughness: 0.85
+  Metallic: 0
+  UVTiling:
+  - 0.125
+  - 0.125
+textures:
+  BaseColorMap: 5500000000000001:0000000000000001

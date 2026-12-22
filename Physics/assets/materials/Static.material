@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Static
+shader: ''
+parameters:
+  BaseColor:
+  - 0.10461648409110419
+  - 0.14702726649759498
+  - 0.1946178304415758
+  - 1
+  Roughness: 0.5
+  Metallic: 0

@@ -1,0 +1,21 @@
+magic: KansMaterial
+version: 4
+name: Particles
+shader: ''
+parameters:
+  BaseColor:
+  - 1
+  - 1
+  - 1
+  - 1
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor:
+  - 0.807
+  - 0.188
+  - 0.042
+  EmissiveIntensity: 1.4
+  VertexColorStrength: 1
+render:
+  alpha_mode: additive
+  double_sided: true

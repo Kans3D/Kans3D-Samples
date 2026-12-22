@@ -1,0 +1,106 @@
+Length: 8
+FrameRate: 60
+Bindings:
+  - ID: Sparks
+    Name: Sparks
+    Kind: Possessable
+    ExpectedComponents:
+      - ParticleSystemComponent
+  - ID: Burst
+    Name: Burst
+    Kind: Possessable
+    ExpectedComponents:
+      - ParticleSystemComponent
+  - ID: Smoke
+    Name: Smoke
+    Kind: Possessable
+    ExpectedComponents:
+      - ParticleSystemComponent
+  - ID: Camera
+    Name: Camera
+    Kind: Possessable
+    ExpectedComponents:
+      []
+Transforms:
+  - Binding: Camera
+    Relative: true
+    Position:
+      - Time: 0
+        Value:
+          - 0
+          - 0
+          - 0
+          - 0
+        Interpolation: Linear
+        InTangent:
+          - 0
+          - 0
+          - 0
+          - 0
+        OutTangent:
+          - 0
+          - 0
+          - 0
+          - 0
+      - Time: 8
+        Value:
+          - 0.800000012
+          - 0
+          - -1.20000005
+          - 0
+        Interpolation: Linear
+        InTangent:
+          - 0
+          - 0
+          - 0
+          - 0
+        OutTangent:
+          - 0
+          - 0
+          - 0
+          - 0
+    Rotation:
+      []
+    Scale:
+      []
+Properties:
+  []
+Activations:
+  []
+Animations:
+  []
+Particles:
+  - Binding: Sparks
+    DesiredAge: true
+    FixedTick: 0.0166666675
+    MaxSimulationTime: 10
+    Sections:
+      - Start: 0
+        End: 2.5
+        OnEnd: Kill
+    Parameters:
+      []
+  - Binding: Burst
+    DesiredAge: true
+    FixedTick: 0.0166666675
+    MaxSimulationTime: 10
+    Sections:
+      - Start: 2.5
+        End: 4
+        OnEnd: Kill
+    Parameters:
+      []
+  - Binding: Smoke
+    DesiredAge: true
+    FixedTick: 0.0166666675
+    MaxSimulationTime: 10
+    Sections:
+      - Start: 4
+        End: 8
+        OnEnd: Kill
+    Parameters:
+      []
+Events:
+  []
+CameraCuts:
+  []

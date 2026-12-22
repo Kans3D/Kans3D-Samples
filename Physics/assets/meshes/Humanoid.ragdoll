@@ -1,0 +1,1020 @@
+Version: 1
+Skeleton: 027a38567cd76913:0000000000000005
+SkeletonSignature: 17950649272379670608
+DefaultLayer: 0
+Bodies:
+  - Bone: Pelvis
+    Mass: 9.7287159
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.239999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: Chest
+    Mass: 9.81519222
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.239999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: Head
+    Mass: 1.22689927
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 0
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.239999995
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ArmL
+    Mass: 9.7287159
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 0
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ForearmL
+    Mass: 1.21608973
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 0
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ArmR
+    Mass: 9.7287159
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 0
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ForearmR
+    Mass: 1.21608973
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 0
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ThighL
+    Mass: 12.1509275
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ShinL
+    Mass: 1.51886499
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ThighR
+    Mass: 12.1509275
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+  - Bone: ShinR
+    Mass: 1.51886499
+    Density: 1000
+    UseDensity: false
+    LinearDamping: 0.0500000007
+    AngularDamping: 0.100000001
+    Material: 0000000000000000:0000000000000000
+    Shapes:
+      - Type: 1
+        Data:
+          IsTrigger: false
+          Density: 1000
+          Material:
+            Asset: 0000000000000000:0000000000000000
+            UseDefault: true
+            Values:
+              StaticFriction: 0.600000024
+              DynamicFriction: 0.600000024
+              Restitution: 0
+              FrictionCombine: 0
+              RestitutionCombine: 0
+          Layer: ~
+          Shape:
+            Radius: 0.129999995
+            HalfHeight: 0.219999999
+            Direction: 1
+            Offset:
+              Position:
+                - 0
+                - 0
+                - 0
+              Rotation:
+                - 1
+                - 0
+                - 0
+                - 0
+              Scale:
+                - 1
+                - 1
+                - 1
+Constraints:
+  - Bone: Chest
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: Head
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ArmL
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ForearmL
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ArmR
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ForearmR
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ThighL
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ShinL
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ThighR
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+  - Bone: ShinR
+    Frame:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.5
+          - 0.5
+          - 0.5
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    TwistLow: -20
+    TwistHigh: 20
+    SwingY: 30
+    SwingZ: 30
+    LimitStiffness: 0
+    LimitDamping: 0
+    DriveStrength: 0
+    DriveDamping: 0
+DisabledCollisionPairs:
+  -
+    - Pelvis
+    - Chest
+  -
+    - Pelvis
+    - Head
+  -
+    - Pelvis
+    - ArmL
+  -
+    - Pelvis
+    - ForearmL
+  -
+    - Pelvis
+    - ArmR
+  -
+    - Pelvis
+    - ForearmR
+  -
+    - Pelvis
+    - ThighL
+  -
+    - Pelvis
+    - ShinL
+  -
+    - Pelvis
+    - ThighR
+  -
+    - Pelvis
+    - ShinR
+  -
+    - Chest
+    - Head
+  -
+    - Chest
+    - ArmL
+  -
+    - Chest
+    - ForearmL
+  -
+    - Chest
+    - ArmR
+  -
+    - Chest
+    - ForearmR
+  -
+    - Chest
+    - ThighL
+  -
+    - Chest
+    - ShinL
+  -
+    - Chest
+    - ThighR
+  -
+    - Chest
+    - ShinR
+  -
+    - Head
+    - ArmL
+  -
+    - Head
+    - ForearmL
+  -
+    - Head
+    - ArmR
+  -
+    - Head
+    - ForearmR
+  -
+    - Head
+    - ThighL
+  -
+    - Head
+    - ShinL
+  -
+    - Head
+    - ThighR
+  -
+    - Head
+    - ShinR
+  -
+    - ArmL
+    - ForearmL
+  -
+    - ArmL
+    - ArmR
+  -
+    - ArmL
+    - ForearmR
+  -
+    - ArmL
+    - ThighL
+  -
+    - ArmL
+    - ShinL
+  -
+    - ArmL
+    - ThighR
+  -
+    - ArmL
+    - ShinR
+  -
+    - ForearmL
+    - ArmR
+  -
+    - ForearmL
+    - ForearmR
+  -
+    - ForearmL
+    - ThighL
+  -
+    - ForearmL
+    - ShinL
+  -
+    - ForearmL
+    - ThighR
+  -
+    - ForearmL
+    - ShinR
+  -
+    - ArmR
+    - ForearmR
+  -
+    - ArmR
+    - ThighL
+  -
+    - ArmR
+    - ShinL
+  -
+    - ArmR
+    - ThighR
+  -
+    - ArmR
+    - ShinR
+  -
+    - ForearmR
+    - ThighL
+  -
+    - ForearmR
+    - ShinL
+  -
+    - ForearmR
+    - ThighR
+  -
+    - ForearmR
+    - ShinR
+  -
+    - ThighL
+    - ShinL
+  -
+    - ThighL
+    - ThighR
+  -
+    - ThighL
+    - ShinR
+  -
+    - ShinL
+    - ThighR
+  -
+    - ShinL
+    - ShinR
+  -
+    - ThighR
+    - ShinR

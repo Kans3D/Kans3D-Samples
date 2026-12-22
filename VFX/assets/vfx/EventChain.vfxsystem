@@ -1,0 +1,22 @@
+Version: 1
+Stages:
+  {}
+UserParameters:
+  []
+Seed: 17
+WarmupTime: 0
+WarmupTickDelta: 0.0333333351
+MaxDeltaTime: 0.100000001
+Emitters:
+  - Guid: Rocket
+    Name: Rocket
+    Enabled: true
+    Reference: 6300000000000010:0000000000000001
+    Overrides:
+      []
+  - Guid: Sparks
+    Name: Sparks
+    Enabled: true
+    Reference: 6300000000000011:0000000000000001
+    Overrides:
+      []

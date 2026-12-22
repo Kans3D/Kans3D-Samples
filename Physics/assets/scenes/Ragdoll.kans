@@ -1,0 +1,1219 @@
+Version: 1
+Scene: Ragdoll
+PostProcess:
+  Exposure: 1
+  Bloom:
+    Enabled: false
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.800000012
+    Scatter: 0.699999988
+    Tint:
+      - 1
+      - 1
+      - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ""
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Map: assets/textures/overcast_soil_puresky_4k.hdr
+  DiffuseIntensity: 0.600000024
+  SpecularIntensity: 0.600000024
+  ShowSkybox: false
+  BackgroundColor:
+    - 0.518000007
+    - 0.518000007
+    - 0.518000007
+Entities:
+  - Entity: 100
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Position:
+        - 0
+        - -0.100000001
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 0.100000001
+          - 20
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwc3MzD0AAKDBAACgQc3MzD0AAKDBAACgQc3MzD0AAKBBAACgwc3MzD0AAKBB
+      FaceSizes: BAAAAA==
+      Indices: AwAAAAIAAAABAAAAAAAAAA==
+      Shape: {Type: Plane, Size: [40, 0.200000003, 40], Width: 40, Depth: 40, Height: 0.200000003, Radius: 20, Segments: 24}
+      Materials: [5300000000000001:0000000000000001]
+  - Entity: 101
+    TagComponent:
+      Tag: Backdrop
+    TransformComponent:
+      Position:
+        - 0
+        - 6
+        - -14
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 6
+          - 0.0500000007
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwQAAwMDNzEy9AACgwQAAwEDNzEy9AACgwQAAwEDNzEw9AACgwQAAwMDNzEw9AACgQQAAwMDNzEy9AACgQQAAwEDNzEy9AACgQQAAwEDNzEw9AACgQQAAwMDNzEw9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [40, 12, 0.100000001], Width: 40, Depth: 0.100000001, Height: 12, Radius: 20, Segments: 24}
+      Materials: [5300000000000004:0000000000000001]
+  - Entity: 102
+    TagComponent:
+      Tag: Main Camera
+    TransformComponent:
+      Position:
+        - 6
+        - 4
+        - 6
+      Rotation:
+        - -0.264795542
+        - 0.70862633
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    CameraComponent:
+      ProjectionType: 0
+      PerspectiveFOV: 50
+      PerspectiveNearClip: 0.100000001
+      PerspectiveFarClip: 300
+      OrthographicSize: 10
+      OrthographicNearClip: -1
+      OrthographicFarClip: 1
+      AspectRatio: 1
+      Primary: true
+      FixedAspectRatio: false
+    ScriptComponent:
+      ClassName: PhysicsSample.OrbitCamera
+  - Entity: 103
+    TagComponent:
+      Tag: Sun
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - -0.87266463
+        - 0.610865235
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    DirLightComponent:
+      Direction:
+        - -0.368687749
+        - -0.766044378
+        - -0.526540816
+      Diffuse_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Specular_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Ambient_Intensity:
+        - 0
+        - 0
+        - 0
+      Shadows:
+        Enabled: true
+        Resolution: 2048
+        ConstantBias: 1.25
+        SlopeBias: 1.75
+        NormalOffset: 0.0199999996
+        Filter: 2
+        AngularRadius: 0.5
+        SourceRadius: 0.0500000007
+        Cascades: 4
+        Lambda: 0.75
+        MaxDistance: 80
+        Blend: 0.100000001
+  - Entity: 90
+    TagComponent:
+      Tag: Overlay
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    UIScreenComponent:
+      UI: 5400000000000008:0000000000000001
+      SortOrder: 0
+      Visible: true
+  - Entity: 104
+    TagComponent:
+      Tag: Platform
+    TransformComponent:
+      Position:
+        - 0
+        - 1.5
+        - -4.9000001
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 1.5
+          - 0.899999976
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAvwAAwL9mZma/AADAvwAAwD9mZma/AADAvwAAwD9mZmY/AADAvwAAwL9mZmY/AADAPwAAwL9mZma/AADAPwAAwD9mZma/AADAPwAAwD9mZmY/AADAPwAAwL9mZmY/
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 3, 1.79999995], Width: 3, Depth: 1.79999995, Height: 3, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 105
+    TagComponent:
+      Tag: Stair 0
+    TransformComponent:
+      Position:
+        - 0
+        - 1.32500005
+        - -3.70000005
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 1.32500005
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv5qZqb+amZm+AADAv5qZqT+amZm+AADAv5qZqT+amZk+AADAv5qZqb+amZk+AADAP5qZqb+amZm+AADAP5qZqT+amZm+AADAP5qZqT+amZk+AADAP5qZqb+amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 2.6500001, 0.600000024], Width: 3, Depth: 0.600000024, Height: 2.6500001, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 106
+    TagComponent:
+      Tag: Stair 1
+    TransformComponent:
+      Position:
+        - 0
+        - 1.14999998
+        - -3.0999999
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 1.14999998
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAvzMzk7+amZm+AADAvzMzkz+amZm+AADAvzMzkz+amZk+AADAvzMzk7+amZk+AADAPzMzk7+amZm+AADAPzMzkz+amZm+AADAPzMzkz+amZk+AADAPzMzk7+amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 2.29999995, 0.600000024], Width: 3, Depth: 0.600000024, Height: 2.29999995, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 107
+    TagComponent:
+      Tag: Stair 2
+    TransformComponent:
+      Position:
+        - 0
+        - 0.975000024
+        - -2.5
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.975000024
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv5qZeb+amZm+AADAv5qZeT+amZm+AADAv5qZeT+amZk+AADAv5qZeb+amZk+AADAP5qZeb+amZm+AADAP5qZeT+amZm+AADAP5qZeT+amZk+AADAP5qZeb+amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 1.95000005, 0.600000024], Width: 3, Depth: 0.600000024, Height: 1.95000005, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 108
+    TagComponent:
+      Tag: Stair 3
+    TransformComponent:
+      Position:
+        - 0
+        - 0.800000012
+        - -1.89999998
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.800000012
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv83MTL+amZm+AADAv83MTD+amZm+AADAv83MTD+amZk+AADAv83MTL+amZk+AADAP83MTL+amZm+AADAP83MTD+amZm+AADAP83MTD+amZk+AADAP83MTL+amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 1.60000002, 0.600000024], Width: 3, Depth: 0.600000024, Height: 1.60000002, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 109
+    TagComponent:
+      Tag: Stair 4
+    TransformComponent:
+      Position:
+        - 0
+        - 0.625
+        - -1.29999995
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.625
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAvwAAIL+amZm+AADAvwAAID+amZm+AADAvwAAID+amZk+AADAvwAAIL+amZk+AADAPwAAIL+amZm+AADAPwAAID+amZm+AADAPwAAID+amZk+AADAPwAAIL+amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 1.25, 0.600000024], Width: 3, Depth: 0.600000024, Height: 1.25, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 110
+    TagComponent:
+      Tag: Stair 5
+    TransformComponent:
+      Position:
+        - 0
+        - 0.450000048
+        - -0.700000048
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.450000048
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv2hm5r6amZm+AADAv2hm5j6amZm+AADAv2hm5j6amZk+AADAv2hm5r6amZk+AADAP2hm5r6amZm+AADAP2hm5j6amZm+AADAP2hm5j6amZk+AADAP2hm5r6amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 0.900000095, 0.600000024], Width: 3, Depth: 0.600000024, Height: 0.900000095, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 111
+    TagComponent:
+      Tag: Stair 6
+    TransformComponent:
+      Position:
+        - 0
+        - 0.274999976
+        - -0.0999999046
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.274999976
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv8zMjL6amZm+AADAv8zMjD6amZm+AADAv8zMjD6amZk+AADAv8zMjL6amZk+AADAP8zMjL6amZm+AADAP8zMjD6amZm+AADAP8zMjD6amZk+AADAP8zMjL6amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 0.549999952, 0.600000024], Width: 3, Depth: 0.600000024, Height: 0.549999952, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 112
+    TagComponent:
+      Tag: Stair 7
+    TransformComponent:
+      Position:
+        - 0
+        - 0.100000024
+        - 0.500000238
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 1.5
+          - 0.100000024
+          - 0.300000012
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AADAv9DMzL2amZm+AADAv9DMzD2amZm+AADAv9DMzD2amZk+AADAv9DMzL2amZk+AADAP9DMzL2amZm+AADAP9DMzD2amZm+AADAP9DMzD2amZk+AADAP9DMzL2amZk+
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3, 0.200000048, 0.600000024], Width: 3, Depth: 0.600000024, Height: 0.200000048, Radius: 1.5, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 113
+    TagComponent:
+      Tag: Ragdoll
+    TransformComponent:
+      Position:
+        - 0
+        - 4.6500001
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    PrefabInstanceComponent:
+      Prefab: 027a38567cd76913:0000000000000004
+      DrawOrder: 1
+      Overrides:
+        []
+    RagdollComponent:
+      Asset: 5200000000000001:0000000000000001
+      Enabled: true
+      Mode: 0
+      RootFollowing: 1
+      FollowYaw: false
+      DriveStrength: 1
+      ImpactThreshold: 5
+      TeleportDistance: 2
+      TeleportRotation: 90
+      Bodies:
+        []
+    AnimatorComponent:
+      Skeleton: 027a38567cd76913:0000000000000005
+      Controller: 0000000000000000:0000000000000000
+      Enabled: true
+      ApplyRootMotion: false
+      Speed: 1
+      Parameters:
+        {}
+      InlineController:
+        root_motion_joint: ""
+        root_motion_planar: false
+        root_motion_keep_initial_offset: false
+        parameters:
+          []
+        motions:
+          - type: 0
+            clip: 0000000000000000:0000000000000000
+            inline_clip:
+              name: Rest
+              source: ""
+              duration: 1
+              frame_rate: 30
+              tracks:
+                []
+              events:
+                []
+              morph_tracks:
+                []
+            strip_prefix: ""
+            mapping:
+              {}
+            x: ""
+            y: ""
+            children:
+              []
+        layers:
+          - name: Base
+            weight: 1
+            mode: 0
+            entry: 0
+            mask:
+              []
+            states:
+              - name: Bend
+                motion: 0
+                speed: 1
+                loop: true
+            transitions:
+              []
+            shape_key_mask:
+              []
+    ScriptComponent:
+      ClassName: PhysicsSample.Tumble
+  - Entity: 999
+    TagComponent:
+      Tag: Scene Navigator
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ScriptComponent:
+      ClassName: PhysicsSample.NavRagdoll

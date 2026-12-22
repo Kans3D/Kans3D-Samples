@@ -1,0 +1,11 @@
+magic: KansMaterial
+version: 4
+name: WetGround
+shader: ""
+render: {alpha_mode: opaque, alpha_cutoff: 0.5, double_sided: false}
+parameters:
+  BaseColor: [0.14, 0.145, 0.16, 1]
+  Metallic: 0
+  Roughness: 0.3
+textures:
+  {}

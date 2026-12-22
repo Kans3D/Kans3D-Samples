@@ -1,0 +1,17 @@
+magic: KansMaterial
+version: 4
+name: Sensor
+shader: ''
+parameters:
+  BaseColor:
+  - 0.8879231178819663
+  - 0.5332764040105052
+  - 0.07618538148130785
+  - 1
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor:
+  - 0.8879231178819663
+  - 0.5332764040105052
+  - 0.07618538148130785
+  EmissiveIntensity: 0.6

@@ -1,0 +1,91 @@
+Version: 1
+AssetID: 6500000000000005:0000000000000001
+Usage: Module
+AllowedStages: 32
+Category: Built-in
+Description: SpriteRotationRate
+Inputs:
+  []
+ResultNode: ""
+ResultPin: Value
+Nodes:
+  - Guid: age
+    Op: Get
+    Type: float
+    Parameter: Particles.Age
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: spin
+    Op: CustomGLSL
+    Type: quat
+    Parameter: ""
+    Code: vec4(0.0,sin($Arg0*2.5),0.0,cos($Arg0*2.5))
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: Arg0
+        Type: float
+    Outputs:
+      - Name: Value
+        Type: quat
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: rotation
+    Op: Set
+    Type: quat
+    Parameter: Particles.MeshOrientation
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: Value
+        Type: quat
+    Outputs:
+      - Name: Value
+        Type: quat
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+Links:
+  - From: age
+    Output: Value
+    To: spin
+    Input: Arg0
+  - From: spin
+    Output: Value
+    To: rotation
+    Input: Value

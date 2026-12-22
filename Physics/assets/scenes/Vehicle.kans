@@ -1,0 +1,2279 @@
+Version: 1
+Scene: Vehicle
+PostProcess:
+  Exposure: 1
+  Bloom:
+    Enabled: false
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.800000012
+    Scatter: 0.699999988
+    Tint:
+      - 1
+      - 1
+      - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ""
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Map: assets/textures/overcast_soil_puresky_4k.hdr
+  DiffuseIntensity: 0.600000024
+  SpecularIntensity: 0.600000024
+  ShowSkybox: false
+  BackgroundColor:
+    - 0.518000007
+    - 0.518000007
+    - 0.518000007
+Entities:
+  - Entity: 100
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Position:
+        - 0
+        - -0.100000001
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 0.100000001
+          - 20
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwc3MzD0AAKDBAACgQc3MzD0AAKDBAACgQc3MzD0AAKBBAACgwc3MzD0AAKBB
+      FaceSizes: BAAAAA==
+      Indices: AwAAAAIAAAABAAAAAAAAAA==
+      Shape: {Type: Plane, Size: [40, 0.200000003, 40], Width: 40, Depth: 40, Height: 0.200000003, Radius: 20, Segments: 24}
+      Materials: [5300000000000001:0000000000000001]
+  - Entity: 101
+    TagComponent:
+      Tag: Main Camera
+    TransformComponent:
+      Position:
+        - 8
+        - 6
+        - 10
+      Rotation:
+        - -0.364331663
+        - 0.588002503
+        - -8.95448249e-09
+      Scale:
+        - 1
+        - 1
+        - 1
+    CameraComponent:
+      ProjectionType: 0
+      PerspectiveFOV: 50
+      PerspectiveNearClip: 0.100000001
+      PerspectiveFarClip: 300
+      OrthographicSize: 10
+      OrthographicNearClip: -1
+      OrthographicFarClip: 1
+      AspectRatio: 1
+      Primary: true
+      FixedAspectRatio: false
+  - Entity: 102
+    TagComponent:
+      Tag: Sun
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - -0.87266463
+        - 0.610865235
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    DirLightComponent:
+      Direction:
+        - -0.368687749
+        - -0.766044378
+        - -0.526540816
+      Diffuse_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Specular_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Ambient_Intensity:
+        - 0
+        - 0
+        - 0
+      Shadows:
+        Enabled: true
+        Resolution: 2048
+        ConstantBias: 1.25
+        SlopeBias: 1.75
+        NormalOffset: 0.0199999996
+        Filter: 2
+        AngularRadius: 0.5
+        SourceRadius: 0.0500000007
+        Cascades: 4
+        Lambda: 0.75
+        MaxDistance: 80
+        Blend: 0.100000001
+  - Entity: 90
+    TagComponent:
+      Tag: Overlay
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    UIScreenComponent:
+      UI: 5400000000000006:0000000000000001
+      SortOrder: 0
+      Visible: true
+  - Entity: 103
+    TagComponent:
+      Tag: Track
+    TransformComponent:
+      Position:
+        - 0
+        - 0.0149999997
+        - -3
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 2
+          - 0.0149999997
+          - 15
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AAAAwI/CdbwAAHDBAAAAwI/CdTwAAHDBAAAAwI/CdTwAAHBBAAAAwI/CdbwAAHBBAAAAQI/CdbwAAHDBAAAAQI/CdTwAAHDBAAAAQI/CdTwAAHBBAAAAQI/CdbwAAHBB
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [4, 0.0299999993, 30], Width: 4, Depth: 30, Height: 0.0299999993, Radius: 2, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 104
+    TagComponent:
+      Tag: Track Ramp
+    TransformComponent:
+      Position:
+        - 0
+        - 0.400000006
+        - -2
+      Rotation:
+        - 0.197395563
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 2
+          - 0.0599999987
+          - 2.03960776
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AAAAwI/Cdb3viALAAAAAwI/CdT3viALAAAAAwI/CdT3viAJAAAAAwI/Cdb3viAJAAAAAQI/Cdb3viALAAAAAQI/CdT3viALAAAAAQI/CdT3viAJAAAAAQI/Cdb3viAJA
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [4, 0.119999997, 4.07921553], Width: 4, Depth: 4.07921553, Height: 0.119999997, Radius: 2, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 105
+    TagComponent:
+      Tag: Bump 0
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - -8
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.150000006
+          - 2
+          - 0.150000006
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: mpkZPgAAAMAAAAAADKYWPgAAAMAcuu88bOgNPgAAAMDnHms9b23/PQAAAMDTq6o9JDnZPQAAAMAkOdk906uqPQAAAMBvbf895x5rPQAAAMBs6A0+HLrvPAAAAMAMphY+PG4pIwAAAMCamRk+HLrvvAAAAMAMphY+5x5rvQAAAMBs6A0+06uqvQAAAMBvbf89JDnZvQAAAMAkOdk9b23/vQAAAMDTq6o9bOgNvgAAAMDnHms9DKYWvgAAAMAcuu88mpkZvgAAAMA8bqkjDKYWvgAAAMAcuu+8bOgNvgAAAMDnHmu9b23/vQAAAMDTq6q9JDnZvQAAAMAkOdm906uqvQAAAMBvbf+95x5rvQAAAMBs6A2+HLrvvAAAAMAMpha+WiX+owAAAMCamRm+HLrvPAAAAMAMpha+5x5rPQAAAMBs6A2+06uqPQAAAMBvbf+9JDnZPQAAAMAkOdm9b23/PQAAAMDTq6q9bOgNPgAAAMDnHmu9DKYWPgAAAMAcuu+8mpkZPgAAAEAAAAAADKYWPgAAAEAcuu88bOgNPgAAAEDnHms9b23/PQAAAEDTq6o9JDnZPQAAAEAkOdk906uqPQAAAEBvbf895x5rPQAAAEBs6A0+HLrvPAAAAEAMphY+PG4pIwAAAECamRk+HLrvvAAAAEAMphY+5x5rvQAAAEBs6A0+06uqvQAAAEBvbf89JDnZvQAAAEAkOdk9b23/vQAAAEDTq6o9bOgNvgAAAEDnHms9DKYWvgAAAEAcuu88mpkZvgAAAEA8bqkjDKYWvgAAAEAcuu+8bOgNvgAAAEDnHmu9b23/vQAAAEDTq6q9JDnZvQAAAEAkOdm906uqvQAAAEBvbf+95x5rvQAAAEBs6A2+HLrvvAAAAEAMpha+WiX+owAAAECamRm+HLrvPAAAAEAMpha+5x5rPQAAAEBs6A2+06uqPQAAAEBvbf+9JDnZPQAAAEAkOdm9b23/PQAAAEDTq6q9bOgNPgAAAEDnHmu9DKYWPgAAAEAcuu+8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.300000012, 4, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 4, Radius: 0.150000006, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 106
+    TagComponent:
+      Tag: Bump 1
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - -9
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.150000006
+          - 2
+          - 0.150000006
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: mpkZPgAAAMAAAAAADKYWPgAAAMAcuu88bOgNPgAAAMDnHms9b23/PQAAAMDTq6o9JDnZPQAAAMAkOdk906uqPQAAAMBvbf895x5rPQAAAMBs6A0+HLrvPAAAAMAMphY+PG4pIwAAAMCamRk+HLrvvAAAAMAMphY+5x5rvQAAAMBs6A0+06uqvQAAAMBvbf89JDnZvQAAAMAkOdk9b23/vQAAAMDTq6o9bOgNvgAAAMDnHms9DKYWvgAAAMAcuu88mpkZvgAAAMA8bqkjDKYWvgAAAMAcuu+8bOgNvgAAAMDnHmu9b23/vQAAAMDTq6q9JDnZvQAAAMAkOdm906uqvQAAAMBvbf+95x5rvQAAAMBs6A2+HLrvvAAAAMAMpha+WiX+owAAAMCamRm+HLrvPAAAAMAMpha+5x5rPQAAAMBs6A2+06uqPQAAAMBvbf+9JDnZPQAAAMAkOdm9b23/PQAAAMDTq6q9bOgNPgAAAMDnHmu9DKYWPgAAAMAcuu+8mpkZPgAAAEAAAAAADKYWPgAAAEAcuu88bOgNPgAAAEDnHms9b23/PQAAAEDTq6o9JDnZPQAAAEAkOdk906uqPQAAAEBvbf895x5rPQAAAEBs6A0+HLrvPAAAAEAMphY+PG4pIwAAAECamRk+HLrvvAAAAEAMphY+5x5rvQAAAEBs6A0+06uqvQAAAEBvbf89JDnZvQAAAEAkOdk9b23/vQAAAEDTq6o9bOgNvgAAAEDnHms9DKYWvgAAAEAcuu88mpkZvgAAAEA8bqkjDKYWvgAAAEAcuu+8bOgNvgAAAEDnHmu9b23/vQAAAEDTq6q9JDnZvQAAAEAkOdm906uqvQAAAEBvbf+95x5rvQAAAEBs6A2+HLrvvAAAAEAMpha+WiX+owAAAECamRm+HLrvPAAAAEAMpha+5x5rPQAAAEBs6A2+06uqPQAAAEBvbf+9JDnZPQAAAEAkOdm9b23/PQAAAEDTq6q9bOgNPgAAAEDnHmu9DKYWPgAAAEAcuu+8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.300000012, 4, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 4, Radius: 0.150000006, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 107
+    TagComponent:
+      Tag: Bump 2
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - -10
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.150000006
+          - 2
+          - 0.150000006
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: mpkZPgAAAMAAAAAADKYWPgAAAMAcuu88bOgNPgAAAMDnHms9b23/PQAAAMDTq6o9JDnZPQAAAMAkOdk906uqPQAAAMBvbf895x5rPQAAAMBs6A0+HLrvPAAAAMAMphY+PG4pIwAAAMCamRk+HLrvvAAAAMAMphY+5x5rvQAAAMBs6A0+06uqvQAAAMBvbf89JDnZvQAAAMAkOdk9b23/vQAAAMDTq6o9bOgNvgAAAMDnHms9DKYWvgAAAMAcuu88mpkZvgAAAMA8bqkjDKYWvgAAAMAcuu+8bOgNvgAAAMDnHmu9b23/vQAAAMDTq6q9JDnZvQAAAMAkOdm906uqvQAAAMBvbf+95x5rvQAAAMBs6A2+HLrvvAAAAMAMpha+WiX+owAAAMCamRm+HLrvPAAAAMAMpha+5x5rPQAAAMBs6A2+06uqPQAAAMBvbf+9JDnZPQAAAMAkOdm9b23/PQAAAMDTq6q9bOgNPgAAAMDnHmu9DKYWPgAAAMAcuu+8mpkZPgAAAEAAAAAADKYWPgAAAEAcuu88bOgNPgAAAEDnHms9b23/PQAAAEDTq6o9JDnZPQAAAEAkOdk906uqPQAAAEBvbf895x5rPQAAAEBs6A0+HLrvPAAAAEAMphY+PG4pIwAAAECamRk+HLrvvAAAAEAMphY+5x5rvQAAAEBs6A0+06uqvQAAAEBvbf89JDnZvQAAAEAkOdk9b23/vQAAAEDTq6o9bOgNvgAAAEDnHms9DKYWvgAAAEAcuu88mpkZvgAAAEA8bqkjDKYWvgAAAEAcuu+8bOgNvgAAAEDnHmu9b23/vQAAAEDTq6q9JDnZvQAAAEAkOdm906uqvQAAAEBvbf+95x5rvQAAAEBs6A2+HLrvvAAAAEAMpha+WiX+owAAAECamRm+HLrvPAAAAEAMpha+5x5rPQAAAEBs6A2+06uqPQAAAEBvbf+9JDnZPQAAAEAkOdm9b23/PQAAAEDTq6q9bOgNPgAAAEDnHmu9DKYWPgAAAEAcuu+8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.300000012, 4, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 4, Radius: 0.150000006, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 108
+    TagComponent:
+      Tag: Bump 3
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - -11
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.150000006
+          - 2
+          - 0.150000006
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: mpkZPgAAAMAAAAAADKYWPgAAAMAcuu88bOgNPgAAAMDnHms9b23/PQAAAMDTq6o9JDnZPQAAAMAkOdk906uqPQAAAMBvbf895x5rPQAAAMBs6A0+HLrvPAAAAMAMphY+PG4pIwAAAMCamRk+HLrvvAAAAMAMphY+5x5rvQAAAMBs6A0+06uqvQAAAMBvbf89JDnZvQAAAMAkOdk9b23/vQAAAMDTq6o9bOgNvgAAAMDnHms9DKYWvgAAAMAcuu88mpkZvgAAAMA8bqkjDKYWvgAAAMAcuu+8bOgNvgAAAMDnHmu9b23/vQAAAMDTq6q9JDnZvQAAAMAkOdm906uqvQAAAMBvbf+95x5rvQAAAMBs6A2+HLrvvAAAAMAMpha+WiX+owAAAMCamRm+HLrvPAAAAMAMpha+5x5rPQAAAMBs6A2+06uqPQAAAMBvbf+9JDnZPQAAAMAkOdm9b23/PQAAAMDTq6q9bOgNPgAAAMDnHmu9DKYWPgAAAMAcuu+8mpkZPgAAAEAAAAAADKYWPgAAAEAcuu88bOgNPgAAAEDnHms9b23/PQAAAEDTq6o9JDnZPQAAAEAkOdk906uqPQAAAEBvbf895x5rPQAAAEBs6A0+HLrvPAAAAEAMphY+PG4pIwAAAECamRk+HLrvvAAAAEAMphY+5x5rvQAAAEBs6A0+06uqvQAAAEBvbf89JDnZvQAAAEAkOdk9b23/vQAAAEDTq6o9bOgNvgAAAEDnHms9DKYWvgAAAEAcuu88mpkZvgAAAEA8bqkjDKYWvgAAAEAcuu+8bOgNvgAAAEDnHmu9b23/vQAAAEDTq6q9JDnZvQAAAEAkOdm906uqvQAAAEBvbf+95x5rvQAAAEBs6A2+HLrvvAAAAEAMpha+WiX+owAAAECamRm+HLrvPAAAAEAMpha+5x5rPQAAAEBs6A2+06uqPQAAAEBvbf+9JDnZPQAAAEAkOdm9b23/PQAAAEDTq6q9bOgNPgAAAEDnHmu9DKYWPgAAAEAcuu+8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.300000012, 4, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 4, Radius: 0.150000006, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 109
+    TagComponent:
+      Tag: Bump 4
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - -12
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.150000006
+          - 2
+          - 0.150000006
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: mpkZPgAAAMAAAAAADKYWPgAAAMAcuu88bOgNPgAAAMDnHms9b23/PQAAAMDTq6o9JDnZPQAAAMAkOdk906uqPQAAAMBvbf895x5rPQAAAMBs6A0+HLrvPAAAAMAMphY+PG4pIwAAAMCamRk+HLrvvAAAAMAMphY+5x5rvQAAAMBs6A0+06uqvQAAAMBvbf89JDnZvQAAAMAkOdk9b23/vQAAAMDTq6o9bOgNvgAAAMDnHms9DKYWvgAAAMAcuu88mpkZvgAAAMA8bqkjDKYWvgAAAMAcuu+8bOgNvgAAAMDnHmu9b23/vQAAAMDTq6q9JDnZvQAAAMAkOdm906uqvQAAAMBvbf+95x5rvQAAAMBs6A2+HLrvvAAAAMAMpha+WiX+owAAAMCamRm+HLrvPAAAAMAMpha+5x5rPQAAAMBs6A2+06uqPQAAAMBvbf+9JDnZPQAAAMAkOdm9b23/PQAAAMDTq6q9bOgNPgAAAMDnHmu9DKYWPgAAAMAcuu+8mpkZPgAAAEAAAAAADKYWPgAAAEAcuu88bOgNPgAAAEDnHms9b23/PQAAAEDTq6o9JDnZPQAAAEAkOdk906uqPQAAAEBvbf895x5rPQAAAEBs6A0+HLrvPAAAAEAMphY+PG4pIwAAAECamRk+HLrvvAAAAEAMphY+5x5rvQAAAEBs6A0+06uqvQAAAEBvbf89JDnZvQAAAEAkOdk9b23/vQAAAEDTq6o9bOgNvgAAAEDnHms9DKYWvgAAAEAcuu88mpkZvgAAAEA8bqkjDKYWvgAAAEAcuu+8bOgNvgAAAEDnHmu9b23/vQAAAEDTq6q9JDnZvQAAAEAkOdm906uqvQAAAEBvbf+95x5rvQAAAEBs6A2+HLrvvAAAAEAMpha+WiX+owAAAECamRm+HLrvPAAAAEAMpha+5x5rPQAAAEBs6A2+06uqPQAAAEBvbf+9JDnZPQAAAEAkOdm9b23/PQAAAEDTq6q9bOgNPgAAAEDnHmu9DKYWPgAAAEAcuu+8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.300000012, 4, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 4, Radius: 0.150000006, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 110
+    TagComponent:
+      Tag: Turn Cone 0
+    TransformComponent:
+      Position:
+        - 0
+        - 0.300000012
+        - -18
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 111
+    TagComponent:
+      Tag: Turn Cone 1
+    TransformComponent:
+      Position:
+        - -0.7345047
+        - 0.300000012
+        - -15.1234465
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 112
+    TagComponent:
+      Tag: Turn Cone 2
+    TransformComponent:
+      Position:
+        - -2.75818634
+        - 0.300000012
+        - -12.9511738
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 113
+    TagComponent:
+      Tag: Turn Cone 3
+    TransformComponent:
+      Position:
+        - -5.57557678
+        - 0.300000012
+        - -12.0150299
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 114
+    TagComponent:
+      Tag: Turn Cone 4
+    TransformComponent:
+      Position:
+        - -8.49688148
+        - 0.300000012
+        - -12.5442162
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 115
+    TagComponent:
+      Tag: Turn Cone 5
+    TransformComponent:
+      Position:
+        - -10.8068619
+        - 0.300000012
+        - -14.4091673
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 116
+    TagComponent:
+      Tag: Turn Cone 6
+    TransformComponent:
+      Position:
+        - -11.9399548
+        - 0.300000012
+        - -17.1532803
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 117
+    TagComponent:
+      Tag: Turn Cone 7
+    TransformComponent:
+      Position:
+        - -11.6187401
+        - 0.300000012
+        - -20.1047001
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 118
+    TagComponent:
+      Tag: Turn Cone 8
+    TransformComponent:
+      Position:
+        - -9.92186165
+        - 0.300000012
+        - -22.5408154
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 119
+    TagComponent:
+      Tag: Turn Cone 9
+    TransformComponent:
+      Position:
+        - -7.2647748
+        - 0.300000012
+        - -23.865181
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 120
+    TagComponent:
+      Tag: Turn Cone 10
+    TransformComponent:
+      Position:
+        - -4.29802704
+        - 0.300000012
+        - -23.7535458
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 121
+    TagComponent:
+      Tag: Turn Cone 11
+    TransformComponent:
+      Position:
+        - -1.74798107
+        - 0.300000012
+        - -22.233242
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 122
+    TagComponent:
+      Tag: Turn Cone 12
+    TransformComponent:
+      Position:
+        - -0.238978386
+        - 0.300000012
+        - -19.6764927
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: zcxMPpqZmb4AAAAAZd1IPpqZmb5o0R895TU9PpqZmb5Ev5w99EgqPpqZmb7Dj+M9w9AQPpqZmb7D0BA+w4/jPZqZmb70SCo+RL+cPZqZmb7lNT0+aNEfPZqZmb5l3Ug+UOhhI5qZmb7NzEw+aNEfvZqZmb5l3Ug+RL+cvZqZmb7lNT0+w4/jvZqZmb70SCo+w9AQvpqZmb7D0BA+9EgqvpqZmb7Dj+M95TU9vpqZmb5Ev5w9Zd1IvpqZmb5o0R89zcxMvpqZmb5Q6OEjZd1IvpqZmb5o0R+95TU9vpqZmb5Ev5y99EgqvpqZmb7Dj+O9w9AQvpqZmb7D0BC+w4/jvZqZmb70SCq+RL+cvZqZmb7lNT2+aNEfvZqZmb5l3Ui+PG4ppJqZmb7NzEy+aNEfPZqZmb5l3Ui+RL+cPZqZmb7lNT2+w4/jPZqZmb70SCq+w9AQPpqZmb7D0BC+9EgqPpqZmb7Dj+O95TU9PpqZmb5Ev5y9Zd1IPpqZmb5o0R+9AAAAAJqZmT4AAAAA
+      FaceSizes: AwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAAgAAAA
+      Indices: IAAAAAEAAAAAAAAAIAAAAAIAAAABAAAAIAAAAAMAAAACAAAAIAAAAAQAAAADAAAAIAAAAAUAAAAEAAAAIAAAAAYAAAAFAAAAIAAAAAcAAAAGAAAAIAAAAAgAAAAHAAAAIAAAAAkAAAAIAAAAIAAAAAoAAAAJAAAAIAAAAAsAAAAKAAAAIAAAAAwAAAALAAAAIAAAAA0AAAAMAAAAIAAAAA4AAAANAAAAIAAAAA8AAAAOAAAAIAAAABAAAAAPAAAAIAAAABEAAAAQAAAAIAAAABIAAAARAAAAIAAAABMAAAASAAAAIAAAABQAAAATAAAAIAAAABUAAAAUAAAAIAAAABYAAAAVAAAAIAAAABcAAAAWAAAAIAAAABgAAAAXAAAAIAAAABkAAAAYAAAAIAAAABoAAAAZAAAAIAAAABsAAAAaAAAAIAAAABwAAAAbAAAAIAAAAB0AAAAcAAAAIAAAAB4AAAAdAAAAIAAAAB8AAAAeAAAAIAAAAAAAAAAfAAAAAAAAAAEAAAACAAAAAwAAAAQAAAAFAAAABgAAAAcAAAAIAAAACQAAAAoAAAALAAAADAAAAA0AAAAOAAAADwAAABAAAAARAAAAEgAAABMAAAAUAAAAFQAAABYAAAAXAAAAGAAAABkAAAAaAAAAGwAAABwAAAAdAAAAHgAAAB8AAAA=
+      Shape: {Type: Cone, Size: [0.400000006, 0.600000024, 0.400000006], Width: 0.400000006, Depth: 0.400000006, Height: 0.600000024, Radius: 0.200000003, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+  - Entity: 123
+    TagComponent:
+      Tag: Car
+    TransformComponent:
+      Position:
+        - 0
+        - 0.600000024
+        - 10
+      Rotation:
+        - 0
+        - 3.14159274
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 1
+      Mass: 1000
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 0.899999976
+          - 0.300000012
+          - 2
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    VehicleComponent:
+      DriveModel: 1
+      Wheels:
+        - Visual: 124
+          Axle: 0
+          AttachPosition:
+            - -1
+            - -0.150000006
+            - 1.29999995
+          SuspensionDirection:
+            - 0
+            - -1
+            - 0
+          Radius: 0.349999994
+          Width: 0.200000003
+          Mass: 20
+          MomentOfInertia: 1
+          SuspensionTravel: 0.300000012
+          SpringStiffness: 35000
+          SpringDamping: 4500
+          LongitudinalStiffness: 10000
+          LateralStiffness: 10000
+          FrictionVsSlip:
+            - 0
+            - 1
+            - 0.100000001
+            - 1
+            - 1
+            - 0.800000012
+          MaterialFriction:
+            []
+          BrakeTorque: 1500
+          HandbrakeTorque: 0
+          MaxSteerAngle: 30
+          Driven: true
+          TorqueSplit: 1
+        - Visual: 125
+          Axle: 0
+          AttachPosition:
+            - 1
+            - -0.150000006
+            - 1.29999995
+          SuspensionDirection:
+            - 0
+            - -1
+            - 0
+          Radius: 0.349999994
+          Width: 0.200000003
+          Mass: 20
+          MomentOfInertia: 1
+          SuspensionTravel: 0.300000012
+          SpringStiffness: 35000
+          SpringDamping: 4500
+          LongitudinalStiffness: 10000
+          LateralStiffness: 10000
+          FrictionVsSlip:
+            - 0
+            - 1
+            - 0.100000001
+            - 1
+            - 1
+            - 0.800000012
+          MaterialFriction:
+            []
+          BrakeTorque: 1500
+          HandbrakeTorque: 0
+          MaxSteerAngle: 30
+          Driven: true
+          TorqueSplit: 1
+        - Visual: 126
+          Axle: 1
+          AttachPosition:
+            - -1
+            - -0.150000006
+            - -1.29999995
+          SuspensionDirection:
+            - 0
+            - -1
+            - 0
+          Radius: 0.349999994
+          Width: 0.200000003
+          Mass: 20
+          MomentOfInertia: 1
+          SuspensionTravel: 0.300000012
+          SpringStiffness: 35000
+          SpringDamping: 4500
+          LongitudinalStiffness: 10000
+          LateralStiffness: 10000
+          FrictionVsSlip:
+            - 0
+            - 1
+            - 0.100000001
+            - 1
+            - 1
+            - 0.800000012
+          MaterialFriction:
+            []
+          BrakeTorque: 1500
+          HandbrakeTorque: 0
+          MaxSteerAngle: 0
+          Driven: true
+          TorqueSplit: 1
+        - Visual: 127
+          Axle: 1
+          AttachPosition:
+            - 1
+            - -0.150000006
+            - -1.29999995
+          SuspensionDirection:
+            - 0
+            - -1
+            - 0
+          Radius: 0.349999994
+          Width: 0.200000003
+          Mass: 20
+          MomentOfInertia: 1
+          SuspensionTravel: 0.300000012
+          SpringStiffness: 35000
+          SpringDamping: 4500
+          LongitudinalStiffness: 10000
+          LateralStiffness: 10000
+          FrictionVsSlip:
+            - 0
+            - 1
+            - 0.100000001
+            - 1
+            - 1
+            - 0.800000012
+          MaterialFriction:
+            []
+          BrakeTorque: 1500
+          HandbrakeTorque: 0
+          MaxSteerAngle: 0
+          Driven: true
+          TorqueSplit: 1
+      AntiRollBars:
+        []
+      DirectDriveTorque: 500
+      Ackermann: 1
+      TorqueCurve:
+        Keys:
+          - Time: 0
+            Value:
+              - 0.75
+              - 0.75
+              - 0.75
+              - 0.75
+            InTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            OutTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            Interpolation: 1
+          - Time: 0.40000000596046448
+            Value:
+              - 1
+              - 1
+              - 1
+              - 1
+            InTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            OutTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            Interpolation: 1
+          - Time: 1
+            Value:
+              - 0.600000024
+              - 0.600000024
+              - 0.600000024
+              - 0.600000024
+            InTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            OutTangent:
+              - 0
+              - 0
+              - 0
+              - 0
+            Interpolation: 1
+      MaxTorque: 500
+      MaxRpm: 6000
+      IdleRpm: 800
+      EngineMomentOfInertia: 1
+      EngineDamping: 0.150000006
+      GearRatios:
+        - 3.5
+        - 2.0999999
+        - 1.39999998
+        - 1
+        - 0.800000012
+      ReverseRatio: -3.5
+      FinalDrive: 4
+      SwitchTime: 0.25
+      UpShiftRatio: 0.800000012
+      DownShiftRatio: 0.300000012
+      ClutchStrength: 10
+      Differential: 0
+      TorqueBias: 3
+      RoadQuery: 0
+      RoadLayerMask: 4294967295
+      LowSpeedSubsteps: 3
+      HighSpeedSubsteps: 1
+      SubstepSpeedThreshold: 5
+      Throttle: 0
+      Brake: 0
+      Steer: 0
+      Handbrake: 0
+      TargetGear: 1
+      AutomaticGearbox: true
+    EditableMeshComponent:
+      Positions: ZmZmv5qZmb4AAADAZmZmv5qZmT4AAADAZmZmv5qZmT4AAABAZmZmv5qZmb4AAABAZmZmP5qZmb4AAADAZmZmP5qZmT4AAADAZmZmP5qZmT4AAABAZmZmP5qZmb4AAABA
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [1.79999995, 0.600000024, 4], Width: 1.79999995, Depth: 4, Height: 0.600000024, Radius: 0.899999976, Segments: 24}
+      Materials: [5300000000000005:0000000000000001]
+    ScriptComponent:
+      ClassName: PhysicsSample.Driver
+  - Entity: 124
+    Parent: 123
+    TagComponent:
+      Tag: Wheel 0
+    TransformComponent:
+      Position:
+        - -1
+        - -0.150000006
+        - 1.29999995
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: MzOzPq5H4b0AAAAAuMGvPq5H4b0714s9KI+lPq5H4b1bJwk+1v+UPq5H4b3KHUc+VG19Pq5H4b1UbX0+yh1HPq5H4b3W/5Q+WycJPq5H4b0oj6U+O9eLPa5H4b24wa8+RavFI65H4b0zM7M+O9eLva5H4b24wa8+WycJvq5H4b0oj6U+yh1Hvq5H4b3W/5Q+VG19vq5H4b1UbX0+1v+Uvq5H4b3KHUc+KI+lvq5H4b1bJwk+uMGvvq5H4b0714s9MzOzvq5H4b1Fq0UkuMGvvq5H4b0714u9KI+lvq5H4b1bJwm+1v+Uvq5H4b3KHUe+VG19vq5H4b1UbX2+yh1Hvq5H4b3W/5S+WycJvq5H4b0oj6W+O9eLva5H4b24wa++dECUpK5H4b0zM7O+O9eLPa5H4b24wa++WycJPq5H4b0oj6W+yh1HPq5H4b3W/5S+VG19Pq5H4b1UbX2+1v+UPq5H4b3KHUe+KI+lPq5H4b1bJwm+uMGvPq5H4b0714u9MzOzPq5H4T0AAAAAuMGvPq5H4T0714s9KI+lPq5H4T1bJwk+1v+UPq5H4T3KHUc+VG19Pq5H4T1UbX0+yh1HPq5H4T3W/5Q+WycJPq5H4T0oj6U+O9eLPa5H4T24wa8+RavFI65H4T0zM7M+O9eLva5H4T24wa8+WycJvq5H4T0oj6U+yh1Hvq5H4T3W/5Q+VG19vq5H4T1UbX0+1v+Uvq5H4T3KHUc+KI+lvq5H4T1bJwk+uMGvvq5H4T0714s9MzOzvq5H4T1Fq0UkuMGvvq5H4T0714u9KI+lvq5H4T1bJwm+1v+Uvq5H4T3KHUe+VG19vq5H4T1UbX2+yh1Hvq5H4T3W/5S+WycJvq5H4T0oj6W+O9eLva5H4T24wa++dECUpK5H4T0zM7O+O9eLPa5H4T24wa++WycJPq5H4T0oj6W+yh1HPq5H4T3W/5S+VG19Pq5H4T1UbX2+1v+UPq5H4T3KHUe+KI+lPq5H4T1bJwm+uMGvPq5H4T0714u9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.699999988, 0.219999999, 0.699999988], Width: 0.699999988, Depth: 0.699999988, Height: 0.219999999, Radius: 0.349999994, Segments: 24}
+      Materials: [530000000000000a:0000000000000001]
+  - Entity: 125
+    Parent: 123
+    TagComponent:
+      Tag: Wheel 1
+    TransformComponent:
+      Position:
+        - 1
+        - -0.150000006
+        - 1.29999995
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: MzOzPq5H4b0AAAAAuMGvPq5H4b0714s9KI+lPq5H4b1bJwk+1v+UPq5H4b3KHUc+VG19Pq5H4b1UbX0+yh1HPq5H4b3W/5Q+WycJPq5H4b0oj6U+O9eLPa5H4b24wa8+RavFI65H4b0zM7M+O9eLva5H4b24wa8+WycJvq5H4b0oj6U+yh1Hvq5H4b3W/5Q+VG19vq5H4b1UbX0+1v+Uvq5H4b3KHUc+KI+lvq5H4b1bJwk+uMGvvq5H4b0714s9MzOzvq5H4b1Fq0UkuMGvvq5H4b0714u9KI+lvq5H4b1bJwm+1v+Uvq5H4b3KHUe+VG19vq5H4b1UbX2+yh1Hvq5H4b3W/5S+WycJvq5H4b0oj6W+O9eLva5H4b24wa++dECUpK5H4b0zM7O+O9eLPa5H4b24wa++WycJPq5H4b0oj6W+yh1HPq5H4b3W/5S+VG19Pq5H4b1UbX2+1v+UPq5H4b3KHUe+KI+lPq5H4b1bJwm+uMGvPq5H4b0714u9MzOzPq5H4T0AAAAAuMGvPq5H4T0714s9KI+lPq5H4T1bJwk+1v+UPq5H4T3KHUc+VG19Pq5H4T1UbX0+yh1HPq5H4T3W/5Q+WycJPq5H4T0oj6U+O9eLPa5H4T24wa8+RavFI65H4T0zM7M+O9eLva5H4T24wa8+WycJvq5H4T0oj6U+yh1Hvq5H4T3W/5Q+VG19vq5H4T1UbX0+1v+Uvq5H4T3KHUc+KI+lvq5H4T1bJwk+uMGvvq5H4T0714s9MzOzvq5H4T1Fq0UkuMGvvq5H4T0714u9KI+lvq5H4T1bJwm+1v+Uvq5H4T3KHUe+VG19vq5H4T1UbX2+yh1Hvq5H4T3W/5S+WycJvq5H4T0oj6W+O9eLva5H4T24wa++dECUpK5H4T0zM7O+O9eLPa5H4T24wa++WycJPq5H4T0oj6W+yh1HPq5H4T3W/5S+VG19Pq5H4T1UbX2+1v+UPq5H4T3KHUe+KI+lPq5H4T1bJwm+uMGvPq5H4T0714u9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.699999988, 0.219999999, 0.699999988], Width: 0.699999988, Depth: 0.699999988, Height: 0.219999999, Radius: 0.349999994, Segments: 24}
+      Materials: [530000000000000a:0000000000000001]
+  - Entity: 126
+    Parent: 123
+    TagComponent:
+      Tag: Wheel 2
+    TransformComponent:
+      Position:
+        - -1
+        - -0.150000006
+        - -1.29999995
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: MzOzPq5H4b0AAAAAuMGvPq5H4b0714s9KI+lPq5H4b1bJwk+1v+UPq5H4b3KHUc+VG19Pq5H4b1UbX0+yh1HPq5H4b3W/5Q+WycJPq5H4b0oj6U+O9eLPa5H4b24wa8+RavFI65H4b0zM7M+O9eLva5H4b24wa8+WycJvq5H4b0oj6U+yh1Hvq5H4b3W/5Q+VG19vq5H4b1UbX0+1v+Uvq5H4b3KHUc+KI+lvq5H4b1bJwk+uMGvvq5H4b0714s9MzOzvq5H4b1Fq0UkuMGvvq5H4b0714u9KI+lvq5H4b1bJwm+1v+Uvq5H4b3KHUe+VG19vq5H4b1UbX2+yh1Hvq5H4b3W/5S+WycJvq5H4b0oj6W+O9eLva5H4b24wa++dECUpK5H4b0zM7O+O9eLPa5H4b24wa++WycJPq5H4b0oj6W+yh1HPq5H4b3W/5S+VG19Pq5H4b1UbX2+1v+UPq5H4b3KHUe+KI+lPq5H4b1bJwm+uMGvPq5H4b0714u9MzOzPq5H4T0AAAAAuMGvPq5H4T0714s9KI+lPq5H4T1bJwk+1v+UPq5H4T3KHUc+VG19Pq5H4T1UbX0+yh1HPq5H4T3W/5Q+WycJPq5H4T0oj6U+O9eLPa5H4T24wa8+RavFI65H4T0zM7M+O9eLva5H4T24wa8+WycJvq5H4T0oj6U+yh1Hvq5H4T3W/5Q+VG19vq5H4T1UbX0+1v+Uvq5H4T3KHUc+KI+lvq5H4T1bJwk+uMGvvq5H4T0714s9MzOzvq5H4T1Fq0UkuMGvvq5H4T0714u9KI+lvq5H4T1bJwm+1v+Uvq5H4T3KHUe+VG19vq5H4T1UbX2+yh1Hvq5H4T3W/5S+WycJvq5H4T0oj6W+O9eLva5H4T24wa++dECUpK5H4T0zM7O+O9eLPa5H4T24wa++WycJPq5H4T0oj6W+yh1HPq5H4T3W/5S+VG19Pq5H4T1UbX2+1v+UPq5H4T3KHUe+KI+lPq5H4T1bJwm+uMGvPq5H4T0714u9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.699999988, 0.219999999, 0.699999988], Width: 0.699999988, Depth: 0.699999988, Height: 0.219999999, Radius: 0.349999994, Segments: 24}
+      Materials: [530000000000000a:0000000000000001]
+  - Entity: 127
+    Parent: 123
+    TagComponent:
+      Tag: Wheel 3
+    TransformComponent:
+      Position:
+        - 1
+        - -0.150000006
+        - -1.29999995
+      Rotation:
+        - 0
+        - 0
+        - 1.57079637
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: MzOzPq5H4b0AAAAAuMGvPq5H4b0714s9KI+lPq5H4b1bJwk+1v+UPq5H4b3KHUc+VG19Pq5H4b1UbX0+yh1HPq5H4b3W/5Q+WycJPq5H4b0oj6U+O9eLPa5H4b24wa8+RavFI65H4b0zM7M+O9eLva5H4b24wa8+WycJvq5H4b0oj6U+yh1Hvq5H4b3W/5Q+VG19vq5H4b1UbX0+1v+Uvq5H4b3KHUc+KI+lvq5H4b1bJwk+uMGvvq5H4b0714s9MzOzvq5H4b1Fq0UkuMGvvq5H4b0714u9KI+lvq5H4b1bJwm+1v+Uvq5H4b3KHUe+VG19vq5H4b1UbX2+yh1Hvq5H4b3W/5S+WycJvq5H4b0oj6W+O9eLva5H4b24wa++dECUpK5H4b0zM7O+O9eLPa5H4b24wa++WycJPq5H4b0oj6W+yh1HPq5H4b3W/5S+VG19Pq5H4b1UbX2+1v+UPq5H4b3KHUe+KI+lPq5H4b1bJwm+uMGvPq5H4b0714u9MzOzPq5H4T0AAAAAuMGvPq5H4T0714s9KI+lPq5H4T1bJwk+1v+UPq5H4T3KHUc+VG19Pq5H4T1UbX0+yh1HPq5H4T3W/5Q+WycJPq5H4T0oj6U+O9eLPa5H4T24wa8+RavFI65H4T0zM7M+O9eLva5H4T24wa8+WycJvq5H4T0oj6U+yh1Hvq5H4T3W/5Q+VG19vq5H4T1UbX0+1v+Uvq5H4T3KHUc+KI+lvq5H4T1bJwk+uMGvvq5H4T0714s9MzOzvq5H4T1Fq0UkuMGvvq5H4T0714u9KI+lvq5H4T1bJwm+1v+Uvq5H4T3KHUe+VG19vq5H4T1UbX2+yh1Hvq5H4T3W/5S+WycJvq5H4T0oj6W+O9eLva5H4T24wa++dECUpK5H4T0zM7O+O9eLPa5H4T24wa++WycJPq5H4T0oj6W+yh1HPq5H4T3W/5S+VG19Pq5H4T1UbX2+1v+UPq5H4T3KHUe+KI+lPq5H4T1bJwm+uMGvPq5H4T0714u9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.699999988, 0.219999999, 0.699999988], Width: 0.699999988, Depth: 0.699999988, Height: 0.219999999, Radius: 0.349999994, Segments: 24}
+      Materials: [530000000000000a:0000000000000001]
+  - Entity: 999
+    TagComponent:
+      Tag: Scene Navigator
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ScriptComponent:
+      ClassName: PhysicsSample.NavVehicle

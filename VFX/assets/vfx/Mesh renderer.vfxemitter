@@ -1,0 +1,189 @@
+Version: 1
+Name: Particles
+Parent: 0000000000000000:0000000000000000
+Target: GPU
+Space: World
+Capacity: 192
+Deterministic: true
+FixedBounds: null
+CullDistance: 0
+DistancePolicy: PauseSpawning
+Stages:
+  EmitterUpdate:
+  - Guid: SpawnRate
+    Script: b0a6b05789834e6d:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Rate:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 40
+  ParticleSpawn:
+  - Guid: InitializeParticle
+    Script: 82f92b6d396e781e:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Color:
+        Kind: Literal
+        Value:
+          Type: color
+          Value:
+          - 3
+          - 0.649999976
+          - 0.129999995
+          - 1
+      Module.Lifetime:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 2.2
+      Module.SpriteSize:
+        Kind: Literal
+        Value:
+          Type: vec2
+          Value:
+          - 0.0599999987
+          - 0.0599999987
+  - Guid: ShapeLocation
+    Script: 855edced6692321f:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Radius:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.150000006
+  - Guid: AddVelocity
+    Script: 9f78bb98bc9effbc:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.ConeAngle:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.300000012
+      Module.Mode:
+        Kind: Literal
+        Value:
+          Type: int
+          Value: 2
+      Module.Speed:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 3
+      Module.Velocity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0
+          - 1
+          - 0
+  ParticleUpdate:
+  - Guid: ParticleState
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: GravityForce
+    Script: af3530c171414ce2:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Gravity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0
+          - -2.5
+          - 0
+  - Guid: SolveForcesAndVelocity
+    Script: b86ec98ca2055941:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: spin-debris
+    Script: 6500000000000005:0000000000000001
+    Enabled: true
+    Inputs: {}
+Attributes:
+- Name: Particles.Scale
+  Type: vec3
+  Default:
+    Type: vec3
+    Value:
+    - 1
+    - 1
+    - 1
+- Name: Particles.MeshOrientation
+  Type: quat
+  Default:
+    Type: quat
+    Value:
+    - 0
+    - 0
+    - 0
+    - 1
+- Name: Particles.MeshIndex
+  Type: int
+  Default:
+    Type: int
+    Value: 0
+Renderers:
+- Guid: sprite
+  Kind: Mesh
+  Material: 5300000000000002:0000000000000001
+  Facing: ViewPlane
+  Sort: EmitterOrder
+  SortAscending: false
+  CastShadows: false
+  LockedAxisEnable: false
+  LockedAxis:
+  - 0
+  - 0
+  - 1
+  Meshes:
+  - Mesh: 98ede1b2d2f81dfb:0000000000000002
+    Scale:
+    - 1
+    - 1
+    - 1
+    PivotOffset:
+    - 0
+    - 0
+    - 0
+    MaterialOverrides:
+    - Slot: 0
+      Material: 5300000000000002:0000000000000001
+  Pivot:
+  - 0.5
+  - 0.5
+  FacingVector:
+  - 0
+  - 0
+  - 1
+  AlignmentVector:
+  - 0
+  - 1
+  - 0
+  Rows: 1
+  Columns: 1
+  LightingNormal: CameraFacing
+  LightingEvaluation: PerPixel
+  Curvature: 1
+  ReceiveShadows: true
+  FrameBlending: false
+  DepthFadeDistance: 0
+  Bindings:
+    Color: Particles.Color
+    DynamicMaterialParameter: Particles.DynamicMaterialParameter
+    MeshIndex: Particles.MeshIndex
+    MeshOrientation: Particles.MeshOrientation
+    Position: Particles.Position
+    Scale: Particles.Scale
+    SpriteRotation: Particles.SpriteRotation
+    SpriteSize: Particles.SpriteSize
+    SubImageIndex: Particles.SubImageIndex
+    Velocity: Particles.Velocity
+Overrides: []
+AssetID: 6300000000000006:0000000000000001

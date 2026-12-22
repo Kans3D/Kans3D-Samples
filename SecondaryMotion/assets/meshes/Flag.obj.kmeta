@@ -1,0 +1,11 @@
+version: 3
+source_id: 606b5bb76dcc9341
+import:
+  importer: ""
+  settings:
+    animation.compression: optimal
+local_ids:
+  material:15:DefaultMaterial: 0000000000000001
+  mesh-object:4:Flag: 0000000000000002
+  mesh:4:Flag:material:15:DefaultMaterial: 0000000000000003
+  model:root: 0000000000000004

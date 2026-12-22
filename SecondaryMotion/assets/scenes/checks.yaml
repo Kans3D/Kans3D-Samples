@@ -1,0 +1,164 @@
+version: 1
+scenes:
+- scene: Hub.kans
+  steps: 1
+  checks:
+  - entity: Cloth Pedestal
+    kind: position
+    min:
+    - -3
+    - 0.4
+    - -3
+    max:
+    - -3
+    - 0.4
+    - -3
+  - entity: SpringBones Pedestal
+    kind: position
+    min:
+    - 3
+    - 0.4
+    - -3
+    max:
+    - 3
+    - 0.4
+    - -3
+- scene: Cloth.kans
+  steps: 180
+  checks:
+  - entity: Flag
+    kind: cloth_particle
+    rest:
+    - 2
+    - -1.2
+    - 0
+    distance: 0.15
+    min_y: 2
+    max_y: 4.8
+    step: 120
+  - entity: Flag
+    kind: cloth_pins
+    min: 14
+    tolerance: 0.001
+  - entity: Cape
+    kind: cloth_pins
+    min: 16
+    tolerance: 0.001
+  - entity: Cape
+    kind: cloth_clearance
+    tolerance: 0.015
+    step: 120
+  - entity: Cape
+    kind: cloth_clearance
+    tolerance: 0.015
+  - entity: Curtain
+    kind: cloth_particle
+    rest:
+    - 0
+    - -2.5
+    - 0
+    distance: 0.06
+    step: 105
+  - entity: Curtain
+    kind: cloth_pins
+    min: 24
+    tolerance: 0.001
+  - entity: Curtain
+    kind: cloth_clearance
+    tolerance: 0.015
+    step: 90
+  - entity: Mannequin
+    kind: moved
+    distance: 1
+  - entity: Curtain Ball
+    kind: position
+    min:
+    - 5.99
+    - 0.59
+    - -0.41
+    max:
+    - 6.01
+    - 0.61
+    - -0.39
+  - entity: Curtain Ball
+    kind: position
+    min:
+    - 5.99
+    - 0.59
+    - -4.01
+    max:
+    - 6.01
+    - 0.61
+    - -3.99
+    step: 90
+  - entity: Cape
+    kind: cloth_drape
+    reference: Mannequin
+    step: 180
+    min_drop: 0.8
+    min_behind: 0.15
+    min_thickness: 0.05
+    min_fold: 0.03
+    pins: 16
+  screenshot_step: 180
+- scene: SpringBones.kans
+  steps: 90
+  checks:
+  - entity: Ponytail 5
+    kind: spring_lag
+    reference: Head Turn
+    min: 0.03
+    max: 2
+    step: 60
+  - entity: Antenna Left 3
+    kind: spring_lag
+    reference: Head Turn
+    min: 0.01
+    max: 1
+  - entity: Antenna Right 3
+    kind: spring_lag
+    reference: Head Turn
+    min: 0.01
+    max: 1
+  - entity: Stiff 5
+    kind: spring_lag
+    reference: Stalk Base 0
+    min: 0.001
+    max: 0.8
+  - entity: Default 5
+    kind: spring_lag
+    reference: Stalk Base 1
+    min: 0.01
+    max: 1.5
+  - entity: Loose 5
+    kind: spring_lag
+    reference: Stalk Base 2
+    min: 0.01
+    max: 2
+# Scene switching: a number key in the hub, an arrow key and Esc back to the hub; the camera keeps its authored pose.
+- scene: Hub.kans
+  output: Hub-switch
+  steps: 40
+  actions:
+  - {step: 3, kind: key, key: "2", frames: 2}
+  - {step: 12, kind: key, key: Left, frames: 2}
+  - {step: 22, kind: key, key: Escape, frames: 2}
+  checks:
+  - {kind: loaded_scene, value: assets/scenes/SpringBones.kans, loads: 1, step: 10}
+  - {kind: loaded_scene, value: assets/scenes/Cloth.kans, loads: 2, step: 20}
+  - {kind: loaded_scene, value: assets/scenes/Hub.kans, loads: 3, step: 30}
+  - {entity: Main Camera, kind: position, min: [-0.001, 2.999, 9.999], max: [0.001, 3.001, 10.001], step: 40}
+# Orbit camera: right-drag orbits and the wheel zooms about the point the camera looks at; F returns to the authored pose.
+- scene: Hub.kans
+  output: Hub-orbit
+  steps: 26
+  actions:
+  - {step: 3, kind: mouse, button: 1, dx: 12, dy: 6, frames: 10}
+  - {step: 14, kind: mouse, scroll: 2}
+  - {step: 18, kind: key, key: F, frames: 2}
+  screenshots:
+  - {step: 16, name: orbited}
+  checks:
+  - {entity: Main Camera, kind: moved, distance: 0.5, step: 16}
+  - {entity: Main Camera, kind: rotated, radians: 0.3, step: 16}
+  - {entity: Main Camera, kind: position, min: [-0.001, 2.999, 9.999], max: [0.001, 3.001, 10.001], step: 24}

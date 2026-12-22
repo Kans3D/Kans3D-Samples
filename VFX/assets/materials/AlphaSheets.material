@@ -1,0 +1,21 @@
+magic: KansMaterial
+version: 4
+name: AlphaSheets
+shader: ''
+parameters:
+  BaseColor:
+  - 1
+  - 1
+  - 1
+  - 1
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor:
+  - 0.12
+  - 0.04
+  - 0.01
+  EmissiveIntensity: 0.3
+  VertexColorStrength: 1
+render:
+  alpha_mode: blend
+  double_sided: true

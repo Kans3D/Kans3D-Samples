@@ -1,0 +1,167 @@
+Version: 1
+Name: Particles
+Parent: 0000000000000000:0000000000000000
+Target: GPU
+Space: World
+Capacity: 192
+Deterministic: true
+FixedBounds: null
+CullDistance: 0
+DistancePolicy: PauseSpawning
+Stages:
+  EmitterUpdate:
+  - Guid: SpawnRate
+    Script: b0a6b05789834e6d:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Rate:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 40
+  ParticleSpawn:
+  - Guid: InitializeParticle
+    Script: 82f92b6d396e781e:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Color:
+        Kind: Literal
+        Value:
+          Type: color
+          Value:
+          - 3
+          - 0.649999976
+          - 0.129999995
+          - 1
+      Module.Lifetime:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 2.2
+      Module.SpriteSize:
+        Kind: Literal
+        Value:
+          Type: vec2
+          Value:
+          - 0.0599999987
+          - 0.0599999987
+  - Guid: ShapeLocation
+    Script: 855edced6692321f:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Radius:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.150000006
+  - Guid: AddVelocity
+    Script: 9f78bb98bc9effbc:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.ConeAngle:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.300000012
+      Module.Mode:
+        Kind: Literal
+        Value:
+          Type: int
+          Value: 2
+      Module.Speed:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.5
+      Module.Velocity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0
+          - 1
+          - 0
+  ParticleUpdate:
+  - Guid: ParticleState
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: ApplyVectorField
+    Script: a0500b239feb5945:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Field:
+        Kind: DataInterface
+        Binding:
+          Kind: VectorField
+          Tiling:
+          - Clamp
+          - Clamp
+          - Clamp
+          Intensity: 1
+          Asset: 6700000000000001:0000000000000001
+          Width: 0
+          Height: 0
+          Times: []
+          Values: []
+      Module.FieldTranslate:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - -2
+          - 1
+          - -6
+      Module.Tightness:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 1
+  - Guid: SolveForcesAndVelocity
+    Script: b86ec98ca2055941:0000000000000001
+    Enabled: true
+    Inputs: {}
+Attributes: []
+Renderers:
+- Guid: sprite
+  Kind: Sprite
+  Material: 530000000000000d:0000000000000001
+  Facing: ViewPlane
+  Sort: EmitterOrder
+  SortAscending: false
+  CastShadows: false
+  LockedAxisEnable: false
+  LockedAxis:
+  - 0
+  - 0
+  - 1
+  Meshes: []
+  Pivot:
+  - 0.5
+  - 0.5
+  FacingVector:
+  - 0
+  - 0
+  - 1
+  AlignmentVector:
+  - 0
+  - 1
+  - 0
+  Rows: 1
+  Columns: 1
+  LightingNormal: CameraFacing
+  LightingEvaluation: PerPixel
+  Curvature: 1
+  ReceiveShadows: true
+  FrameBlending: false
+  DepthFadeDistance: 0
+  Bindings:
+    Color: Particles.Color
+    DynamicMaterialParameter: Particles.DynamicMaterialParameter
+    Position: Particles.Position
+    SpriteRotation: Particles.SpriteRotation
+    SpriteSize: Particles.SpriteSize
+    SubImageIndex: Particles.SubImageIndex
+    Velocity: Particles.Velocity
+Overrides: []
+AssetID: 630000000000000c:0000000000000001

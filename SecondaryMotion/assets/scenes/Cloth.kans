@@ -1,0 +1,1713 @@
+Version: 1
+Scene: Cloth
+PostProcess:
+  Exposure: 1
+  Bloom:
+    Enabled: false
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.800000012
+    Scatter: 0.699999988
+    Tint:
+      - 1
+      - 1
+      - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ""
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Map: assets/textures/overcast_soil_puresky_4k.hdr
+  DiffuseIntensity: 0.600000024
+  SpecularIntensity: 0.600000024
+  ShowSkybox: false
+  BackgroundColor:
+    - 0.518000007
+    - 0.518000007
+    - 0.518000007
+Entities:
+  - Entity: 100
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Position:
+        - 0
+        - -0.100000001
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 0.100000001
+          - 20
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwc3MzD0AAKDBAACgQc3MzD0AAKDBAACgQc3MzD0AAKBBAACgwc3MzD0AAKBB
+      FaceSizes: BAAAAA==
+      Indices: AwAAAAIAAAABAAAAAAAAAA==
+      Shape: {Type: Plane, Size: [40, 0.200000003, 40], Width: 40, Depth: 40, Height: 0.200000003, Radius: 20, Segments: 24}
+      Materials: [5300000000000001:0000000000000001]
+  - Entity: 101
+    TagComponent:
+      Tag: Backdrop
+    TransformComponent:
+      Position:
+        - 0
+        - 6
+        - -14
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    RigidBodyComponent:
+      Type: 0
+      Mass: 1
+      AutoMass: false
+      CenterOfMassOffset:
+        - 0
+        - 0
+        - 0
+      LinearDamping: 0
+      AngularDamping: 0.0500000007
+      GravityScale: 1
+      LockLinear:
+        - false
+        - false
+        - false
+      LockAngular:
+        - false
+        - false
+        - false
+      ContinuousDetection: 0
+      Interpolation: 0
+      InitialLinearVelocity:
+        - 0
+        - 0
+        - 0
+      InitialAngularVelocity:
+        - 0
+        - 0
+        - 0
+      StartAwake: true
+      AffectedByWind: false
+      AffectedByFields: true
+      WindArea: 1
+      DragCoefficient: 1
+      AirDensity: 1.22500002
+      Layer: 0
+    BoxColliderComponent:
+      IsTrigger: false
+      Density: 1000
+      Material:
+        Asset: 0000000000000000:0000000000000000
+        UseDefault: true
+        Values:
+          StaticFriction: 0.600000024
+          DynamicFriction: 0.600000024
+          Restitution: 0
+          FrictionCombine: 0
+          RestitutionCombine: 0
+      Layer: ~
+      Shape:
+        HalfExtents:
+          - 20
+          - 6
+          - 0.0500000007
+        Offset:
+          Position:
+            - 0
+            - 0
+            - 0
+          Rotation:
+            - 1
+            - 0
+            - 0
+            - 0
+          Scale:
+            - 1
+            - 1
+            - 1
+    EditableMeshComponent:
+      Positions: AACgwQAAwMDNzEy9AACgwQAAwEDNzEy9AACgwQAAwEDNzEw9AACgwQAAwMDNzEw9AACgQQAAwMDNzEy9AACgQQAAwEDNzEy9AACgQQAAwEDNzEw9AACgQQAAwMDNzEw9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [40, 12, 0.100000001], Width: 40, Depth: 0.100000001, Height: 12, Radius: 20, Segments: 24}
+      Materials: [5300000000000004:0000000000000001]
+  - Entity: 102
+    TagComponent:
+      Tag: Main Camera
+    TransformComponent:
+      Position:
+        - 0
+        - 3
+        - 10
+      Rotation:
+        - -0.0767718926
+        - -0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    CameraComponent:
+      ProjectionType: 0
+      PerspectiveFOV: 50
+      PerspectiveNearClip: 0.100000001
+      PerspectiveFarClip: 300
+      OrthographicSize: 10
+      OrthographicNearClip: -1
+      OrthographicFarClip: 1
+      AspectRatio: 1
+      Primary: true
+      FixedAspectRatio: false
+    ScriptComponent:
+      ClassName: Sample.OrbitCamera
+  - Entity: 103
+    TagComponent:
+      Tag: Sun
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - -0.87266463
+        - 0.610865235
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    DirLightComponent:
+      Direction:
+        - -0.368687749
+        - -0.766044378
+        - -0.526540816
+      Diffuse_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Specular_Intensity:
+        - 1
+        - 0.956862748
+        - 0.898039222
+      Ambient_Intensity:
+        - 0
+        - 0
+        - 0
+      Shadows:
+        Enabled: true
+        Resolution: 2048
+        ConstantBias: 1.25
+        SlopeBias: 1.75
+        NormalOffset: 0.0199999996
+        Filter: 2
+        AngularRadius: 0.5
+        SourceRadius: 0.0500000007
+        Cascades: 4
+        Lambda: 0.75
+        MaxDistance: 80
+        Blend: 0.100000001
+  - Entity: 90
+    TagComponent:
+      Tag: Overlay
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    UIScreenComponent:
+      UI: 5400000000000002:0000000000000001
+      SortOrder: 0
+      Visible: true
+  - Entity: 104
+    TagComponent:
+      Tag: Flag Pole
+    TransformComponent:
+      Position:
+        - -5
+        - 2.5
+        - -3
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+      Positions: CtcjPQAAIMAAAAAAHrEgPQAAIMBztf87UV4XPQAAIMCgy3o8XToIPQAAIMCcDLY8arTnPAAAIMBqtOc8nAy2PAAAIMBdOgg9oMt6PAAAIMBRXhc9c7X/OwAAIMAesSA92bk0IgAAIMAK1yM9c7X/uwAAIMAesSA9oMt6vAAAIMBRXhc9nAy2vAAAIMBdOgg9arTnvAAAIMBqtOc8XToIvQAAIMCcDLY8UV4XvQAAIMCgy3o8HrEgvQAAIMBztf87CtcjvQAAIMDZubQiHrEgvQAAIMBztf+7UV4XvQAAIMCgy3q8XToIvQAAIMCcDLa8arTnvAAAIMBqtOe8nAy2vAAAIMBdOgi9oMt6vAAAIMBRXhe9c7X/uwAAIMAesSC9Y4sHowAAIMAK1yO9c7X/OwAAIMAesSC9oMt6PAAAIMBRXhe9nAy2PAAAIMBdOgi9arTnPAAAIMBqtOe8XToIPQAAIMCcDLa8UV4XPQAAIMCgy3q8HrEgPQAAIMBztf+7CtcjPQAAIEAAAAAAHrEgPQAAIEBztf87UV4XPQAAIECgy3o8XToIPQAAIECcDLY8arTnPAAAIEBqtOc8nAy2PAAAIEBdOgg9oMt6PAAAIEBRXhc9c7X/OwAAIEAesSA92bk0IgAAIEAK1yM9c7X/uwAAIEAesSA9oMt6vAAAIEBRXhc9nAy2vAAAIEBdOgg9arTnvAAAIEBqtOc8XToIvQAAIECcDLY8UV4XvQAAIECgy3o8HrEgvQAAIEBztf87CtcjvQAAIEDZubQiHrEgvQAAIEBztf+7UV4XvQAAIECgy3q8XToIvQAAIECcDLa8arTnvAAAIEBqtOe8nAy2vAAAIEBdOgi9oMt6vAAAIEBRXhe9c7X/uwAAIEAesSC9Y4sHowAAIEAK1yO9c7X/OwAAIEAesSC9oMt6PAAAIEBRXhe9nAy2PAAAIEBdOgi9arTnPAAAIEBqtOe8XToIPQAAIECcDLa8UV4XPQAAIECgy3q8HrEgPQAAIEBztf+7
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAgAAAAIAAAAA==
+      Indices: IAAAACEAAAABAAAAAAAAACEAAAAiAAAAAgAAAAEAAAAiAAAAIwAAAAMAAAACAAAAIwAAACQAAAAEAAAAAwAAACQAAAAlAAAABQAAAAQAAAAlAAAAJgAAAAYAAAAFAAAAJgAAACcAAAAHAAAABgAAACcAAAAoAAAACAAAAAcAAAAoAAAAKQAAAAkAAAAIAAAAKQAAACoAAAAKAAAACQAAACoAAAArAAAACwAAAAoAAAArAAAALAAAAAwAAAALAAAALAAAAC0AAAANAAAADAAAAC0AAAAuAAAADgAAAA0AAAAuAAAALwAAAA8AAAAOAAAALwAAADAAAAAQAAAADwAAADAAAAAxAAAAEQAAABAAAAAxAAAAMgAAABIAAAARAAAAMgAAADMAAAATAAAAEgAAADMAAAA0AAAAFAAAABMAAAA0AAAANQAAABUAAAAUAAAANQAAADYAAAAWAAAAFQAAADYAAAA3AAAAFwAAABYAAAA3AAAAOAAAABgAAAAXAAAAOAAAADkAAAAZAAAAGAAAADkAAAA6AAAAGgAAABkAAAA6AAAAOwAAABsAAAAaAAAAOwAAADwAAAAcAAAAGwAAADwAAAA9AAAAHQAAABwAAAA9AAAAPgAAAB4AAAAdAAAAPgAAAD8AAAAfAAAAHgAAAD8AAAAgAAAAAAAAAB8AAAAAAAAAAQAAAAIAAAADAAAABAAAAAUAAAAGAAAABwAAAAgAAAAJAAAACgAAAAsAAAAMAAAADQAAAA4AAAAPAAAAEAAAABEAAAASAAAAEwAAABQAAAAVAAAAFgAAABcAAAAYAAAAGQAAABoAAAAbAAAAHAAAAB0AAAAeAAAAHwAAAD8AAAA+AAAAPQAAADwAAAA7AAAAOgAAADkAAAA4AAAANwAAADYAAAA1AAAANAAAADMAAAAyAAAAMQAAADAAAAAvAAAALgAAAC0AAAAsAAAAKwAAACoAAAApAAAAKAAAACcAAAAmAAAAJQAAACQAAAAjAAAAIgAAACEAAAAgAAAA
+      Shape: {Type: Cylinder, Size: [0.0799999982, 5, 0.0799999982], Width: 0.0799999982, Depth: 0.0799999982, Height: 5, Radius: 0.0399999991, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 105
+    TagComponent:
+      Tag: Flag
+    TransformComponent:
+      Position:
+        - -5
+        - 4.80000019
+        - -3
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ClothComponent:
+      Asset: 6600000000000001:0000000000000001
+      Section: 0
+      Enabled: true
+      SubstepRate: 120
+      MaxSubsteps: 16
+      Iterations: 2
+      StretchCompliance: 1.00000001e-07
+      BendCompliance: 0.00999999978
+      TetherScale: 1
+      Damping: 0.0199999996
+      VelocityDrag: 0.0199999996
+      ParticleMass: 0.00999999978
+      AreaDensity: 0.119999997
+      GravityScale: 1
+      WindScale: 1
+      Lift: 0.100000001
+      Drag: 1
+      Center: 0
+      InertiaScale: 1
+      LinearInertiaLimit: 10
+      AngularInertiaLimit: 360
+      TeleportDistance: 2
+      TeleportRotation: 90
+      ColliderGroups:
+        []
+      Thickness: 0.00499999989
+      GroundPlane: true
+      GroundHeight: 0
+      DisableDistance: 0
+      SimulateWhenNotVisible: true
+      MaxDistanceScale: 1
+    MeshComponent:
+      Mesh: 606b5bb76dcc9341:0000000000000002
+      CastShadows: true
+      ReceiveShadows: true
+      Materials:
+        - 5300000000000002:0000000000000001
+  - Entity: 106
+    TagComponent:
+      Tag: Flag Wind
+    TransformComponent:
+      Position:
+        - -4
+        - 4
+        - -3
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    WindZoneComponent:
+      Direction:
+        - 1
+        - 0
+        - 0
+      Strength: 0.800000012
+      TurbulenceAmplitude: 0
+      TurbulenceFrequency: 1
+      Shape: 2
+      PulseMagnitude: 0
+      PulseFrequency: 1
+      Radius: 1
+      FalloffBand: 0.200000003
+      HalfExtents:
+        - 2
+        - 2
+        - 2
+      LayerMask: 4294967295
+      AffectMask: 2
+    ScriptComponent:
+      ClassName: Sample.Gusts
+  - Entity: 107
+    TagComponent:
+      Tag: Label Pinned flag
+    TransformComponent:
+      Position:
+        - -4
+        - 5.3499999
+        - -3
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Pinned flag
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 108
+    TagComponent:
+      Tag: Mannequin
+    TransformComponent:
+      Position:
+        - 2
+        - 0
+        - -2
+      Rotation:
+        - 0
+        - 3.14159265
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ScriptComponent:
+      ClassName: Sample.WalkCircle
+  - Entity: 109
+    Parent: 108
+    TagComponent:
+      Tag: Mannequin Body
+    TransformComponent:
+      Position:
+        - 0
+        - 0.899999976
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    MotionColliderComponent:
+      Shape:
+        Type: 1
+        Data:
+          Radius: 0.349999994
+          HalfHeight: 0.550000012
+          Direction: 1
+          Offset:
+            Position:
+              - 0
+              - 0
+              - 0
+            Rotation:
+              - 1
+              - 0
+              - 0
+              - 0
+            Scale:
+              - 1
+              - 1
+              - 1
+      Inside: false
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+        - {Face: 32, SmoothingGroup: 1}
+        - {Face: 33, SmoothingGroup: 1}
+        - {Face: 34, SmoothingGroup: 1}
+        - {Face: 35, SmoothingGroup: 1}
+        - {Face: 36, SmoothingGroup: 1}
+        - {Face: 37, SmoothingGroup: 1}
+        - {Face: 38, SmoothingGroup: 1}
+        - {Face: 39, SmoothingGroup: 1}
+        - {Face: 40, SmoothingGroup: 1}
+        - {Face: 41, SmoothingGroup: 1}
+        - {Face: 42, SmoothingGroup: 1}
+        - {Face: 43, SmoothingGroup: 1}
+        - {Face: 44, SmoothingGroup: 1}
+        - {Face: 45, SmoothingGroup: 1}
+        - {Face: 46, SmoothingGroup: 1}
+        - {Face: 47, SmoothingGroup: 1}
+        - {Face: 48, SmoothingGroup: 1}
+        - {Face: 49, SmoothingGroup: 1}
+        - {Face: 50, SmoothingGroup: 1}
+        - {Face: 51, SmoothingGroup: 1}
+        - {Face: 52, SmoothingGroup: 1}
+        - {Face: 53, SmoothingGroup: 1}
+        - {Face: 54, SmoothingGroup: 1}
+        - {Face: 55, SmoothingGroup: 1}
+        - {Face: 56, SmoothingGroup: 1}
+        - {Face: 57, SmoothingGroup: 1}
+        - {Face: 58, SmoothingGroup: 1}
+        - {Face: 59, SmoothingGroup: 1}
+        - {Face: 60, SmoothingGroup: 1}
+        - {Face: 61, SmoothingGroup: 1}
+        - {Face: 62, SmoothingGroup: 1}
+        - {Face: 63, SmoothingGroup: 1}
+        - {Face: 64, SmoothingGroup: 1}
+        - {Face: 65, SmoothingGroup: 1}
+        - {Face: 66, SmoothingGroup: 1}
+        - {Face: 67, SmoothingGroup: 1}
+        - {Face: 68, SmoothingGroup: 1}
+        - {Face: 69, SmoothingGroup: 1}
+        - {Face: 70, SmoothingGroup: 1}
+        - {Face: 71, SmoothingGroup: 1}
+        - {Face: 72, SmoothingGroup: 1}
+        - {Face: 73, SmoothingGroup: 1}
+        - {Face: 74, SmoothingGroup: 1}
+        - {Face: 75, SmoothingGroup: 1}
+        - {Face: 76, SmoothingGroup: 1}
+        - {Face: 77, SmoothingGroup: 1}
+        - {Face: 78, SmoothingGroup: 1}
+        - {Face: 79, SmoothingGroup: 1}
+        - {Face: 80, SmoothingGroup: 1}
+        - {Face: 81, SmoothingGroup: 1}
+        - {Face: 82, SmoothingGroup: 1}
+        - {Face: 83, SmoothingGroup: 1}
+        - {Face: 84, SmoothingGroup: 1}
+        - {Face: 85, SmoothingGroup: 1}
+        - {Face: 86, SmoothingGroup: 1}
+        - {Face: 87, SmoothingGroup: 1}
+        - {Face: 88, SmoothingGroup: 1}
+        - {Face: 89, SmoothingGroup: 1}
+        - {Face: 90, SmoothingGroup: 1}
+        - {Face: 91, SmoothingGroup: 1}
+        - {Face: 92, SmoothingGroup: 1}
+        - {Face: 93, SmoothingGroup: 1}
+        - {Face: 94, SmoothingGroup: 1}
+        - {Face: 95, SmoothingGroup: 1}
+        - {Face: 96, SmoothingGroup: 1}
+        - {Face: 97, SmoothingGroup: 1}
+        - {Face: 98, SmoothingGroup: 1}
+        - {Face: 99, SmoothingGroup: 1}
+        - {Face: 100, SmoothingGroup: 1}
+        - {Face: 101, SmoothingGroup: 1}
+        - {Face: 102, SmoothingGroup: 1}
+        - {Face: 103, SmoothingGroup: 1}
+        - {Face: 104, SmoothingGroup: 1}
+        - {Face: 105, SmoothingGroup: 1}
+        - {Face: 106, SmoothingGroup: 1}
+        - {Face: 107, SmoothingGroup: 1}
+        - {Face: 108, SmoothingGroup: 1}
+        - {Face: 109, SmoothingGroup: 1}
+        - {Face: 110, SmoothingGroup: 1}
+        - {Face: 111, SmoothingGroup: 1}
+        - {Face: 112, SmoothingGroup: 1}
+        - {Face: 113, SmoothingGroup: 1}
+        - {Face: 114, SmoothingGroup: 1}
+        - {Face: 115, SmoothingGroup: 1}
+        - {Face: 116, SmoothingGroup: 1}
+        - {Face: 117, SmoothingGroup: 1}
+        - {Face: 118, SmoothingGroup: 1}
+        - {Face: 119, SmoothingGroup: 1}
+        - {Face: 120, SmoothingGroup: 1}
+        - {Face: 121, SmoothingGroup: 1}
+        - {Face: 122, SmoothingGroup: 1}
+        - {Face: 123, SmoothingGroup: 1}
+        - {Face: 124, SmoothingGroup: 1}
+        - {Face: 125, SmoothingGroup: 1}
+        - {Face: 126, SmoothingGroup: 1}
+        - {Face: 127, SmoothingGroup: 1}
+        - {Face: 128, SmoothingGroup: 1}
+        - {Face: 129, SmoothingGroup: 1}
+        - {Face: 130, SmoothingGroup: 1}
+        - {Face: 131, SmoothingGroup: 1}
+        - {Face: 132, SmoothingGroup: 1}
+        - {Face: 133, SmoothingGroup: 1}
+        - {Face: 134, SmoothingGroup: 1}
+        - {Face: 135, SmoothingGroup: 1}
+        - {Face: 136, SmoothingGroup: 1}
+        - {Face: 137, SmoothingGroup: 1}
+        - {Face: 138, SmoothingGroup: 1}
+        - {Face: 139, SmoothingGroup: 1}
+        - {Face: 140, SmoothingGroup: 1}
+        - {Face: 141, SmoothingGroup: 1}
+        - {Face: 142, SmoothingGroup: 1}
+        - {Face: 143, SmoothingGroup: 1}
+        - {Face: 144, SmoothingGroup: 1}
+        - {Face: 145, SmoothingGroup: 1}
+        - {Face: 146, SmoothingGroup: 1}
+        - {Face: 147, SmoothingGroup: 1}
+        - {Face: 148, SmoothingGroup: 1}
+        - {Face: 149, SmoothingGroup: 1}
+        - {Face: 150, SmoothingGroup: 1}
+        - {Face: 151, SmoothingGroup: 1}
+        - {Face: 152, SmoothingGroup: 1}
+        - {Face: 153, SmoothingGroup: 1}
+        - {Face: 154, SmoothingGroup: 1}
+        - {Face: 155, SmoothingGroup: 1}
+        - {Face: 156, SmoothingGroup: 1}
+        - {Face: 157, SmoothingGroup: 1}
+        - {Face: 158, SmoothingGroup: 1}
+        - {Face: 159, SmoothingGroup: 1}
+        - {Face: 160, SmoothingGroup: 1}
+        - {Face: 161, SmoothingGroup: 1}
+        - {Face: 162, SmoothingGroup: 1}
+        - {Face: 163, SmoothingGroup: 1}
+        - {Face: 164, SmoothingGroup: 1}
+        - {Face: 165, SmoothingGroup: 1}
+        - {Face: 166, SmoothingGroup: 1}
+        - {Face: 167, SmoothingGroup: 1}
+        - {Face: 168, SmoothingGroup: 1}
+        - {Face: 169, SmoothingGroup: 1}
+        - {Face: 170, SmoothingGroup: 1}
+        - {Face: 171, SmoothingGroup: 1}
+        - {Face: 172, SmoothingGroup: 1}
+        - {Face: 173, SmoothingGroup: 1}
+        - {Face: 174, SmoothingGroup: 1}
+        - {Face: 175, SmoothingGroup: 1}
+        - {Face: 176, SmoothingGroup: 1}
+        - {Face: 177, SmoothingGroup: 1}
+        - {Face: 178, SmoothingGroup: 1}
+        - {Face: 179, SmoothingGroup: 1}
+        - {Face: 180, SmoothingGroup: 1}
+        - {Face: 181, SmoothingGroup: 1}
+        - {Face: 182, SmoothingGroup: 1}
+        - {Face: 183, SmoothingGroup: 1}
+        - {Face: 184, SmoothingGroup: 1}
+        - {Face: 185, SmoothingGroup: 1}
+        - {Face: 186, SmoothingGroup: 1}
+        - {Face: 187, SmoothingGroup: 1}
+        - {Face: 188, SmoothingGroup: 1}
+        - {Face: 189, SmoothingGroup: 1}
+        - {Face: 190, SmoothingGroup: 1}
+        - {Face: 191, SmoothingGroup: 1}
+        - {Face: 192, SmoothingGroup: 1}
+        - {Face: 193, SmoothingGroup: 1}
+        - {Face: 194, SmoothingGroup: 1}
+        - {Face: 195, SmoothingGroup: 1}
+        - {Face: 196, SmoothingGroup: 1}
+        - {Face: 197, SmoothingGroup: 1}
+        - {Face: 198, SmoothingGroup: 1}
+        - {Face: 199, SmoothingGroup: 1}
+        - {Face: 200, SmoothingGroup: 1}
+        - {Face: 201, SmoothingGroup: 1}
+        - {Face: 202, SmoothingGroup: 1}
+        - {Face: 203, SmoothingGroup: 1}
+        - {Face: 204, SmoothingGroup: 1}
+        - {Face: 205, SmoothingGroup: 1}
+        - {Face: 206, SmoothingGroup: 1}
+        - {Face: 207, SmoothingGroup: 1}
+        - {Face: 208, SmoothingGroup: 1}
+        - {Face: 209, SmoothingGroup: 1}
+        - {Face: 210, SmoothingGroup: 1}
+        - {Face: 211, SmoothingGroup: 1}
+        - {Face: 212, SmoothingGroup: 1}
+        - {Face: 213, SmoothingGroup: 1}
+        - {Face: 214, SmoothingGroup: 1}
+        - {Face: 215, SmoothingGroup: 1}
+        - {Face: 216, SmoothingGroup: 1}
+        - {Face: 217, SmoothingGroup: 1}
+        - {Face: 218, SmoothingGroup: 1}
+        - {Face: 219, SmoothingGroup: 1}
+        - {Face: 220, SmoothingGroup: 1}
+        - {Face: 221, SmoothingGroup: 1}
+        - {Face: 222, SmoothingGroup: 1}
+        - {Face: 223, SmoothingGroup: 1}
+        - {Face: 224, SmoothingGroup: 1}
+        - {Face: 225, SmoothingGroup: 1}
+        - {Face: 226, SmoothingGroup: 1}
+        - {Face: 227, SmoothingGroup: 1}
+        - {Face: 228, SmoothingGroup: 1}
+        - {Face: 229, SmoothingGroup: 1}
+        - {Face: 230, SmoothingGroup: 1}
+        - {Face: 231, SmoothingGroup: 1}
+        - {Face: 232, SmoothingGroup: 1}
+        - {Face: 233, SmoothingGroup: 1}
+        - {Face: 234, SmoothingGroup: 1}
+        - {Face: 235, SmoothingGroup: 1}
+        - {Face: 236, SmoothingGroup: 1}
+        - {Face: 237, SmoothingGroup: 1}
+        - {Face: 238, SmoothingGroup: 1}
+        - {Face: 239, SmoothingGroup: 1}
+        - {Face: 240, SmoothingGroup: 1}
+        - {Face: 241, SmoothingGroup: 1}
+        - {Face: 242, SmoothingGroup: 1}
+        - {Face: 243, SmoothingGroup: 1}
+        - {Face: 244, SmoothingGroup: 1}
+        - {Face: 245, SmoothingGroup: 1}
+        - {Face: 246, SmoothingGroup: 1}
+        - {Face: 247, SmoothingGroup: 1}
+        - {Face: 248, SmoothingGroup: 1}
+        - {Face: 249, SmoothingGroup: 1}
+        - {Face: 250, SmoothingGroup: 1}
+        - {Face: 251, SmoothingGroup: 1}
+        - {Face: 252, SmoothingGroup: 1}
+        - {Face: 253, SmoothingGroup: 1}
+        - {Face: 254, SmoothingGroup: 1}
+        - {Face: 255, SmoothingGroup: 1}
+        - {Face: 256, SmoothingGroup: 1}
+        - {Face: 257, SmoothingGroup: 1}
+        - {Face: 258, SmoothingGroup: 1}
+        - {Face: 259, SmoothingGroup: 1}
+        - {Face: 260, SmoothingGroup: 1}
+        - {Face: 261, SmoothingGroup: 1}
+        - {Face: 262, SmoothingGroup: 1}
+        - {Face: 263, SmoothingGroup: 1}
+        - {Face: 264, SmoothingGroup: 1}
+        - {Face: 265, SmoothingGroup: 1}
+        - {Face: 266, SmoothingGroup: 1}
+        - {Face: 267, SmoothingGroup: 1}
+        - {Face: 268, SmoothingGroup: 1}
+        - {Face: 269, SmoothingGroup: 1}
+        - {Face: 270, SmoothingGroup: 1}
+        - {Face: 271, SmoothingGroup: 1}
+        - {Face: 272, SmoothingGroup: 1}
+        - {Face: 273, SmoothingGroup: 1}
+        - {Face: 274, SmoothingGroup: 1}
+        - {Face: 275, SmoothingGroup: 1}
+        - {Face: 276, SmoothingGroup: 1}
+        - {Face: 277, SmoothingGroup: 1}
+        - {Face: 278, SmoothingGroup: 1}
+        - {Face: 279, SmoothingGroup: 1}
+        - {Face: 280, SmoothingGroup: 1}
+        - {Face: 281, SmoothingGroup: 1}
+        - {Face: 282, SmoothingGroup: 1}
+        - {Face: 283, SmoothingGroup: 1}
+        - {Face: 284, SmoothingGroup: 1}
+        - {Face: 285, SmoothingGroup: 1}
+        - {Face: 286, SmoothingGroup: 1}
+        - {Face: 287, SmoothingGroup: 1}
+        - {Face: 288, SmoothingGroup: 1}
+        - {Face: 289, SmoothingGroup: 1}
+        - {Face: 290, SmoothingGroup: 1}
+        - {Face: 291, SmoothingGroup: 1}
+        - {Face: 292, SmoothingGroup: 1}
+        - {Face: 293, SmoothingGroup: 1}
+        - {Face: 294, SmoothingGroup: 1}
+        - {Face: 295, SmoothingGroup: 1}
+        - {Face: 296, SmoothingGroup: 1}
+        - {Face: 297, SmoothingGroup: 1}
+        - {Face: 298, SmoothingGroup: 1}
+        - {Face: 299, SmoothingGroup: 1}
+        - {Face: 300, SmoothingGroup: 1}
+        - {Face: 301, SmoothingGroup: 1}
+        - {Face: 302, SmoothingGroup: 1}
+        - {Face: 303, SmoothingGroup: 1}
+        - {Face: 304, SmoothingGroup: 1}
+        - {Face: 305, SmoothingGroup: 1}
+        - {Face: 306, SmoothingGroup: 1}
+        - {Face: 307, SmoothingGroup: 1}
+        - {Face: 308, SmoothingGroup: 1}
+        - {Face: 309, SmoothingGroup: 1}
+        - {Face: 310, SmoothingGroup: 1}
+        - {Face: 311, SmoothingGroup: 1}
+        - {Face: 312, SmoothingGroup: 1}
+        - {Face: 313, SmoothingGroup: 1}
+        - {Face: 314, SmoothingGroup: 1}
+        - {Face: 315, SmoothingGroup: 1}
+        - {Face: 316, SmoothingGroup: 1}
+        - {Face: 317, SmoothingGroup: 1}
+        - {Face: 318, SmoothingGroup: 1}
+        - {Face: 319, SmoothingGroup: 1}
+        - {Face: 320, SmoothingGroup: 1}
+        - {Face: 321, SmoothingGroup: 1}
+        - {Face: 322, SmoothingGroup: 1}
+        - {Face: 323, SmoothingGroup: 1}
+        - {Face: 324, SmoothingGroup: 1}
+        - {Face: 325, SmoothingGroup: 1}
+        - {Face: 326, SmoothingGroup: 1}
+        - {Face: 327, SmoothingGroup: 1}
+        - {Face: 328, SmoothingGroup: 1}
+        - {Face: 329, SmoothingGroup: 1}
+        - {Face: 330, SmoothingGroup: 1}
+        - {Face: 331, SmoothingGroup: 1}
+        - {Face: 332, SmoothingGroup: 1}
+        - {Face: 333, SmoothingGroup: 1}
+        - {Face: 334, SmoothingGroup: 1}
+        - {Face: 335, SmoothingGroup: 1}
+        - {Face: 336, SmoothingGroup: 1}
+        - {Face: 337, SmoothingGroup: 1}
+        - {Face: 338, SmoothingGroup: 1}
+        - {Face: 339, SmoothingGroup: 1}
+        - {Face: 340, SmoothingGroup: 1}
+        - {Face: 341, SmoothingGroup: 1}
+        - {Face: 342, SmoothingGroup: 1}
+        - {Face: 343, SmoothingGroup: 1}
+        - {Face: 344, SmoothingGroup: 1}
+        - {Face: 345, SmoothingGroup: 1}
+        - {Face: 346, SmoothingGroup: 1}
+        - {Face: 347, SmoothingGroup: 1}
+        - {Face: 348, SmoothingGroup: 1}
+        - {Face: 349, SmoothingGroup: 1}
+        - {Face: 350, SmoothingGroup: 1}
+        - {Face: 351, SmoothingGroup: 1}
+        - {Face: 352, SmoothingGroup: 1}
+        - {Face: 353, SmoothingGroup: 1}
+        - {Face: 354, SmoothingGroup: 1}
+        - {Face: 355, SmoothingGroup: 1}
+        - {Face: 356, SmoothingGroup: 1}
+        - {Face: 357, SmoothingGroup: 1}
+        - {Face: 358, SmoothingGroup: 1}
+        - {Face: 359, SmoothingGroup: 1}
+        - {Face: 360, SmoothingGroup: 1}
+        - {Face: 361, SmoothingGroup: 1}
+        - {Face: 362, SmoothingGroup: 1}
+        - {Face: 363, SmoothingGroup: 1}
+        - {Face: 364, SmoothingGroup: 1}
+        - {Face: 365, SmoothingGroup: 1}
+        - {Face: 366, SmoothingGroup: 1}
+        - {Face: 367, SmoothingGroup: 1}
+        - {Face: 368, SmoothingGroup: 1}
+        - {Face: 369, SmoothingGroup: 1}
+        - {Face: 370, SmoothingGroup: 1}
+        - {Face: 371, SmoothingGroup: 1}
+        - {Face: 372, SmoothingGroup: 1}
+        - {Face: 373, SmoothingGroup: 1}
+        - {Face: 374, SmoothingGroup: 1}
+        - {Face: 375, SmoothingGroup: 1}
+        - {Face: 376, SmoothingGroup: 1}
+        - {Face: 377, SmoothingGroup: 1}
+        - {Face: 378, SmoothingGroup: 1}
+        - {Face: 379, SmoothingGroup: 1}
+        - {Face: 380, SmoothingGroup: 1}
+        - {Face: 381, SmoothingGroup: 1}
+        - {Face: 382, SmoothingGroup: 1}
+        - {Face: 383, SmoothingGroup: 1}
+      Positions: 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
+      FaceSizes: AwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: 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
+      Materials: [5300000000000005:0000000000000001]
+  - Entity: 110
+    Parent: 108
+    TagComponent:
+      Tag: Body Sphere
+    TransformComponent:
+      Position:
+        - 0
+        - 1.35000002
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    MotionColliderComponent:
+      Shape:
+        Type: 0
+        Data:
+          Radius: 0.379999995
+          Offset:
+            Position:
+              - 0
+              - 0
+              - 0
+            Rotation:
+              - 1
+              - 0
+              - 0
+              - 0
+            Scale:
+              - 1
+              - 1
+              - 1
+      Inside: false
+  - Entity: 111
+    Parent: 108
+    TagComponent:
+      Tag: Cape
+    TransformComponent:
+      Position:
+        - 0
+        - 1.64999998
+        - 0.400000006
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ClothComponent:
+      Asset: 6600000000000002:0000000000000001
+      Section: 0
+      Enabled: true
+      SubstepRate: 120
+      MaxSubsteps: 16
+      Iterations: 1
+      StretchCompliance: 1.00000001e-07
+      BendCompliance: 0.00100000005
+      TetherScale: 1.10000002
+      Damping: 0.0149999997
+      VelocityDrag: 0.0500000007
+      ParticleMass: 0.00999999978
+      AreaDensity: 0
+      GravityScale: 1
+      WindScale: 1.79999995
+      Lift: 0.300000012
+      Drag: 1.39999998
+      Center: 0
+      InertiaScale: 1
+      LinearInertiaLimit: 10
+      AngularInertiaLimit: 360
+      TeleportDistance: 2
+      TeleportRotation: 90
+      ColliderGroups:
+        - 108
+      Thickness: 0.00499999989
+      GroundPlane: true
+      GroundHeight: 0
+      DisableDistance: 0
+      SimulateWhenNotVisible: true
+      MaxDistanceScale: 1
+    MeshComponent:
+      Mesh: fe10af5ca5040b04:0000000000000002
+      CastShadows: true
+      ReceiveShadows: true
+      Materials:
+        - 5300000000000002:0000000000000001
+  - Entity: 112
+    TagComponent:
+      Tag: Label Cape preset
+    TransformComponent:
+      Position:
+        - 1.20000005
+        - 2.54999995
+        - -2
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Cape preset
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 113
+    TagComponent:
+      Tag: Curtain
+    TransformComponent:
+      Position:
+        - 6
+        - 2.5
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ClothComponent:
+      Asset: 6600000000000003:0000000000000001
+      Section: 0
+      Enabled: true
+      SubstepRate: 120
+      MaxSubsteps: 16
+      Iterations: 3
+      StretchCompliance: 1.00000001e-07
+      BendCompliance: 9.99999975e-05
+      TetherScale: 1
+      Damping: 0.0199999996
+      VelocityDrag: 0.100000001
+      ParticleMass: 0.00999999978
+      AreaDensity: 0
+      GravityScale: 1
+      WindScale: 1
+      Lift: 0.100000001
+      Drag: 1
+      Center: 0
+      InertiaScale: 1
+      LinearInertiaLimit: 10
+      AngularInertiaLimit: 360
+      TeleportDistance: 2
+      TeleportRotation: 90
+      ColliderGroups:
+        - 118
+      Thickness: 0.00499999989
+      GroundPlane: true
+      GroundHeight: 0
+      DisableDistance: 0
+      SimulateWhenNotVisible: true
+      MaxDistanceScale: 1
+    MeshComponent:
+      Mesh: 0482fddad6e219be:0000000000000002
+      CastShadows: true
+      ReceiveShadows: true
+      Materials:
+        - 5300000000000007:0000000000000001
+  - Entity: 114
+    TagComponent:
+      Tag: Label Collision
+    TransformComponent:
+      Position:
+        - 6
+        - 3.04999995
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    TextComponent:
+      Text: Collision
+      Font: ""
+      Language: ""
+      Size: 0.349999994
+      Color:
+        - 1
+        - 1
+        - 1
+        - 1
+      Horizontal: 1
+      Vertical: 0
+      WrapWidth: 0
+      BoxHeight: 0
+      LineSpacing: 1
+      LetterSpacing: 0
+      Overflow: 1
+      OutlineWidth: 0.0250000004
+      OutlineColor:
+        - 0
+        - 0
+        - 0
+        - 1
+      ShadowOffset:
+        - 0
+        - 0
+      ShadowSoftness: 0
+      ShadowColor:
+        - 0
+        - 0
+        - 0
+        - 0
+      Billboard: 1
+      AlwaysOnTop: false
+      DoubleSided: true
+      CastShadows: false
+  - Entity: 115
+    TagComponent:
+      Tag: Curtain Rail
+    TransformComponent:
+      Position:
+        - 6
+        - 2.5999999
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      Positions: mpnJvwrXI70K1yO9mpnJvwrXIz0K1yO9mpnJvwrXIz0K1yM9mpnJvwrXI70K1yM9mpnJPwrXI70K1yO9mpnJPwrXIz0K1yO9mpnJPwrXIz0K1yM9mpnJPwrXI70K1yM9
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [3.1500001, 0.0799999982, 0.0799999982], Width: 3.1500001, Depth: 0.0799999982, Height: 0.0799999982, Radius: 1.57500005, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 116
+    TagComponent:
+      Tag: Curtain Post -1
+    TransformComponent:
+      Position:
+        - 4.42000008
+        - 1.29999995
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      Positions: j8L1vGZmpr+PwvW8j8L1vGZmpj+PwvW8j8L1vGZmpj+PwvU8j8L1vGZmpr+PwvU8j8L1PGZmpr+PwvW8j8L1PGZmpj+PwvW8j8L1PGZmpj+PwvU8j8L1PGZmpr+PwvU8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [0.0599999987, 2.5999999, 0.0599999987], Width: 0.0599999987, Depth: 0.0599999987, Height: 2.5999999, Radius: 0.0299999993, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 117
+    TagComponent:
+      Tag: Curtain Post 1
+    TransformComponent:
+      Position:
+        - 7.57999992
+        - 1.29999995
+        - -4
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    EditableMeshComponent:
+      Positions: j8L1vGZmpr+PwvW8j8L1vGZmpj+PwvW8j8L1vGZmpj+PwvU8j8L1vGZmpr+PwvU8j8L1PGZmpr+PwvW8j8L1PGZmpj+PwvW8j8L1PGZmpj+PwvU8j8L1PGZmpr+PwvU8
+      FaceSizes: BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: AwAAAAIAAAABAAAAAAAAAAQAAAAFAAAABgAAAAcAAAAEAAAABwAAAAMAAAAAAAAAAQAAAAIAAAAGAAAABQAAAAEAAAAFAAAABAAAAAAAAAADAAAABwAAAAYAAAACAAAA
+      Shape: {Type: Cube, Size: [0.0599999987, 2.5999999, 0.0599999987], Width: 0.0599999987, Depth: 0.0599999987, Height: 2.5999999, Radius: 0.0299999993, Segments: 24}
+      Materials: [5300000000000003:0000000000000001]
+  - Entity: 118
+    TagComponent:
+      Tag: Curtain Ball
+    TransformComponent:
+      Position:
+        - 6
+        - 0.600000024
+        - -6.4000001
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    MotionColliderComponent:
+      Shape:
+        Type: 0
+        Data:
+          Radius: 0.600000024
+          Offset:
+            Position:
+              - 0
+              - 0
+              - 0
+            Rotation:
+              - 1
+              - 0
+              - 0
+              - 0
+            Scale:
+              - 1
+              - 1
+              - 1
+      Inside: false
+    EditableMeshComponent:
+      FaceAttributes:
+        - {Face: 0, SmoothingGroup: 1}
+        - {Face: 1, SmoothingGroup: 1}
+        - {Face: 2, SmoothingGroup: 1}
+        - {Face: 3, SmoothingGroup: 1}
+        - {Face: 4, SmoothingGroup: 1}
+        - {Face: 5, SmoothingGroup: 1}
+        - {Face: 6, SmoothingGroup: 1}
+        - {Face: 7, SmoothingGroup: 1}
+        - {Face: 8, SmoothingGroup: 1}
+        - {Face: 9, SmoothingGroup: 1}
+        - {Face: 10, SmoothingGroup: 1}
+        - {Face: 11, SmoothingGroup: 1}
+        - {Face: 12, SmoothingGroup: 1}
+        - {Face: 13, SmoothingGroup: 1}
+        - {Face: 14, SmoothingGroup: 1}
+        - {Face: 15, SmoothingGroup: 1}
+        - {Face: 16, SmoothingGroup: 1}
+        - {Face: 17, SmoothingGroup: 1}
+        - {Face: 18, SmoothingGroup: 1}
+        - {Face: 19, SmoothingGroup: 1}
+        - {Face: 20, SmoothingGroup: 1}
+        - {Face: 21, SmoothingGroup: 1}
+        - {Face: 22, SmoothingGroup: 1}
+        - {Face: 23, SmoothingGroup: 1}
+        - {Face: 24, SmoothingGroup: 1}
+        - {Face: 25, SmoothingGroup: 1}
+        - {Face: 26, SmoothingGroup: 1}
+        - {Face: 27, SmoothingGroup: 1}
+        - {Face: 28, SmoothingGroup: 1}
+        - {Face: 29, SmoothingGroup: 1}
+        - {Face: 30, SmoothingGroup: 1}
+        - {Face: 31, SmoothingGroup: 1}
+        - {Face: 32, SmoothingGroup: 1}
+        - {Face: 33, SmoothingGroup: 1}
+        - {Face: 34, SmoothingGroup: 1}
+        - {Face: 35, SmoothingGroup: 1}
+        - {Face: 36, SmoothingGroup: 1}
+        - {Face: 37, SmoothingGroup: 1}
+        - {Face: 38, SmoothingGroup: 1}
+        - {Face: 39, SmoothingGroup: 1}
+        - {Face: 40, SmoothingGroup: 1}
+        - {Face: 41, SmoothingGroup: 1}
+        - {Face: 42, SmoothingGroup: 1}
+        - {Face: 43, SmoothingGroup: 1}
+        - {Face: 44, SmoothingGroup: 1}
+        - {Face: 45, SmoothingGroup: 1}
+        - {Face: 46, SmoothingGroup: 1}
+        - {Face: 47, SmoothingGroup: 1}
+        - {Face: 48, SmoothingGroup: 1}
+        - {Face: 49, SmoothingGroup: 1}
+        - {Face: 50, SmoothingGroup: 1}
+        - {Face: 51, SmoothingGroup: 1}
+        - {Face: 52, SmoothingGroup: 1}
+        - {Face: 53, SmoothingGroup: 1}
+        - {Face: 54, SmoothingGroup: 1}
+        - {Face: 55, SmoothingGroup: 1}
+        - {Face: 56, SmoothingGroup: 1}
+        - {Face: 57, SmoothingGroup: 1}
+        - {Face: 58, SmoothingGroup: 1}
+        - {Face: 59, SmoothingGroup: 1}
+        - {Face: 60, SmoothingGroup: 1}
+        - {Face: 61, SmoothingGroup: 1}
+        - {Face: 62, SmoothingGroup: 1}
+        - {Face: 63, SmoothingGroup: 1}
+        - {Face: 64, SmoothingGroup: 1}
+        - {Face: 65, SmoothingGroup: 1}
+        - {Face: 66, SmoothingGroup: 1}
+        - {Face: 67, SmoothingGroup: 1}
+        - {Face: 68, SmoothingGroup: 1}
+        - {Face: 69, SmoothingGroup: 1}
+        - {Face: 70, SmoothingGroup: 1}
+        - {Face: 71, SmoothingGroup: 1}
+        - {Face: 72, SmoothingGroup: 1}
+        - {Face: 73, SmoothingGroup: 1}
+        - {Face: 74, SmoothingGroup: 1}
+        - {Face: 75, SmoothingGroup: 1}
+        - {Face: 76, SmoothingGroup: 1}
+        - {Face: 77, SmoothingGroup: 1}
+        - {Face: 78, SmoothingGroup: 1}
+        - {Face: 79, SmoothingGroup: 1}
+        - {Face: 80, SmoothingGroup: 1}
+        - {Face: 81, SmoothingGroup: 1}
+        - {Face: 82, SmoothingGroup: 1}
+        - {Face: 83, SmoothingGroup: 1}
+        - {Face: 84, SmoothingGroup: 1}
+        - {Face: 85, SmoothingGroup: 1}
+        - {Face: 86, SmoothingGroup: 1}
+        - {Face: 87, SmoothingGroup: 1}
+        - {Face: 88, SmoothingGroup: 1}
+        - {Face: 89, SmoothingGroup: 1}
+        - {Face: 90, SmoothingGroup: 1}
+        - {Face: 91, SmoothingGroup: 1}
+        - {Face: 92, SmoothingGroup: 1}
+        - {Face: 93, SmoothingGroup: 1}
+        - {Face: 94, SmoothingGroup: 1}
+        - {Face: 95, SmoothingGroup: 1}
+        - {Face: 96, SmoothingGroup: 1}
+        - {Face: 97, SmoothingGroup: 1}
+        - {Face: 98, SmoothingGroup: 1}
+        - {Face: 99, SmoothingGroup: 1}
+        - {Face: 100, SmoothingGroup: 1}
+        - {Face: 101, SmoothingGroup: 1}
+        - {Face: 102, SmoothingGroup: 1}
+        - {Face: 103, SmoothingGroup: 1}
+        - {Face: 104, SmoothingGroup: 1}
+        - {Face: 105, SmoothingGroup: 1}
+        - {Face: 106, SmoothingGroup: 1}
+        - {Face: 107, SmoothingGroup: 1}
+        - {Face: 108, SmoothingGroup: 1}
+        - {Face: 109, SmoothingGroup: 1}
+        - {Face: 110, SmoothingGroup: 1}
+        - {Face: 111, SmoothingGroup: 1}
+        - {Face: 112, SmoothingGroup: 1}
+        - {Face: 113, SmoothingGroup: 1}
+        - {Face: 114, SmoothingGroup: 1}
+        - {Face: 115, SmoothingGroup: 1}
+        - {Face: 116, SmoothingGroup: 1}
+        - {Face: 117, SmoothingGroup: 1}
+        - {Face: 118, SmoothingGroup: 1}
+        - {Face: 119, SmoothingGroup: 1}
+        - {Face: 120, SmoothingGroup: 1}
+        - {Face: 121, SmoothingGroup: 1}
+        - {Face: 122, SmoothingGroup: 1}
+        - {Face: 123, SmoothingGroup: 1}
+        - {Face: 124, SmoothingGroup: 1}
+        - {Face: 125, SmoothingGroup: 1}
+        - {Face: 126, SmoothingGroup: 1}
+        - {Face: 127, SmoothingGroup: 1}
+        - {Face: 128, SmoothingGroup: 1}
+        - {Face: 129, SmoothingGroup: 1}
+        - {Face: 130, SmoothingGroup: 1}
+        - {Face: 131, SmoothingGroup: 1}
+        - {Face: 132, SmoothingGroup: 1}
+        - {Face: 133, SmoothingGroup: 1}
+        - {Face: 134, SmoothingGroup: 1}
+        - {Face: 135, SmoothingGroup: 1}
+        - {Face: 136, SmoothingGroup: 1}
+        - {Face: 137, SmoothingGroup: 1}
+        - {Face: 138, SmoothingGroup: 1}
+        - {Face: 139, SmoothingGroup: 1}
+        - {Face: 140, SmoothingGroup: 1}
+        - {Face: 141, SmoothingGroup: 1}
+        - {Face: 142, SmoothingGroup: 1}
+        - {Face: 143, SmoothingGroup: 1}
+        - {Face: 144, SmoothingGroup: 1}
+        - {Face: 145, SmoothingGroup: 1}
+        - {Face: 146, SmoothingGroup: 1}
+        - {Face: 147, SmoothingGroup: 1}
+        - {Face: 148, SmoothingGroup: 1}
+        - {Face: 149, SmoothingGroup: 1}
+        - {Face: 150, SmoothingGroup: 1}
+        - {Face: 151, SmoothingGroup: 1}
+        - {Face: 152, SmoothingGroup: 1}
+        - {Face: 153, SmoothingGroup: 1}
+        - {Face: 154, SmoothingGroup: 1}
+        - {Face: 155, SmoothingGroup: 1}
+        - {Face: 156, SmoothingGroup: 1}
+        - {Face: 157, SmoothingGroup: 1}
+        - {Face: 158, SmoothingGroup: 1}
+        - {Face: 159, SmoothingGroup: 1}
+        - {Face: 160, SmoothingGroup: 1}
+        - {Face: 161, SmoothingGroup: 1}
+        - {Face: 162, SmoothingGroup: 1}
+        - {Face: 163, SmoothingGroup: 1}
+        - {Face: 164, SmoothingGroup: 1}
+        - {Face: 165, SmoothingGroup: 1}
+        - {Face: 166, SmoothingGroup: 1}
+        - {Face: 167, SmoothingGroup: 1}
+        - {Face: 168, SmoothingGroup: 1}
+        - {Face: 169, SmoothingGroup: 1}
+        - {Face: 170, SmoothingGroup: 1}
+        - {Face: 171, SmoothingGroup: 1}
+        - {Face: 172, SmoothingGroup: 1}
+        - {Face: 173, SmoothingGroup: 1}
+        - {Face: 174, SmoothingGroup: 1}
+        - {Face: 175, SmoothingGroup: 1}
+        - {Face: 176, SmoothingGroup: 1}
+        - {Face: 177, SmoothingGroup: 1}
+        - {Face: 178, SmoothingGroup: 1}
+        - {Face: 179, SmoothingGroup: 1}
+        - {Face: 180, SmoothingGroup: 1}
+        - {Face: 181, SmoothingGroup: 1}
+        - {Face: 182, SmoothingGroup: 1}
+        - {Face: 183, SmoothingGroup: 1}
+        - {Face: 184, SmoothingGroup: 1}
+        - {Face: 185, SmoothingGroup: 1}
+        - {Face: 186, SmoothingGroup: 1}
+        - {Face: 187, SmoothingGroup: 1}
+        - {Face: 188, SmoothingGroup: 1}
+        - {Face: 189, SmoothingGroup: 1}
+        - {Face: 190, SmoothingGroup: 1}
+        - {Face: 191, SmoothingGroup: 1}
+        - {Face: 192, SmoothingGroup: 1}
+        - {Face: 193, SmoothingGroup: 1}
+        - {Face: 194, SmoothingGroup: 1}
+        - {Face: 195, SmoothingGroup: 1}
+        - {Face: 196, SmoothingGroup: 1}
+        - {Face: 197, SmoothingGroup: 1}
+        - {Face: 198, SmoothingGroup: 1}
+        - {Face: 199, SmoothingGroup: 1}
+        - {Face: 200, SmoothingGroup: 1}
+        - {Face: 201, SmoothingGroup: 1}
+        - {Face: 202, SmoothingGroup: 1}
+        - {Face: 203, SmoothingGroup: 1}
+        - {Face: 204, SmoothingGroup: 1}
+        - {Face: 205, SmoothingGroup: 1}
+        - {Face: 206, SmoothingGroup: 1}
+        - {Face: 207, SmoothingGroup: 1}
+        - {Face: 208, SmoothingGroup: 1}
+        - {Face: 209, SmoothingGroup: 1}
+        - {Face: 210, SmoothingGroup: 1}
+        - {Face: 211, SmoothingGroup: 1}
+        - {Face: 212, SmoothingGroup: 1}
+        - {Face: 213, SmoothingGroup: 1}
+        - {Face: 214, SmoothingGroup: 1}
+        - {Face: 215, SmoothingGroup: 1}
+        - {Face: 216, SmoothingGroup: 1}
+        - {Face: 217, SmoothingGroup: 1}
+        - {Face: 218, SmoothingGroup: 1}
+        - {Face: 219, SmoothingGroup: 1}
+        - {Face: 220, SmoothingGroup: 1}
+        - {Face: 221, SmoothingGroup: 1}
+        - {Face: 222, SmoothingGroup: 1}
+        - {Face: 223, SmoothingGroup: 1}
+        - {Face: 224, SmoothingGroup: 1}
+        - {Face: 225, SmoothingGroup: 1}
+        - {Face: 226, SmoothingGroup: 1}
+        - {Face: 227, SmoothingGroup: 1}
+        - {Face: 228, SmoothingGroup: 1}
+        - {Face: 229, SmoothingGroup: 1}
+        - {Face: 230, SmoothingGroup: 1}
+        - {Face: 231, SmoothingGroup: 1}
+        - {Face: 232, SmoothingGroup: 1}
+        - {Face: 233, SmoothingGroup: 1}
+        - {Face: 234, SmoothingGroup: 1}
+        - {Face: 235, SmoothingGroup: 1}
+        - {Face: 236, SmoothingGroup: 1}
+        - {Face: 237, SmoothingGroup: 1}
+        - {Face: 238, SmoothingGroup: 1}
+        - {Face: 239, SmoothingGroup: 1}
+        - {Face: 240, SmoothingGroup: 1}
+        - {Face: 241, SmoothingGroup: 1}
+        - {Face: 242, SmoothingGroup: 1}
+        - {Face: 243, SmoothingGroup: 1}
+        - {Face: 244, SmoothingGroup: 1}
+        - {Face: 245, SmoothingGroup: 1}
+        - {Face: 246, SmoothingGroup: 1}
+        - {Face: 247, SmoothingGroup: 1}
+        - {Face: 248, SmoothingGroup: 1}
+        - {Face: 249, SmoothingGroup: 1}
+        - {Face: 250, SmoothingGroup: 1}
+        - {Face: 251, SmoothingGroup: 1}
+        - {Face: 252, SmoothingGroup: 1}
+        - {Face: 253, SmoothingGroup: 1}
+        - {Face: 254, SmoothingGroup: 1}
+        - {Face: 255, SmoothingGroup: 1}
+        - {Face: 256, SmoothingGroup: 1}
+        - {Face: 257, SmoothingGroup: 1}
+        - {Face: 258, SmoothingGroup: 1}
+        - {Face: 259, SmoothingGroup: 1}
+        - {Face: 260, SmoothingGroup: 1}
+        - {Face: 261, SmoothingGroup: 1}
+        - {Face: 262, SmoothingGroup: 1}
+        - {Face: 263, SmoothingGroup: 1}
+        - {Face: 264, SmoothingGroup: 1}
+        - {Face: 265, SmoothingGroup: 1}
+        - {Face: 266, SmoothingGroup: 1}
+        - {Face: 267, SmoothingGroup: 1}
+        - {Face: 268, SmoothingGroup: 1}
+        - {Face: 269, SmoothingGroup: 1}
+        - {Face: 270, SmoothingGroup: 1}
+        - {Face: 271, SmoothingGroup: 1}
+        - {Face: 272, SmoothingGroup: 1}
+        - {Face: 273, SmoothingGroup: 1}
+        - {Face: 274, SmoothingGroup: 1}
+        - {Face: 275, SmoothingGroup: 1}
+        - {Face: 276, SmoothingGroup: 1}
+        - {Face: 277, SmoothingGroup: 1}
+        - {Face: 278, SmoothingGroup: 1}
+        - {Face: 279, SmoothingGroup: 1}
+        - {Face: 280, SmoothingGroup: 1}
+        - {Face: 281, SmoothingGroup: 1}
+        - {Face: 282, SmoothingGroup: 1}
+        - {Face: 283, SmoothingGroup: 1}
+        - {Face: 284, SmoothingGroup: 1}
+        - {Face: 285, SmoothingGroup: 1}
+        - {Face: 286, SmoothingGroup: 1}
+        - {Face: 287, SmoothingGroup: 1}
+        - {Face: 288, SmoothingGroup: 1}
+        - {Face: 289, SmoothingGroup: 1}
+        - {Face: 290, SmoothingGroup: 1}
+        - {Face: 291, SmoothingGroup: 1}
+        - {Face: 292, SmoothingGroup: 1}
+        - {Face: 293, SmoothingGroup: 1}
+        - {Face: 294, SmoothingGroup: 1}
+        - {Face: 295, SmoothingGroup: 1}
+        - {Face: 296, SmoothingGroup: 1}
+        - {Face: 297, SmoothingGroup: 1}
+        - {Face: 298, SmoothingGroup: 1}
+        - {Face: 299, SmoothingGroup: 1}
+        - {Face: 300, SmoothingGroup: 1}
+        - {Face: 301, SmoothingGroup: 1}
+        - {Face: 302, SmoothingGroup: 1}
+        - {Face: 303, SmoothingGroup: 1}
+        - {Face: 304, SmoothingGroup: 1}
+        - {Face: 305, SmoothingGroup: 1}
+        - {Face: 306, SmoothingGroup: 1}
+        - {Face: 307, SmoothingGroup: 1}
+        - {Face: 308, SmoothingGroup: 1}
+        - {Face: 309, SmoothingGroup: 1}
+        - {Face: 310, SmoothingGroup: 1}
+        - {Face: 311, SmoothingGroup: 1}
+        - {Face: 312, SmoothingGroup: 1}
+        - {Face: 313, SmoothingGroup: 1}
+        - {Face: 314, SmoothingGroup: 1}
+        - {Face: 315, SmoothingGroup: 1}
+        - {Face: 316, SmoothingGroup: 1}
+        - {Face: 317, SmoothingGroup: 1}
+        - {Face: 318, SmoothingGroup: 1}
+        - {Face: 319, SmoothingGroup: 1}
+        - {Face: 320, SmoothingGroup: 1}
+        - {Face: 321, SmoothingGroup: 1}
+        - {Face: 322, SmoothingGroup: 1}
+        - {Face: 323, SmoothingGroup: 1}
+        - {Face: 324, SmoothingGroup: 1}
+        - {Face: 325, SmoothingGroup: 1}
+        - {Face: 326, SmoothingGroup: 1}
+        - {Face: 327, SmoothingGroup: 1}
+        - {Face: 328, SmoothingGroup: 1}
+        - {Face: 329, SmoothingGroup: 1}
+        - {Face: 330, SmoothingGroup: 1}
+        - {Face: 331, SmoothingGroup: 1}
+        - {Face: 332, SmoothingGroup: 1}
+        - {Face: 333, SmoothingGroup: 1}
+        - {Face: 334, SmoothingGroup: 1}
+        - {Face: 335, SmoothingGroup: 1}
+        - {Face: 336, SmoothingGroup: 1}
+        - {Face: 337, SmoothingGroup: 1}
+        - {Face: 338, SmoothingGroup: 1}
+        - {Face: 339, SmoothingGroup: 1}
+        - {Face: 340, SmoothingGroup: 1}
+        - {Face: 341, SmoothingGroup: 1}
+        - {Face: 342, SmoothingGroup: 1}
+        - {Face: 343, SmoothingGroup: 1}
+        - {Face: 344, SmoothingGroup: 1}
+        - {Face: 345, SmoothingGroup: 1}
+        - {Face: 346, SmoothingGroup: 1}
+        - {Face: 347, SmoothingGroup: 1}
+        - {Face: 348, SmoothingGroup: 1}
+        - {Face: 349, SmoothingGroup: 1}
+        - {Face: 350, SmoothingGroup: 1}
+        - {Face: 351, SmoothingGroup: 1}
+        - {Face: 352, SmoothingGroup: 1}
+        - {Face: 353, SmoothingGroup: 1}
+        - {Face: 354, SmoothingGroup: 1}
+        - {Face: 355, SmoothingGroup: 1}
+        - {Face: 356, SmoothingGroup: 1}
+        - {Face: 357, SmoothingGroup: 1}
+        - {Face: 358, SmoothingGroup: 1}
+        - {Face: 359, SmoothingGroup: 1}
+        - {Face: 360, SmoothingGroup: 1}
+        - {Face: 361, SmoothingGroup: 1}
+        - {Face: 362, SmoothingGroup: 1}
+        - {Face: 363, SmoothingGroup: 1}
+        - {Face: 364, SmoothingGroup: 1}
+        - {Face: 365, SmoothingGroup: 1}
+        - {Face: 366, SmoothingGroup: 1}
+        - {Face: 367, SmoothingGroup: 1}
+        - {Face: 368, SmoothingGroup: 1}
+        - {Face: 369, SmoothingGroup: 1}
+        - {Face: 370, SmoothingGroup: 1}
+        - {Face: 371, SmoothingGroup: 1}
+        - {Face: 372, SmoothingGroup: 1}
+        - {Face: 373, SmoothingGroup: 1}
+        - {Face: 374, SmoothingGroup: 1}
+        - {Face: 375, SmoothingGroup: 1}
+        - {Face: 376, SmoothingGroup: 1}
+        - {Face: 377, SmoothingGroup: 1}
+        - {Face: 378, SmoothingGroup: 1}
+        - {Face: 379, SmoothingGroup: 1}
+        - {Face: 380, SmoothingGroup: 1}
+        - {Face: 381, SmoothingGroup: 1}
+        - {Face: 382, SmoothingGroup: 1}
+        - {Face: 383, SmoothingGroup: 1}
+      Positions: AAAAAJqZGT8AAAAAAAAAAJqZGb8AAAAAHLrvPQymFj8AAAAA+Y7nPQymFj8DL/g8E5zPPQymFj8cum89OIOpPQymFj84g6k9HLpvPQymFj8TnM89Ay/4PAymFj/5juc9kjcEIwymFj8cuu89Ay/4vAymFj/5juc9HLpvvQymFj8TnM89OIOpvQymFj84g6k9E5zPvQymFj8cum89+Y7nvQymFj8DL/g8HLrvvQymFj+SN4Qj+Y7nvQymFj8DL/i8E5zPvQymFj8cum+9OIOpvQymFj84g6m9HLpvvQymFj8TnM+9Ay/4vAymFj/5jue9XFPGowymFj8cuu+9Ay/4PAymFj/5jue9HLpvPQymFj8TnM+9OIOpPQymFj84g6m9E5zPPQymFj8cum+9+Y7nPQymFj8DL/i85x5rPmzoDT8AAAAA8htjPmzoDT81anM92p5LPmzoDT/nHus9ZUEmPmzoDT9lQSY+5x7rPWzoDT/anks+NWpzPWzoDT/yG2M+NK2BI2zoDT/nHms+NWpzvWzoDT/yG2M+5x7rvWzoDT/anks+ZUEmvmzoDT9lQSY+2p5LvmzoDT/nHus98htjvmzoDT81anM95x5rvmzoDT80rQEk8htjvmzoDT81anO92p5LvmzoDT/nHuu9ZUEmvmzoDT9lQSa+5x7rvWzoDT/anku+NWpzvWzoDT/yG2O+zoNCpGzoDT/nHmu+NWpzPWzoDT/yG2O+5x7rPWzoDT/anku+ZUEmPmzoDT9lQSa+2p5LPmzoDT/nHuu98htjPmzoDT81anO906uqPm9t/z4AAAAAENukPm9t/z4bsbA9O86TPm9t/z7Tqyo+kl1xPm9t/z6SXXE+06sqPm9t/z47zpM+G7GwPW9t/z4Q26Q+3kK8I29t/z7Tq6o+G7GwvW9t/z4Q26Q+06sqvm9t/z47zpM+kl1xvm9t/z6SXXE+O86Tvm9t/z7Tqyo+ENukvm9t/z4bsbA906uqvm9t/z7eQjwkENukvm9t/z4bsbC9O86Tvm9t/z7Tqyq+kl1xvm9t/z6SXXG+06sqvm9t/z47zpO+G7GwvW9t/z4Q26S+JzKNpG9t/z7Tq6q+G7GwPW9t/z4Q26S+06sqPm9t/z47zpO+kl1xPm9t/z6SXXG+O86TPm9t/z7Tqyq+ENukPm9t/z4bsbC9JDnZPiQ52T4AAAAATtLRPiQ52T7S4uA97h68PiQ52T4kOVk+mpmZPiQ52T6amZk+JDlZPiQ52T7uHrw+0uLgPSQ52T5O0tE+bpzvIyQ52T4kOdk+0uLgvSQ52T5O0tE+JDlZviQ52T7uHrw+mpmZviQ52T6amZk+7h68viQ52T4kOVk+TtLRviQ52T7S4uA9JDnZviQ52T5unG8kTtLRviQ52T7S4uC97h68viQ52T4kOVm+mpmZviQ52T6amZm+JDlZviQ52T7uHry+0uLgvSQ52T5O0tG+UrWzpCQ52T4kOdm+0uLgPSQ52T5O0tG+JDlZPiQ52T7uHry+mpmZPiQ52T6amZm+7h68PiQ52T4kOVm+TtLRPiQ52T7S4uC9b23/PtOrqj4AAAAAWLn2PtOrqj4QOAQ+6TTdPtOrqj5vbX8+UJ20PtOrqj5QnbQ+b21/PtOrqj7pNN0+EDgEPtOrqj5YufY+XOAMJNOrqj5vbf8+EDgEvtOrqj5YufY+b21/vtOrqj7pNN0+UJ20vtOrqj5QnbQ+6TTdvtOrqj5vbX8+WLn2vtOrqj4QOAQ+b23/vtOrqj5c4IwkWLn2vtOrqj4QOAS+6TTdvtOrqj5vbX++UJ20vtOrqj5QnbS+b21/vtOrqj7pNN2+EDgEvtOrqj5Yufa+iVDTpNOrqj5vbf++EDgEPtOrqj5Yufa+b21/PtOrqj7pNN2+UJ20PtOrqj5QnbS+6TTdPtOrqj5vbX++WLn2PtOrqj4QOAS+bOgNP+ceaz4AAAAAkBIJP+ceaz7z6RI+rMr1Puceaz5s6I0+JrDIPuceaz4msMg+bOiNPuceaz6syvU+8+kSPuceaz6QEgk/kYgcJOceaz5s6A0/8+kSvuceaz6QEgk/bOiNvuceaz6syvU+JrDIvuceaz4msMg+rMr1vuceaz5s6I0+kBIJv+ceaz7z6RI+bOgNv+ceaz6RiJwkkBIJv+ceaz7z6RK+rMr1vuceaz5s6I2+JrDIvuceaz4msMi+bOiNvuceaz6syvW+8+kSvuceaz6QEgm/2czqpOceaz5s6A2/8+kSPuceaz6QEgm/bOiNPuceaz6syvW+JrDIPuceaz4msMi+rMr1Puceaz5s6I2+kBIJP+ceaz7z6RK+DKYWPxy67z0AAAAA8YMRPxy67z2C9hs+LXcCPxy67z0MppY+oAzVPhy67z2gDNU+DKaWPhy67z0tdwI/gvYbPhy67z3xgxE/zywmJBy67z0MphY/gvYbvhy67z3xgxE/DKaWvhy67z0tdwI/oAzVvhy67z2gDNU+LXcCvxy67z0MppY+8YMRvxy67z2C9hs+DKYWvxy67z3PLKYk8YMRvxy67z2C9hu+LXcCvxy67z0Mppa+oAzVvhy67z2gDNW+DKaWvhy67z0tdwK/gvYbvhy67z3xgxG/N0P5pBy67z0Mpha/gvYbPhy67z3xgxG/DKaWPhy67z0tdwK/oAzVPhy67z2gDNW+LXcCPxy67z0Mppa+8YMRPxy67z2C9hu+mpkZPzxuKSQAAAAAwF0UPzxuKSS4BB8+ggUFPzxuKSSamZk+JDnZPjxuKSQkOdk+mpmZPjxuKSSCBQU/uAQfPjxuKSTAXRQ/PG4pJDxuKSSamRk/uAQfvjxuKSTAXRQ/mpmZvjxuKSSCBQU/JDnZvjxuKSQkOdk+ggUFvzxuKSSamZk+wF0UvzxuKSS4BB8+mpkZvzxuKSQ8bqkkwF0UvzxuKSS4BB++ggUFvzxuKSSamZm+JDnZvjxuKSQkOdm+mpmZvjxuKSSCBQW/uAQfvjxuKSTAXRS/WiX+pDxuKSSamRm/uAQfPjxuKSTAXRS/mpmZPjxuKSSCBQW/JDnZPjxuKSQkOdm+ggUFPzxuKSSamZm+wF0UPzxuKSS4BB++DKYWPxy6770AAAAA8YMRPxy6772C9hs+LXcCPxy6770MppY+oAzVPhy6772gDNU+DKaWPhy6770tdwI/gvYbPhy6773xgxE/zywmJBy6770MphY/gvYbvhy6773xgxE/DKaWvhy6770tdwI/oAzVvhy6772gDNU+LXcCvxy6770MppY+8YMRvxy6772C9hs+DKYWvxy6773PLKYk8YMRvxy6772C9hu+LXcCvxy6770Mppa+oAzVvhy6772gDNW+DKaWvhy6770tdwK/gvYbvhy6773xgxG/N0P5pBy6770Mpha/gvYbPhy6773xgxG/DKaWPhy6770tdwK/oAzVPhy6772gDNW+LXcCPxy6770Mppa+8YMRPxy6772C9hu+bOgNP+cea74AAAAAkBIJP+cea77z6RI+rMr1Pucea75s6I0+JrDIPucea74msMg+bOiNPucea76syvU+8+kSPucea76QEgk/kYgcJOcea75s6A0/8+kSvucea76QEgk/bOiNvucea76syvU+JrDIvucea74msMg+rMr1vucea75s6I0+kBIJv+cea77z6RI+bOgNv+cea76RiJwkkBIJv+cea77z6RK+rMr1vucea75s6I2+JrDIvucea74msMi+bOiNvucea76syvW+8+kSvucea76QEgm/2czqpOcea75s6A2/8+kSPucea76QEgm/bOiNPucea76syvW+JrDIPucea74msMi+rMr1Pucea75s6I2+kBIJP+cea77z6RK+b23/PtOrqr4AAAAAWLn2PtOrqr4QOAQ+6TTdPtOrqr5vbX8+UJ20PtOrqr5QnbQ+b21/PtOrqr7pNN0+EDgEPtOrqr5YufY+XOAMJNOrqr5vbf8+EDgEvtOrqr5YufY+b21/vtOrqr7pNN0+UJ20vtOrqr5QnbQ+6TTdvtOrqr5vbX8+WLn2vtOrqr4QOAQ+b23/vtOrqr5c4IwkWLn2vtOrqr4QOAS+6TTdvtOrqr5vbX++UJ20vtOrqr5QnbS+b21/vtOrqr7pNN2+EDgEvtOrqr5Yufa+iVDTpNOrqr5vbf++EDgEPtOrqr5Yufa+b21/PtOrqr7pNN2+UJ20PtOrqr5QnbS+6TTdPtOrqr5vbX++WLn2PtOrqr4QOAS+JDnZPiQ52b4AAAAATtLRPiQ52b7S4uA97h68PiQ52b4kOVk+mpmZPiQ52b6amZk+JDlZPiQ52b7uHrw+0uLgPSQ52b5O0tE+bpzvIyQ52b4kOdk+0uLgvSQ52b5O0tE+JDlZviQ52b7uHrw+mpmZviQ52b6amZk+7h68viQ52b4kOVk+TtLRviQ52b7S4uA9JDnZviQ52b5unG8kTtLRviQ52b7S4uC97h68viQ52b4kOVm+mpmZviQ52b6amZm+JDlZviQ52b7uHry+0uLgvSQ52b5O0tG+UrWzpCQ52b4kOdm+0uLgPSQ52b5O0tG+JDlZPiQ52b7uHry+mpmZPiQ52b6amZm+7h68PiQ52b4kOVm+TtLRPiQ52b7S4uC906uqPm9t/74AAAAAENukPm9t/74bsbA9O86TPm9t/77Tqyo+kl1xPm9t/76SXXE+06sqPm9t/747zpM+G7GwPW9t/74Q26Q+3kK8I29t/77Tq6o+G7GwvW9t/74Q26Q+06sqvm9t/747zpM+kl1xvm9t/76SXXE+O86Tvm9t/77Tqyo+ENukvm9t/74bsbA906uqvm9t/77eQjwkENukvm9t/74bsbC9O86Tvm9t/77Tqyq+kl1xvm9t/76SXXG+06sqvm9t/747zpO+G7GwvW9t/74Q26S+JzKNpG9t/77Tq6q+G7GwPW9t/74Q26S+06sqPm9t/747zpO+kl1xPm9t/76SXXG+O86TPm9t/77Tqyq+ENukPm9t/74bsbC95x5rPmzoDb8AAAAA8htjPmzoDb81anM92p5LPmzoDb/nHus9ZUEmPmzoDb9lQSY+5x7rPWzoDb/anks+NWpzPWzoDb/yG2M+NK2BI2zoDb/nHms+NWpzvWzoDb/yG2M+5x7rvWzoDb/anks+ZUEmvmzoDb9lQSY+2p5LvmzoDb/nHus98htjvmzoDb81anM95x5rvmzoDb80rQEk8htjvmzoDb81anO92p5LvmzoDb/nHuu9ZUEmvmzoDb9lQSa+5x7rvWzoDb/anku+NWpzvWzoDb/yG2O+zoNCpGzoDb/nHmu+NWpzPWzoDb/yG2O+5x7rPWzoDb/anku+ZUEmPmzoDb9lQSa+2p5LPmzoDb/nHuu98htjPmzoDb81anO9HLrvPQymFr8AAAAA+Y7nPQymFr8DL/g8E5zPPQymFr8cum89OIOpPQymFr84g6k9HLpvPQymFr8TnM89Ay/4PAymFr/5juc9kjcEIwymFr8cuu89Ay/4vAymFr/5juc9HLpvvQymFr8TnM89OIOpvQymFr84g6k9E5zPvQymFr8cum89+Y7nvQymFr8DL/g8HLrvvQymFr+SN4Qj+Y7nvQymFr8DL/i8E5zPvQymFr8cum+9OIOpvQymFr84g6m9HLpvvQymFr8TnM+9Ay/4vAymFr/5jue9XFPGowymFr8cuu+9Ay/4PAymFr/5jue9HLpvPQymFr8TnM+9OIOpPQymFr84g6m9E5zPPQymFr8cum+9+Y7nPQymFr8DL/i8
+      FaceSizes: AwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAAAwAAAAMAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAMAAAADAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAADAAAAAwAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA
+      Indices: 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
+      Shape: {Type: Sphere, Size: [1.20000005, 1.20000005, 1.20000005], Width: 1.20000005, Depth: 1.20000005, Height: 1.20000005, Radius: 0.600000024, Segments: 24}
+      Materials: [5300000000000002:0000000000000001]
+    ScriptComponent:
+      ClassName: Sample.RollThrough
+  - Entity: 999
+    TagComponent:
+      Tag: Scene Navigator
+    TransformComponent:
+      Position:
+        - 0
+        - 0
+        - 0
+      Rotation:
+        - 0
+        - 0
+        - 0
+      Scale:
+        - 1
+        - 1
+        - 1
+    ScriptComponent:
+      ClassName: Sample.NavCloth

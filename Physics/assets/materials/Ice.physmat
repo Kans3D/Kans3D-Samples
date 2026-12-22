@@ -1,0 +1,5 @@
+StaticFriction: 0.02
+DynamicFriction: 0.02
+Restitution: 0
+FrictionCombine: Min
+RestitutionCombine: Max

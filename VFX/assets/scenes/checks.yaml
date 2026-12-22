@@ -1,0 +1,329 @@
+version: 1
+scenes:
+- scene: Gallery.kans
+  steps: 180
+  checks:
+  - entity: Sparks fountain
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Ribbon trails
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Mesh renderer
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Mesh surface sampling
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Curl-noise swirl
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Vector-field flow
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Sorting test
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 120
+  - entity: Event chain
+    kind: particles
+    emitter: Rocket
+    min: 0
+  - entity: Event chain
+    kind: particles
+    emitter: Sparks
+    min: 8
+  - entity: Ribbon trails
+    kind: moved
+    distance: 0.1
+  - entity: Mesh surface sampling
+    kind: rotated
+    radians: 1
+  - entity: Sparks fountain
+    kind: particles_above
+    emitter: Main
+    y: 1
+    min: 20
+    step: 120
+  - entity: Curl-noise swirl
+    kind: particles_above
+    emitter: Main
+    y: 0.6
+    min: 20
+    step: 120
+- scene: Collision.kans
+  steps: 180
+  checks:
+  - entity: Collision Lane 0
+    kind: particles
+    emitter: Sparks
+    min: 20
+    step: 120
+  - entity: Collision Lane 1
+    kind: particles
+    emitter: Sparks
+    min: 20
+    step: 120
+  - entity: Collision Lane 2
+    kind: particles
+    emitter: Sparks
+    min: 20
+    step: 120
+  - entity: Collision Lane 0
+    kind: particles
+    emitter: Puffs
+    min: 0
+  - entity: Collision Lane 1
+    kind: particles
+    emitter: Puffs
+    min: 0
+  - entity: Collision Lane 2
+    kind: particles
+    emitter: Puffs
+    min: 0
+  - entity: Collision Lane 0
+    kind: particle_clearance
+    emitter: Sparks
+    min: 20
+    min_y: 0.015
+    tolerance: 0.045
+    obstacles:
+    - Tilted Box
+  - entity: Collision Lane 1
+    kind: particle_clearance
+    emitter: Sparks
+    min: 20
+    min_y: 0.015
+    tolerance: 0.045
+    obstacles:
+    - Analytic Sphere
+    - Analytic Capsule
+  - entity: Collision Lane 2
+    kind: particle_clearance
+    emitter: Sparks
+    min: 20
+    min_y: 0.015
+    tolerance: 0.045
+    obstacles:
+    - Depth Mesh (no collider)
+  depth_collision: true
+- scene: Smoke.kans
+  steps: 180
+  checks:
+  - entity: SmokeVelocityVolume
+    kind: particles
+    emitter: Main
+    min: 25
+    step: 120
+  - entity: Smoke ON
+    kind: particles
+    emitter: Main
+    min: 25
+    step: 120
+  - entity: Smoke OFF
+    kind: particles
+    emitter: Main
+    min: 25
+    step: 120
+  - entity: SmokeVelocityVolume
+    kind: grid_velocity
+    grid: Emitter.Velocity
+    near: Smoke Sphere
+    radius: 0.9
+    min: 0.01
+    step: 120
+    axis: 0
+  - entity: Smoke Sphere
+    kind: moved
+    distance: 2.5
+  - entity: Smoke ON
+    kind: self_shadow
+    max_minimum: 0.85
+    min_range: 0.05
+    binding: true
+  - entity: Smoke OFF
+    kind: self_shadow
+    max_minimum: 0.85
+    min_range: 0.05
+    binding: false
+  - entity: SmokeVelocityVolume
+    kind: particles_above
+    emitter: Main
+    y: 1
+    min: 10
+  # Matching interior regions of each puff's shadowed left half, at 1280 x 720.
+  # Exclude labels, pedestals and the silhouette background.
+  screenshot_checks:
+  - kind: luminance_ratio
+    region:
+    - 880
+    - 330
+    - 918
+    - 460
+    reference_region:
+    - 1050
+    - 330
+    - 1088
+    - 460
+    max_ratio: 0.75
+    min_reference: 0.05
+- scene: Timeline.kans
+  steps: 660
+  checks:
+  - entity: Sparks
+    kind: vfx_active
+    value: true
+    step: 60
+  - entity: Burst
+    kind: vfx_active
+    value: false
+    step: 60
+  - entity: Smoke
+    kind: vfx_active
+    value: false
+    step: 60
+  - entity: Sparks
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 60
+  - entity: Sparks
+    kind: vfx_active
+    value: false
+    step: 180
+  - entity: Burst
+    kind: vfx_active
+    value: true
+    step: 180
+  - entity: Smoke
+    kind: vfx_active
+    value: false
+    step: 180
+  - entity: Burst
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 180
+  - entity: Sparks
+    kind: vfx_active
+    value: false
+    step: 360
+  - entity: Burst
+    kind: vfx_active
+    value: false
+    step: 360
+  - entity: Smoke
+    kind: vfx_active
+    value: true
+    step: 360
+  - entity: Smoke
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 360
+  - entity: Sparks
+    kind: vfx_active
+    value: true
+    step: 540
+  - entity: Burst
+    kind: vfx_active
+    value: false
+    step: 540
+  - entity: Smoke
+    kind: vfx_active
+    value: false
+    step: 540
+  - entity: Sparks
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 540
+  - entity: Director
+    kind: timeline_time
+    value: 1
+    tolerance: 0.02
+    step: 540
+  - entity: Main Camera
+    kind: moved
+    distance: 0.5
+    step: 360
+  - entity: Director
+    kind: timeline_time
+    value: 3
+    tolerance: 0.0001
+    step: 600
+  - entity: Sparks
+    kind: vfx_active
+    value: false
+    step: 600
+  - entity: Burst
+    kind: vfx_active
+    value: true
+    step: 600
+  - entity: Smoke
+    kind: vfx_active
+    value: false
+    step: 600
+  - entity: Burst
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 600
+  - entity: Director
+    kind: timeline_time
+    value: 6
+    tolerance: 0.0001
+    step: 660
+  - entity: Sparks
+    kind: vfx_active
+    value: false
+    step: 660
+  - entity: Burst
+    kind: vfx_active
+    value: false
+    step: 660
+  - entity: Smoke
+    kind: vfx_active
+    value: true
+    step: 660
+  - entity: Smoke
+    kind: particles
+    emitter: Main
+    min: 5
+    step: 660
+  actions:
+  - entity: Director
+    kind: timeline_seek
+    time: 3
+    step: 600
+  - entity: Director
+    kind: timeline_seek
+    time: 6
+    step: 660
+  screenshot_step: 360
+# Scene switching: a number key in the hub, an arrow key and Esc back to the hub; the camera keeps its authored pose.
+- scene: Gallery.kans
+  output: Gallery-switch
+  steps: 40
+  actions:
+  - {step: 3, kind: key, key: "3", frames: 2}
+  - {step: 12, kind: key, key: Right, frames: 2}
+  - {step: 22, kind: key, key: Escape, frames: 2}
+  checks:
+  - {kind: loaded_scene, value: assets/scenes/Smoke.kans, loads: 1, step: 10}
+  - {kind: loaded_scene, value: assets/scenes/Timeline.kans, loads: 2, step: 20}
+  - {kind: loaded_scene, value: assets/scenes/Gallery.kans, loads: 3, step: 30}
+  - {entity: Main Camera, kind: position, min: [-0.001, 5.999, 11.999], max: [0.001, 6.001, 12.001], step: 40}

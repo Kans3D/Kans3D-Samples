@@ -1,0 +1,19 @@
+Bounds:
+  Min:
+    - -2
+    - -2
+    - -2
+  Max:
+    - 2
+    - 2
+    - 2
+Source: Bake
+Bake:
+  Resolution:
+    - 6
+    - 6
+    - 6
+  Frequency: 0.800000012
+  Octaves: 1
+  Seed: 1
+  Strength: 1.5

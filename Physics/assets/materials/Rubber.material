@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Rubber
+shader: ''
+parameters:
+  BaseColor:
+  - 0.043735029256973465
+  - 0.043735029256973465
+  - 0.043735029256973465
+  - 1
+  Roughness: 0.5
+  Metallic: 0

@@ -1,0 +1,348 @@
+Version: 1
+AssetID: 6500000000000019:0000000000000001
+Usage: Module
+AllowedStages: 80
+Category: Built-in
+Description: InitializeParticle
+Inputs:
+  - Name: Module.Lifetime
+    Type: float
+    Default:
+      Type: float
+      Value: 0.349999994
+  - Name: Module.Color
+    Type: color
+    Default:
+      Type: color
+      Value:
+        - 2.5
+        - 1.79999995
+        - 0.200000003
+        - 0.600000024
+  - Name: Module.SpriteSize
+    Type: vec2
+    Default:
+      Type: vec2
+      Value:
+        - 0.180000007
+        - 0.180000007
+  - Name: Module.Mass
+    Type: float
+    Default:
+      Type: float
+      Value: 1
+  - Name: Module.SpriteRotation
+    Type: float
+    Default:
+      Type: float
+      Value: 0
+ResultNode: ""
+ResultPin: Value
+Nodes:
+  - Guid: 0c355750-71ce-58ae-b59a-c6ddfd1a5f08
+    Op: Input
+    Type: float
+    Parameter: Module.Lifetime
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 0e34544e-0198-560c-a1ee-3625198e384d
+    Op: Set
+    Type: float
+    Parameter: Particles.Lifetime
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: A
+        Type: float
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: f72127f8-a3f7-5315-b885-38e4ab071ae0
+    Op: Input
+    Type: color
+    Parameter: Module.Color
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: color
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 8e7e6c5e-6477-5f01-9b0f-fae19a3eeacc
+    Op: Set
+    Type: color
+    Parameter: Particles.Color
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: A
+        Type: color
+    Outputs:
+      - Name: Value
+        Type: color
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: e1f7bcc3-75aa-5a70-b678-a4bc7e6c4b28
+    Op: Input
+    Type: vec2
+    Parameter: Module.SpriteSize
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: vec2
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 0b3d0747-6dbf-526e-a70d-bb566615b327
+    Op: Set
+    Type: vec2
+    Parameter: Particles.SpriteSize
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: A
+        Type: vec2
+    Outputs:
+      - Name: Value
+        Type: vec2
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 2a003274-8ea1-5bb2-aed2-9a36e89ae7d8
+    Op: Input
+    Type: float
+    Parameter: Module.Mass
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 281ebf82-2925-5ad9-a76b-08162ba796a5
+    Op: Set
+    Type: float
+    Parameter: Particles.Mass
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: A
+        Type: float
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: b2a668b9-4060-5e50-a9ad-2840ed2c1a15
+    Op: Input
+    Type: float
+    Parameter: Module.SpriteRotation
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: 9e6e7dcb-6b81-55de-b42b-e5050a717a38
+    Op: Set
+    Type: float
+    Parameter: Particles.SpriteRotation
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: A
+        Type: float
+    Outputs:
+      - Name: Value
+        Type: float
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: event-position
+    Op: Get
+    Type: position
+    Parameter: Transient.Event.Position
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      []
+    Outputs:
+      - Name: Value
+        Type: position
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+  - Guid: copy-event-position
+    Op: Set
+    Type: position
+    Parameter: Particles.Position
+    Code: ""
+    Constant:
+      Type: float
+      Value: 0
+    Function: 0000000000000000:0000000000000000
+    Inputs:
+      - Name: Value
+        Type: position
+    Outputs:
+      - Name: Value
+        Type: position
+    Interface:
+      Kind: Curve
+      Asset: 0000000000000000:0000000000000000
+      Width: 0
+      Height: 0
+      Times:
+        []
+      Values:
+        []
+Links:
+  - From: 0c355750-71ce-58ae-b59a-c6ddfd1a5f08
+    Output: Value
+    To: 0e34544e-0198-560c-a1ee-3625198e384d
+    Input: A
+  - From: f72127f8-a3f7-5315-b885-38e4ab071ae0
+    Output: Value
+    To: 8e7e6c5e-6477-5f01-9b0f-fae19a3eeacc
+    Input: A
+  - From: e1f7bcc3-75aa-5a70-b678-a4bc7e6c4b28
+    Output: Value
+    To: 0b3d0747-6dbf-526e-a70d-bb566615b327
+    Input: A
+  - From: 2a003274-8ea1-5bb2-aed2-9a36e89ae7d8
+    Output: Value
+    To: 281ebf82-2925-5ad9-a76b-08162ba796a5
+    Input: A
+  - From: b2a668b9-4060-5e50-a9ad-2840ed2c1a15
+    Output: Value
+    To: 9e6e7dcb-6b81-55de-b42b-e5050a717a38
+    Input: A
+  - From: event-position
+    Output: Value
+    To: copy-event-position
+    Input: Value

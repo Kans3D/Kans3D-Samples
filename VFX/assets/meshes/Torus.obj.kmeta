@@ -1,0 +1,11 @@
+version: 3
+source_id: 83998822d4c12ae5
+import:
+  importer: ""
+  settings:
+    animation.compression: optimal
+local_ids:
+  material:15:DefaultMaterial: 0000000000000001
+  mesh-object:5:Torus: 0000000000000002
+  mesh:5:Torus:material:15:DefaultMaterial: 0000000000000003
+  model:root: 0000000000000004

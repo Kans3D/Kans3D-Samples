@@ -1,0 +1,317 @@
+Version: 1
+Name: SelfShadowedSmoke
+Parent: 0000000000000000:0000000000000000
+Target: GPU
+Space: World
+Capacity: 160
+Deterministic: true
+FixedBounds: null
+CullDistance: 0
+DistancePolicy: PauseSpawning
+Stages:
+  EmitterUpdate:
+  - Guid: 2aa5cafd-2fbd-5a5d-b712-84631c036e62
+    Script: b0a6b05789834e6d:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Rate:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 28
+  ParticleSpawn:
+  - Guid: InitializeParticle
+    Script: 82f92b6d396e781e:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Color:
+        Kind: Literal
+        Value:
+          Type: color
+          Value:
+          - 0.550000012
+          - 0.550000012
+          - 0.550000012
+          - 0.5
+      Module.Lifetime:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 5
+      Module.SpriteSize:
+        Kind: Literal
+        Value:
+          Type: vec2
+          Value:
+          - 0.649999976
+          - 0.649999976
+  - Guid: ShapeLocation
+    Script: 855edced6692321f:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Radius:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.400000006
+  - Guid: AddVelocity
+    Script: 9f78bb98bc9effbc:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Velocity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0
+          - 0.649999976
+          - 0
+  ParticleUpdate:
+  - Guid: ParticleState
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: f3af39c2-2a63-5a6a-a024-4ce6b98d4aaf
+    Script: 6500000000000030:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Grid:
+        Kind: DataInterface
+        Binding:
+          Kind: Grid3D
+          Source: Emitter.Grid
+          Resolution:
+          - 12
+          - 16
+          - 12
+          WorldBounds:
+          - 4
+          - 6
+          - 4
+          Attributes: []
+          Channel: Transmittance
+          Asset: 0000000000000000:0000000000000000
+          Width: 0
+          Height: 0
+          Times: []
+          Values: []
+  - Guid: SolveForcesAndVelocity
+    Script: b86ec98ca2055941:0000000000000001
+    Enabled: true
+    Inputs: {}
+  SimulationStage:
+  - Guid: 84ede3ed-e7ee-5c2b-a0ac-7fb705ce04ab
+    Name: GridClear
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Grid
+    Iterations: 1
+    Modules:
+    - Guid: cf311380-6f40-5788-9543-673cdfb8997e
+      Script: c0d609763e645cfd:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Grid
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Density
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: ec9fd537-0759-56ca-be68-ba31d85275e3
+    Name: SplatParticleDensity
+    IterationSource:
+      Kind: Particles
+    Iterations: 1
+    Modules:
+    - Guid: 0c32aa65-cfc3-5e27-a232-18b2ec522122
+      Script: 732d200000000007:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Grid
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Density
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+  - Guid: 78ebe1b3-3fcf-59eb-a49c-15d20901a935
+    Name: GridLightTransmittance
+    IterationSource:
+      Kind: DataInterface
+      Parameter: Emitter.Grid
+    Iterations: 1
+    Modules:
+    - Guid: edd04b76-fda5-5a36-90e2-f29322ffff5f
+      Script: 732d200000000008:0000000000000001
+      Enabled: true
+      Inputs:
+        Module.Density:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Grid
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Density
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+        Module.Grid:
+          Kind: DataInterface
+          Binding:
+            Kind: Grid3D
+            Source: Emitter.Grid
+            Resolution:
+            - 12
+            - 16
+            - 12
+            WorldBounds:
+            - 4
+            - 6
+            - 4
+            Attributes: []
+            Channel: Transmittance
+            Asset: 0000000000000000:0000000000000000
+            Width: 0
+            Height: 0
+            Times: []
+            Values: []
+DataInterfaces:
+  Emitter.Grid:
+    Kind: Grid3D
+    Resolution:
+    - 12
+    - 16
+    - 12
+    WorldBounds:
+    - 4
+    - 6
+    - 4
+    Attributes:
+    - Name: Density
+      Type: float
+    - Name: Transmittance
+      Type: float
+    Asset: 0000000000000000:0000000000000000
+    Width: 0
+    Height: 0
+    Times: []
+    Values: []
+Attributes:
+- Name: Particles.Scale
+  Type: vec3
+  Default:
+    Type: vec3
+    Value:
+    - 0.899999976
+    - 0.899999976
+    - 0.899999976
+- Name: Particles.MeshOrientation
+  Type: quat
+  Default:
+    Type: quat
+    Value:
+    - 0
+    - 0
+    - 0
+    - 1
+- Name: Particles.MeshIndex
+  Type: int
+  Default:
+    Type: int
+    Value: 0
+Renderers:
+- Guid: self-shadowed-smoke-sprite
+  Kind: Mesh
+  Material: ffffffffffffffff:0000000000000003
+  Facing: ViewPlane
+  Sort: EmitterOrder
+  SortAscending: false
+  CastShadows: false
+  LockedAxisEnable: false
+  LockedAxis:
+  - 0
+  - 0
+  - 1
+  Meshes:
+  - Mesh: 958e6886fe8917e7:0000000000000002
+    Scale:
+    - 1
+    - 1
+    - 1
+    PivotOffset:
+    - 0
+    - 0
+    - 0
+    MaterialOverrides:
+    - Slot: 0
+      Material: 5300000000000010:0000000000000001
+  Pivot:
+  - 0.5
+  - 0.5
+  FacingVector:
+  - 0
+  - 0
+  - 1
+  AlignmentVector:
+  - 0
+  - 1
+  - 0
+  Rows: 1
+  Columns: 1
+  LightingNormal: Spherical
+  LightingEvaluation: PerPixel
+  Curvature: 1
+  ReceiveShadows: true
+  FrameBlending: false
+  DepthFadeDistance: 0
+  Bindings:
+    Color: Particles.Color
+    DirectionalTransmittance: Particles.LightTransmittance
+    DynamicMaterialParameter: Particles.DynamicMaterialParameter
+    MeshIndex: Particles.MeshIndex
+    MeshOrientation: Particles.MeshOrientation
+    Position: Particles.Position
+    Scale: Particles.Scale
+    SpriteRotation: Particles.SpriteRotation
+    SpriteSize: Particles.SpriteSize
+    SubImageIndex: Particles.SubImageIndex
+    Velocity: Particles.Velocity
+Overrides: []
+AssetID: 630000000000002b:0000000000000001

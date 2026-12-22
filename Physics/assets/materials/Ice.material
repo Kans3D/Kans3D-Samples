@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Ice
+shader: ''
+parameters:
+  BaseColor:
+  - 0.3419144249086609
+  - 0.6866853124353135
+  - 0.8069522576692516
+  - 1
+  Roughness: 0.5
+  Metallic: 0

@@ -1,0 +1,13 @@
+magic: KansMaterial
+version: 4
+name: Smoke
+shader: ffffffffffffffff:0000000000000002
+parameters:
+  AbsorptionTint:
+  - 0.4
+  - 0.4
+  - 0.4
+  Alpha: 0.16
+render:
+  alpha_mode: blend
+  double_sided: true
