@@ -1,0 +1,8 @@
+version: 3
+source_id: 4c5bc48cb33b4743
+import:
+  importer: ""
+  settings:
+    {}
+local_ids:
+  texture:root: 0000000000000001

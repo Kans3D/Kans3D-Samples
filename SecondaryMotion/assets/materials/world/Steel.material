@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Steel
+shader: ''
+parameters:
+  BaseColor: [0.5841, 0.6172, 0.6724, 1]
+  Roughness: 0.28
+  Metallic: 1
+render:
+  double_sided: true

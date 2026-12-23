@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Asphalt
+shader: ''
+parameters:
+  BaseColor: [0.0704, 0.0762, 0.107, 1]
+  Roughness: 0.85
+  Metallic: 0
+render:
+  double_sided: true

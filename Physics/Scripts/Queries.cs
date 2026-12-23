@@ -89,7 +89,7 @@ public sealed class Events : Script
 
     void Show(string phase, Entity other)
     {
-        recent.Enqueue($"Trigger {phase}: ball {other.ID}");
+        recent.Enqueue($"Trigger {phase}: {other.Name}");
         if (recent.Count > 5) recent.Dequeue();
         if (Screen.Root?.Find("Events/Log")?.As<UIText>() is {} label)
             label.Text = string.Join("\n", recent);

@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Gold
+shader: ''
+parameters:
+  BaseColor: [0.9047, 0.5333, 0.1022, 1]
+  Roughness: 0.22
+  Metallic: 1
+render:
+  double_sided: true

@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Blue
+shader: ''
+parameters:
+  BaseColor: [0.0343, 0.1878, 0.7454, 1]
+  Roughness: 0.35
+  Metallic: 0
+render:
+  double_sided: true

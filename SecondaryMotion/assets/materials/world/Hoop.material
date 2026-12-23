@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Hoop
+shader: ''
+parameters:
+  BaseColor: [0.0356, 0.5776, 1.0, 1]
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor: [0.0356, 0.5776, 1.0]
+  EmissiveIntensity: 3.2
+render:
+  double_sided: true

@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Moon
+shader: ''
+parameters:
+  BaseColor: [1.0, 0.7682, 0.4793, 1]
+  Roughness: 1
+  Metallic: 0
+  EmissiveColor: [1.0, 0.7682, 0.4793]
+  EmissiveIntensity: 2.2
+render:
+  double_sided: true

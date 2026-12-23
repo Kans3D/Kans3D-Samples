@@ -1,0 +1,8 @@
+version: 3
+source_id: a38a2046f79fa678
+import:
+  importer: ""
+  settings:
+    {}
+local_ids:
+  material:root: 0000000000000001

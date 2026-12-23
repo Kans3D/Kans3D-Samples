@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Green
+shader: ''
+parameters:
+  BaseColor: [0.0497, 0.4233, 0.147, 1]
+  Roughness: 0.35
+  Metallic: 0
+render:
+  double_sided: true

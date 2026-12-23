@@ -1,170 +1,205 @@
 Version: 1
 ReferenceResolution:
-  - 1280
-  - 720
+- 1280
+- 720
 ScaleMode: ScaleWithScreenSize
 Match: 0.5
 Widgets:
-  - ID: 1
-    Name: TitlePanel
+- ID: 1
+  Name: TitlePanel
+  Type: Panel
+  Visible: true
+  Enabled: true
+  Rect:
+    AnchorsMin:
+    - 0
+    - 1
+    AnchorsMax:
+    - 0
+    - 1
+    Pivot:
+    - 0
+    - 1
+    Position:
+    - 28
+    - -24
+    Size:
+    - 560
+    - 92
+    Offsets:
+    - 0
+    - 0
+    - 0
+    - 0
+    Rotation: 0
+    Scale:
+    - 1
+    - 1
+  SortOrder: 0
+  Properties:
+    BackgroundColor:
+    - 0.02
+    - 0.025
+    - 0.05
+    - 0.42
+  Children:
+  - ID: 5
+    Name: Accent
     Type: Panel
     Visible: true
     Enabled: true
     Rect:
       AnchorsMin:
-        - 0
-        - 0
+      - 0
+      - 0
       AnchorsMax:
-        - 0
-        - 0
+      - 0
+      - 0
       Pivot:
-        - 0
-        - 0
+      - 0
+      - 0
       Position:
-        - 16
-        - 16
+      - 0
+      - 0
       Size:
-        - 780
-        - 112
+      - 4
+      - 92
       Offsets:
-        - 0
-        - 0
-        - 0
-        - 0
+      - 0
+      - 0
+      - 0
+      - 0
       Rotation: 0
       Scale:
-        - 1
-        - 1
+      - 1
+      - 1
     SortOrder: 0
     Properties:
       BackgroundColor:
-        - 0
-        - 0
-        - 0
-        - 0.550000012
-    Children:
-      - ID: 2
-        Name: Title
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 16
-          Size:
-            - 748
-            - 36
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: Cloth (XPBD)
-          Size: 28
-          Color:
-            - 1
-            - 1
-            - 1
-            - 1
-          Font: 5600000000000001:0000000000000001
-        Children:
-          []
-      - ID: 3
-        Name: Description
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 50
-          Size:
-            - 748
-            - 24
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: Pinned flag · Cape preset with colliders · Collision
-          Size: 16
-          Color:
-            - 0.815999985
-            - 0.815999985
-            - 0.815999985
-            - 1
-        Children:
-          []
-      - ID: 4
-        Name: Chinese
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 78
-          Size:
-            - 748
-            - 20
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: 固定旗帜、带碰撞体的披风预设与碰撞
-          Size: 14
-          Color:
-            - 0.815999985
-            - 0.815999985
-            - 0.815999985
-            - 1
-          Language: zh-CN
-        Children:
-          []
+      - 1
+      - 0.42
+      - 0.12
+      - 1
+    Children: []
+  - ID: 2
+    Name: Title
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 10
+      Size:
+      - 520
+      - 34
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Font: 5600000000000001:0000000000000001
+      Text: Cloth
+      Size: 26
+      Color:
+      - 1
+      - 1
+      - 1
+      - 1
+    Children: []
+  - ID: 3
+    Name: Description
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 43
+      Size:
+      - 520
+      - 20
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Text: A cape, a flag, washing lines and a ball behind a sheet
+      Size: 14
+      Color:
+      - 0.86
+      - 0.86
+      - 0.9
+      - 1
+    Children: []
+  - ID: 4
+    Name: Chinese
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 64
+      Size:
+      - 520
+      - 20
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Text: 披風、旗子、曬衣繩，以及從床單後面滾過的球
+      Size: 14
+      Color:
+      - 0.86
+      - 0.86
+      - 0.9
+      - 1
+      Language: zh-TW
+    Children: []

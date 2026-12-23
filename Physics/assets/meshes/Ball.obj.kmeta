@@ -1,0 +1,10 @@
+version: 3
+source_id: acdc000000000133
+import:
+  importer: ""
+  settings: {}
+local_ids:
+  material:15:DefaultMaterial: 0000000000000001
+  mesh-object:4:Ball: 0000000000000002
+  mesh:4:Ball:material:15:DefaultMaterial: 0000000000000003
+  model:root: 0000000000000004

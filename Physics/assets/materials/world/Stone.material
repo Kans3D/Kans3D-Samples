@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Stone
+shader: ''
+parameters:
+  BaseColor: [0.2623, 0.2423, 0.2961, 1]
+  Roughness: 0.8
+  Metallic: 0
+render:
+  double_sided: true

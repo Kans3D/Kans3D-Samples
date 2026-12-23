@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: LanternRed
+shader: ''
+parameters:
+  BaseColor: [1.0, 0.1441, 0.0648, 1]
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor: [1.0, 0.1441, 0.0648]
+  EmissiveIntensity: 7
+render:
+  double_sided: true

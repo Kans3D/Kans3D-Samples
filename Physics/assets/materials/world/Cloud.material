@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Cloud
+shader: ''
+parameters:
+  BaseColor: [1.0, 1.0, 1.0, 1]
+  Roughness: 0.9
+  Metallic: 0
+  EmissiveColor: [1.0, 1.0, 1.0]
+  EmissiveIntensity: 0.28
+render:
+  double_sided: true

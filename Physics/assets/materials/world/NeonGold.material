@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: NeonGold
+shader: ''
+parameters:
+  BaseColor: [1.0, 0.5395, 0.0685, 1]
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor: [1.0, 0.5395, 0.0685]
+  EmissiveIntensity: 8
+render:
+  double_sided: true

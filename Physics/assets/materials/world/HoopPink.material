@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: HoopPink
+shader: ''
+parameters:
+  BaseColor: [1.0, 0.0782, 0.4342, 1]
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor: [1.0, 0.0782, 0.4342]
+  EmissiveIntensity: 3.2
+render:
+  double_sided: true

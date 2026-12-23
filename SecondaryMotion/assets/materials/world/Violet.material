@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Violet
+shader: ''
+parameters:
+  BaseColor: [0.1946, 0.1022, 0.6724, 1]
+  Roughness: 0.35
+  Metallic: 0
+render:
+  double_sided: true

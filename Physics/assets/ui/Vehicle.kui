@@ -1,249 +1,245 @@
 Version: 1
 ReferenceResolution:
-  - 1280
-  - 720
+- 1280
+- 720
 ScaleMode: ScaleWithScreenSize
 Match: 0.5
 Widgets:
-  - ID: 1
-    Name: TitlePanel
-    Type: Panel
-    Visible: true
-    Enabled: true
-    Rect:
-      AnchorsMin:
-        - 0
-        - 0
-      AnchorsMax:
-        - 0
-        - 0
-      Pivot:
-        - 0
-        - 0
-      Position:
-        - 16
-        - 16
-      Size:
-        - 780
-        - 112
-      Offsets:
-        - 0
-        - 0
-        - 0
-        - 0
-      Rotation: 0
-      Scale:
-        - 1
-        - 1
-    SortOrder: 0
-    Properties:
-      BackgroundColor:
-        - 0
-        - 0
-        - 0
-        - 0.550000012
-    Children:
-      - ID: 2
-        Name: Title
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 16
-          Size:
-            - 748
-            - 36
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Font: 5600000000000001:0000000000000001
-          Text: Vehicle
-          Size: 28
-          Color:
-            - 1
-            - 1
-            - 1
-            - 1
-        Children:
-          []
-      - ID: 3
-        Name: Description
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 50
-          Size:
-            - 748
-            - 24
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: Suspension · Gears · Torque curve
-          Size: 16
-          Color:
-            - 0.815999985
-            - 0.815999985
-            - 0.815999985
-            - 1
-        Children:
-          []
-      - ID: 4
-        Name: Chinese
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 78
-          Size:
-            - 748
-            - 20
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: 悬架、档位与扭矩曲线
-          Size: 14
-          Color:
-            - 0.815999985
-            - 0.815999985
-            - 0.815999985
-            - 1
-          Language: zh-CN
-        Children:
-          []
+- ID: 1
+  Name: TitlePanel
+  Type: Panel
+  Visible: true
+  Enabled: true
+  Rect:
+    AnchorsMin:
+    - 0
+    - 1
+    AnchorsMax:
+    - 0
+    - 1
+    Pivot:
+    - 0
+    - 1
+    Position:
+    - 28
+    - -24
+    Size:
+    - 560
+    - 118
+    Offsets:
+    - 0
+    - 0
+    - 0
+    - 0
+    Rotation: 0
+    Scale:
+    - 1
+    - 1
+  SortOrder: 0
+  Properties:
+    BackgroundColor:
+    - 0.02
+    - 0.025
+    - 0.05
+    - 0.42
+  Children:
   - ID: 5
-    Name: HintPanel
+    Name: Accent
     Type: Panel
     Visible: true
     Enabled: true
     Rect:
       AnchorsMin:
-        - 0
-        - 0
+      - 0
+      - 0
       AnchorsMax:
-        - 0
-        - 0
+      - 0
+      - 0
       Pivot:
-        - 0
-        - 0
+      - 0
+      - 0
       Position:
-        - 250
-        - 664
+      - 0
+      - 0
       Size:
-        - 780
-        - 40
+      - 4
+      - 118
       Offsets:
-        - 0
-        - 0
-        - 0
-        - 0
+      - 0
+      - 0
+      - 0
+      - 0
       Rotation: 0
       Scale:
-        - 1
-        - 1
+      - 1
+      - 1
     SortOrder: 0
     Properties:
       BackgroundColor:
-        - 0
-        - 0
-        - 0
-        - 0.550000012
-    Children:
-      - ID: 6
-        Name: Controls
-        Type: Text
-        Visible: true
-        Enabled: true
-        Rect:
-          AnchorsMin:
-            - 0
-            - 0
-          AnchorsMax:
-            - 0
-            - 0
-          Pivot:
-            - 0
-            - 0
-          Position:
-            - 16
-            - 10
-          Size:
-            - 748
-            - 24
-          Offsets:
-            - 0
-            - 0
-            - 0
-            - 0
-          Rotation: 0
-          Scale:
-            - 1
-            - 1
-        SortOrder: 0
-        Properties:
-          Text: W/S throttle/brake · A/D steer
-          Size: 16
-          Color:
-            - 0.815999985
-            - 0.815999985
-            - 0.815999985
-            - 1
-        Children:
-          []
+      - 1
+      - 0.42
+      - 0.12
+      - 1
+    Children: []
+  - ID: 2
+    Name: Title
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 10
+      Size:
+      - 520
+      - 34
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Font: 5600000000000001:0000000000000001
+      Text: Vehicle
+      Size: 26
+      Color:
+      - 1
+      - 1
+      - 1
+      - 1
+    Children: []
+  - ID: 3
+    Name: Description
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 43
+      Size:
+      - 520
+      - 20
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Text: Suspension, gears, a ramp, bumps and a skid pad
+      Size: 14
+      Color:
+      - 0.86
+      - 0.86
+      - 0.9
+      - 1
+    Children: []
+  - ID: 4
+    Name: Chinese
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 64
+      Size:
+      - 520
+      - 20
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Text: 懸吊、變速箱、跳台、顛簸路與繞樁
+      Size: 14
+      Color:
+      - 0.86
+      - 0.86
+      - 0.9
+      - 1
+      Language: zh-TW
+    Children: []
+  - ID: 6
+    Name: Keys
+    Type: Text
+    Visible: true
+    Enabled: true
+    Rect:
+      AnchorsMin:
+      - 0
+      - 0
+      AnchorsMax:
+      - 0
+      - 0
+      Pivot:
+      - 0
+      - 0
+      Position:
+      - 22
+      - 90
+      Size:
+      - 520
+      - 20
+      Offsets:
+      - 0
+      - 0
+      - 0
+      - 0
+      Rotation: 0
+      Scale:
+      - 1
+      - 1
+    SortOrder: 0
+    Properties:
+      Text: W/S  throttle and brake     A/D  steer
+      Size: 13
+      Color:
+      - 1
+      - 0.78
+      - 0.5
+      - 1
+    Children: []

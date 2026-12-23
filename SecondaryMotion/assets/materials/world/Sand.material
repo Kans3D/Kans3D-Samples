@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Sand
+shader: ''
+parameters:
+  BaseColor: [0.8714, 0.624, 0.3515, 1]
+  Roughness: 0.9
+  Metallic: 0
+render:
+  double_sided: true

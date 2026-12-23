@@ -1,0 +1,12 @@
+magic: KansMaterial
+version: 4
+name: Lantern
+shader: ''
+parameters:
+  BaseColor: [1.0, 0.4564, 0.1022, 1]
+  Roughness: 0.5
+  Metallic: 0
+  EmissiveColor: [1.0, 0.4564, 0.1022]
+  EmissiveIntensity: 9
+render:
+  double_sided: true
