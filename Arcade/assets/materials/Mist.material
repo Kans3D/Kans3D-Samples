@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Mist
+shader: ''
+parameters:
+  BaseColor: [0.49, 0.49, 0.46, 1]
+  Roughness: 0.43
+  Metallic: 0.04
+  EmissiveColor: [0.38, 0.52, 0.77]
+  EmissiveIntensity: 1

@@ -1,0 +1,4161 @@
+{
+  "Version": 1,
+  "Scene": "Results",
+  "Environment": {
+    "Map": "",
+    "DiffuseIntensity": 0.65,
+    "SpecularIntensity": 0.5,
+    "ShowSkybox": false,
+    "BackgroundColor": [
+      0.26,
+      0.64,
+      0.99
+    ],
+    "Fog": {
+      "Enabled": true,
+      "Density": 0.006,
+      "Albedo": [
+        0.58,
+        0.82,
+        1
+      ],
+      "StartDistance": 14,
+      "GridPixelSize": 16,
+      "DepthSlices": 24,
+      "HeightFalloff": 0.011,
+      "Noise": false
+    },
+    "Reflections": {
+      "Method": "None"
+    },
+    "ScreenSpaceReflections": {
+      "Enabled": false
+    },
+    "AmbientOcclusion": {
+      "Enabled": false
+    }
+  },
+  "Entities": [
+    {
+      "Entity": 1,
+      "TagComponent": {
+        "Tag": "Camera"
+      },
+      "TransformComponent": {
+        "Position": [
+          -6,
+          5,
+          10
+        ],
+        "Rotation": [
+          -0.32,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "CameraComponent": {
+        "ProjectionType": 0,
+        "PerspectiveFOV": 54,
+        "PerspectiveNearClip": 0.1,
+        "PerspectiveFarClip": 135,
+        "OrthographicSize": 10,
+        "OrthographicNearClip": -1,
+        "OrthographicFarClip": 1,
+        "AspectRatio": 1,
+        "Primary": true,
+        "FixedAspectRatio": false,
+        "AntiAliasing": 1
+      }
+    },
+    {
+      "Entity": 2,
+      "TagComponent": {
+        "Tag": "Morning"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          -0.88,
+          0.61,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "DirLightComponent": {
+        "Direction": [
+          -0.36,
+          -0.77,
+          -0.53
+        ],
+        "Diffuse_Intensity": [
+          2.35,
+          2.18,
+          2.05
+        ],
+        "Specular_Intensity": [
+          1,
+          1,
+          1
+        ],
+        "Ambient_Intensity": [
+          0,
+          0,
+          0
+        ],
+        "Shadows": {
+          "Enabled": true,
+          "Resolution": 2048,
+          "ConstantBias": 1.25,
+          "SlopeBias": 1.75,
+          "NormalOffset": 0.02,
+          "Filter": 2,
+          "AngularRadius": 2,
+          "SourceRadius": 0.05,
+          "Cascades": 2,
+          "Lambda": 0.75,
+          "MaxDistance": 45,
+          "Blend": 0.1
+        }
+      }
+    },
+    {
+      "Entity": 3,
+      "TagComponent": {
+        "Tag": "Console"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "UIScreenComponent": {
+        "UI": "acdc000000000016:0000000000000001",
+        "SortOrder": 0,
+        "Visible": true
+      },
+      "ScriptComponent": {
+        "Entries": [
+          {
+            "InstanceID": 1,
+            "ClassName": "Arcade.FrontDesk",
+            "Enabled": true
+          },
+          {
+            "InstanceID": 2,
+            "ClassName": "Arcade.Results",
+            "Enabled": true
+          }
+        ]
+      }
+    },
+    {
+      "Entity": 4,
+      "TagComponent": {
+        "Tag": "Pilot"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          0.59,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000122:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 5,
+      "TagComponent": {
+        "Tag": "Deck"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.55,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 0,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": false,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            4.5,
+            0.55,
+            15.0
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000120:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000002:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 7,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          -13,
+          -8.175533031337855,
+          8
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.2580785236317098,
+          0.9248798252267374,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 10,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          13,
+          -11.48887160993402,
+          -8
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.239071492390215,
+          1.5727092571828132,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 15,
+      "TagComponent": {
+        "Tag": "Deck"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.55,
+          -40
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 0,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": false,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            4.5,
+            0.55,
+            15.0
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000120:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000006:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 17,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          -15,
+          -11.080094828582773,
+          -22
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.397626283721797,
+          0.758422011851239,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 20,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          15,
+          -10.866186079290275,
+          -38
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.6341838250388503,
+          0.9737915522202364,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 22,
+      "TagComponent": {
+        "Tag": "Sweeper"
+      },
+      "TransformComponent": {
+        "Position": [
+          -2,
+          0.65,
+          -40
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 2,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": true,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            1.1,
+            0.65,
+            0.75
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000121:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000005:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 23,
+      "TagComponent": {
+        "Tag": "Deck"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.55,
+          -70
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 0,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": false,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            4.5,
+            0.55,
+            15.0
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000120:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000002:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 25,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          -17,
+          -8.355034749409533,
+          -52
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.1265569717492139,
+          1.2354817612597875,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 28,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          17,
+          -7.841113436046889,
+          -68
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.5840058847014236,
+          1.565456959447895,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 30,
+      "TagComponent": {
+        "Tag": "Sweeper"
+      },
+      "TransformComponent": {
+        "Position": [
+          2,
+          0.65,
+          -70
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 2,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": true,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            1.1,
+            0.65,
+            0.75
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000121:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000005:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 31,
+      "TagComponent": {
+        "Tag": "Deck"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.55,
+          -100
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 0,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": false,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            4.5,
+            0.55,
+            15.0
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000120:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000006:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 33,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          -19,
+          -9.418247133237458,
+          -82
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.489186288108318,
+          1.271673701153563,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 36,
+      "TagComponent": {
+        "Tag": "Cloud bank"
+      },
+      "TransformComponent": {
+        "Position": [
+          19,
+          -7.799604580513327,
+          -98
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.077620533429356,
+          1.5356158366774162,
+          1.38
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 38,
+      "TagComponent": {
+        "Tag": "Sweeper"
+      },
+      "TransformComponent": {
+        "Position": [
+          -2,
+          0.65,
+          -100
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "RigidBodyComponent": {
+        "Type": 2,
+        "Mass": 1,
+        "AutoMass": false,
+        "CenterOfMassOffset": [
+          0,
+          0,
+          0
+        ],
+        "LinearDamping": 0,
+        "AngularDamping": 0.05,
+        "GravityScale": 1,
+        "LockLinear": [
+          false,
+          false,
+          false
+        ],
+        "LockAngular": [
+          false,
+          false,
+          false
+        ],
+        "ContinuousDetection": 0,
+        "Interpolation": 0,
+        "InitialLinearVelocity": [
+          0,
+          0,
+          0
+        ],
+        "InitialAngularVelocity": [
+          0,
+          0,
+          0
+        ],
+        "StartAwake": true,
+        "AffectedByWind": false,
+        "AffectedByFields": true,
+        "WindArea": 1,
+        "DragCoefficient": 1,
+        "AirDensity": 1.225,
+        "Layer": 0
+      },
+      "BoxColliderComponent": {
+        "IsTrigger": true,
+        "Density": 1000,
+        "Layer": null,
+        "Shape": {
+          "Offset": {
+            "Position": [
+              0,
+              0,
+              0
+            ],
+            "Rotation": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "Scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "HalfExtents": [
+            1.1,
+            0.65,
+            0.75
+          ]
+        },
+        "Material": {
+          "Asset": "0000000000000000:0000000000000000",
+          "UseDefault": true,
+          "Values": {
+            "StaticFriction": 0.6,
+            "DynamicFriction": 0.6,
+            "Restitution": 0,
+            "FrictionCombine": 0,
+            "RestitutionCombine": 0
+          }
+        }
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000121:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000005:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 39,
+      "TagComponent": {
+        "Tag": "Tile"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          1,
+          -4
+        ],
+        "Rotation": [
+          0,
+          0.4,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc00000000000a:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 40,
+      "TagComponent": {
+        "Tag": "Tile"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          1,
+          -7
+        ],
+        "Rotation": [
+          0,
+          0.4,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc00000000000a:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 41,
+      "TagComponent": {
+        "Tag": "Tile"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          1,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0.4,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc00000000000a:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 42,
+      "TagComponent": {
+        "Tag": "Tile"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          1,
+          -13
+        ],
+        "Rotation": [
+          0,
+          0.4,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc00000000000a:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 43,
+      "TagComponent": {
+        "Tag": "Tile"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          1,
+          -16
+        ],
+        "Rotation": [
+          0,
+          0.4,
+          0
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc00000000000a:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1000,
+      "TagComponent": {
+        "Tag": "Racing stripes"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          0,
+          0
+        ],
+        "Rotation": [
+          0.35,
+          0,
+          0.5
+        ],
+        "Scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "Parent": 4,
+      "MeshComponent": {
+        "Mesh": "acdc000000000123:0000000000000002",
+        "CastShadows": true,
+        "ReceiveShadows": true,
+        "Materials": [
+          "acdc000000000005:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1001,
+      "TagComponent": {
+        "Tag": "Keel"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.65,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          8.666666666666666,
+          4.75,
+          15.882352941176471
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1002,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          -4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1003,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1004,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1005,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1006,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1007,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1008,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1009,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 5,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1010,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          -31.2,
+          -5.5451214748974245,
+          -5
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1011,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          31.2,
+          -5.095726494890769,
+          -21
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1012,
+      "TagComponent": {
+        "Tag": "Keel"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.65,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          8.666666666666666,
+          4.75,
+          15.882352941176471
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1013,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          -4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1014,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1015,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1016,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1017,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1018,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1019,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1020,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 15,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1021,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          -36.0,
+          -2.0483569011758114,
+          -35
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1022,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          36.0,
+          -1.1657484979512036,
+          -51
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1023,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          -0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          -0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 22,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1024,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 22,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1025,
+      "TagComponent": {
+        "Tag": "Keel"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.65,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          8.666666666666666,
+          4.75,
+          15.882352941176471
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1026,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          -4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1027,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1028,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1029,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1030,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1031,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1032,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1033,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 23,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1034,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          -40.8,
+          -3.1900674660970236,
+          -65
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1035,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          40.8,
+          -2.0505777149978712,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1036,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          -0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          -0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 30,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1037,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 30,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1038,
+      "TagComponent": {
+        "Tag": "Keel"
+      },
+      "TransformComponent": {
+        "Position": [
+          0,
+          -0.65,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          8.666666666666666,
+          4.75,
+          15.882352941176471
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1039,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          -4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1040,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1041,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1042,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          -3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1043,
+      "TagComponent": {
+        "Tag": "Rail"
+      },
+      "TransformComponent": {
+        "Position": [
+          4.32,
+          0.559,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.19999999999999998,
+          0.3,
+          16.735294117647058
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1044,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          -10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1045,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          0
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1046,
+      "TagComponent": {
+        "Tag": "Lane marker"
+      },
+      "TransformComponent": {
+        "Position": [
+          3.76,
+          0.56,
+          10
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.13333333333333333,
+          0.3125,
+          1.5882352941176472
+        ]
+      },
+      "Parent": 31,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1047,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          -45.6,
+          -5.63667337578017,
+          -95
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1048,
+      "TagComponent": {
+        "Tag": "High cloud"
+      },
+      "TransformComponent": {
+        "Position": [
+          45.6,
+          -6.3652291208026135,
+          -111
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.7,
+          0.86,
+          1.8
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000124:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000125:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1049,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          -0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          -0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 38,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1050,
+      "TagComponent": {
+        "Tag": "Warning"
+      },
+      "TransformComponent": {
+        "Position": [
+          0.24,
+          0,
+          0.751
+        ],
+        "Rotation": [
+          0,
+          0,
+          0.54
+        ],
+        "Scale": [
+          0.19999999999999998,
+          10.5,
+          0.02058823529411765
+        ]
+      },
+      "Parent": 38,
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1051,
+      "TagComponent": {
+        "Tag": "Sky buoy"
+      },
+      "TransformComponent": {
+        "Position": [
+          13,
+          4.0,
+          -26
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000122:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1052,
+      "TagComponent": {
+        "Tag": "Buoy colours"
+      },
+      "TransformComponent": {
+        "Position": [
+          13,
+          4.0,
+          -26
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000123:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000005:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1053,
+      "TagComponent": {
+        "Tag": "Basket"
+      },
+      "TransformComponent": {
+        "Position": [
+          13,
+          -0.09999999999999964,
+          -26
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.4444444444444444,
+          11.25,
+          0.7647058823529412
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1054,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          12.35,
+          0.73,
+          -26
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1055,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          13.65,
+          0.73,
+          -26
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1056,
+      "TagComponent": {
+        "Tag": "Sky buoy"
+      },
+      "TransformComponent": {
+        "Position": [
+          -16,
+          2.2,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000122:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1057,
+      "TagComponent": {
+        "Tag": "Buoy colours"
+      },
+      "TransformComponent": {
+        "Position": [
+          -16,
+          2.2,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000123:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000004:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1058,
+      "TagComponent": {
+        "Tag": "Basket"
+      },
+      "TransformComponent": {
+        "Position": [
+          -16,
+          -1.8999999999999995,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.4444444444444444,
+          11.25,
+          0.7647058823529412
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1059,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          -16.65,
+          -1.0699999999999998,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1060,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          -15.35,
+          -1.0699999999999998,
+          -81
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1061,
+      "TagComponent": {
+        "Tag": "Sky buoy"
+      },
+      "TransformComponent": {
+        "Position": [
+          19,
+          0.3999999999999999,
+          -136
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000122:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000003:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1062,
+      "TagComponent": {
+        "Tag": "Buoy colours"
+      },
+      "TransformComponent": {
+        "Position": [
+          19,
+          0.3999999999999999,
+          -136
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          5,
+          6,
+          5
+        ]
+      },
+      "MeshComponent": {
+        "Mesh": "acdc000000000123:0000000000000002",
+        "CastShadows": false,
+        "ReceiveShadows": false,
+        "Materials": [
+          "acdc000000000006:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1063,
+      "TagComponent": {
+        "Tag": "Basket"
+      },
+      "TransformComponent": {
+        "Position": [
+          19,
+          -3.6999999999999997,
+          -136
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          1.4444444444444444,
+          11.25,
+          0.7647058823529412
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1064,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          18.35,
+          -2.87,
+          -136
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    },
+    {
+      "Entity": 1065,
+      "TagComponent": {
+        "Tag": "Rigging"
+      },
+      "TransformComponent": {
+        "Position": [
+          19.65,
+          -2.87,
+          -136
+        ],
+        "Rotation": [
+          0,
+          0,
+          0
+        ],
+        "Scale": [
+          0.07222222222222223,
+          18.125,
+          0.03823529411764706
+        ]
+      },
+      "EditableMeshComponent": {
+        "Positions": "ZmbmvgrXI72amVm/ZmbmPgrXI72amVm/ZmbmvgrXIz2amVm/ZmbmPgrXIz2amVm/ZmbmvgrXI72amVk/ZmbmPgrXI72amVk/ZmbmvgrXIz2amVk/ZmbmPgrXIz2amVk/",
+        "FaceSizes": "BAAAAAQAAAAEAAAABAAAAAQAAAAEAAAA",
+        "Indices": "AAAAAAIAAAADAAAAAQAAAAQAAAAFAAAABwAAAAYAAAAAAAAABAAAAAYAAAACAAAAAQAAAAMAAAAHAAAABQAAAAIAAAAGAAAABwAAAAMAAAAAAAAAAQAAAAUAAAAEAAAA",
+        "Shape": {
+          "Type": "Cube",
+          "Size": [
+            0.9,
+            0.08,
+            1.7
+          ],
+          "Width": 0.9,
+          "Height": 0.08,
+          "Depth": 1.7,
+          "Radius": 0.45,
+          "Segments": 24
+        },
+        "Materials": [
+          "acdc000000000001:0000000000000001"
+        ]
+      }
+    }
+  ]
+}

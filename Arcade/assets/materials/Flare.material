@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Flare
+shader: ''
+parameters:
+  BaseColor: [0.98, 0.055, 0.075, 1]
+  Roughness: 0.43
+  Metallic: 0.04
+  EmissiveColor: [0.38, 0.018, 0.042]
+  EmissiveIntensity: 1

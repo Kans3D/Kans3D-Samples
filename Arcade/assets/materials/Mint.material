@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Mint
+shader: ''
+parameters:
+  BaseColor: [0.08, 0.64, 0.54, 1]
+  Roughness: 0.43
+  Metallic: 0.04
+  EmissiveColor: [0.02, 0.14, 0.15]
+  EmissiveIntensity: 1

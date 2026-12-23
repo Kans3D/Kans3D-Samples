@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <DebugType Condition="'$(Configuration)' == 'Debug'">embedded</DebugType>
+    <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+    <CompilerGeneratedFilesOutputPath>obj/KansSources</CompilerGeneratedFilesOutputPath>
+    <NuGetAudit>false</NuGetAudit>
+    <IsAotCompatible>true</IsAotCompatible>
+    <AssemblyName>GameScripts</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="obj/KansSources/**/*.cs" />
+    <Reference Include="ScriptCore"><HintPath>$(KansScriptCoreDir)/ScriptCore.dll</HintPath><Private>false</Private></Reference>
+    <Analyzer Include="$(KansScriptCoreDir)/KansScriptCore.Generators.dll" />
+  </ItemGroup>
+</Project>

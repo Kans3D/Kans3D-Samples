@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Ink
+shader: ''
+parameters:
+  BaseColor: [0.026, 0.065, 0.17, 1]
+  Roughness: 0.43
+  Metallic: 0.04
+  EmissiveColor: [0.014, 0.035, 0.098]
+  EmissiveIntensity: 1

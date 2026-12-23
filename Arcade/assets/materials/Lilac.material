@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Lilac
+shader: ''
+parameters:
+  BaseColor: [0.34, 0.26, 0.72, 1]
+  Roughness: 0.53
+  Metallic: 0.06
+  EmissiveColor: [0.0646, 0.0494, 0.1368]
+  EmissiveIntensity: 1

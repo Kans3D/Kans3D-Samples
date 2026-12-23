@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "Name": "Glints",
+  "Parent": "0000000000000000:0000000000000000",
+  "Target": "CPU",
+  "Space": "World",
+  "Capacity": 128,
+  "Deterministic": true,
+  "FixedBounds": null,
+  "CullDistance": 0,
+  "DistancePolicy": "PauseSpawning",
+  "Stages": {
+    "EmitterUpdate": [
+      {
+        "Guid": "SpawnRate",
+        "Script": "b0a6b05789834e6d:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Rate": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 0
+            }
+          }
+        }
+      }
+    ],
+    "ParticleSpawn": [
+      {
+        "Guid": "InitializeParticle",
+        "Script": "82f92b6d396e781e:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Color": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "color",
+              "Value": [
+                1,
+                0.88,
+                0.35,
+                1
+              ]
+            }
+          },
+          "Module.Lifetime": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 0.44
+            }
+          },
+          "Module.SpriteSize": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "vec2",
+              "Value": [
+                0.24,
+                0.24
+              ]
+            }
+          },
+          "Module.SpriteRotation": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 0.46
+            }
+          }
+        }
+      },
+      {
+        "Guid": "ShapeLocation",
+        "Script": "855edced6692321f:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Radius": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 0.58
+            }
+          }
+        }
+      },
+      {
+        "Guid": "AddVelocity",
+        "Script": "9f78bb98bc9effbc:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Mode": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "int",
+              "Value": 2
+            }
+          },
+          "Module.ConeAngle": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 1.32
+            }
+          },
+          "Module.Speed": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 5
+            }
+          },
+          "Module.Velocity": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "vec3",
+              "Value": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "ParticleUpdate": [
+      {
+        "Guid": "ParticleState",
+        "Script": "81ec57d7f6b9dad0:0000000000000001",
+        "Enabled": true,
+        "Inputs": {}
+      },
+      {
+        "Guid": "GravityForce",
+        "Script": "af3530c171414ce2:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Gravity": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "vec3",
+              "Value": [
+                0,
+                -15,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "Guid": "SolveForcesAndVelocity",
+        "Script": "b86ec98ca2055941:0000000000000001",
+        "Enabled": true,
+        "Inputs": {}
+      },
+      {
+        "Guid": "SpriteRotationRate",
+        "Script": "9b1416630f7f29ba:0000000000000001",
+        "Enabled": true,
+        "Inputs": {
+          "Module.Rate": {
+            "Kind": "Literal",
+            "Value": {
+              "Type": "float",
+              "Value": 3.8
+            }
+          }
+        }
+      },
+      {
+        "Guid": "ScaleSpriteSize",
+        "Script": "9e5969f97d0a73b7:0000000000000001",
+        "Enabled": true,
+        "Inputs": {}
+      },
+      {
+        "Guid": "ScaleColor",
+        "Script": "880ed147ec438c44:0000000000000001",
+        "Enabled": true,
+        "Inputs": {}
+      }
+    ]
+  },
+  "Attributes": [],
+  "Renderers": [
+    {
+      "Guid": "spark",
+      "Kind": "Sprite",
+      "Material": "acdc00000000012e:0000000000000001",
+      "Facing": "ViewPlane",
+      "Sort": "EmitterOrder",
+      "SortAscending": false,
+      "CastShadows": false,
+      "LockedAxisEnable": false,
+      "LockedAxis": [
+        0,
+        0,
+        1
+      ],
+      "Meshes": [],
+      "Pivot": [
+        0.5,
+        0.5
+      ],
+      "FacingVector": [
+        0,
+        0,
+        1
+      ],
+      "AlignmentVector": [
+        0,
+        1,
+        0
+      ],
+      "Rows": 1,
+      "Columns": 1,
+      "LightingNormal": "CameraFacing",
+      "LightingEvaluation": "PerPixel",
+      "Curvature": 1,
+      "ReceiveShadows": false,
+      "FrameBlending": false,
+      "DepthFadeDistance": 0,
+      "Bindings": {
+        "Color": "Particles.Color",
+        "DynamicMaterialParameter": "Particles.DynamicMaterialParameter",
+        "Position": "Particles.Position",
+        "SpriteRotation": "Particles.SpriteRotation",
+        "SpriteSize": "Particles.SpriteSize",
+        "SubImageIndex": "Particles.SubImageIndex",
+        "Velocity": "Particles.Velocity"
+      }
+    }
+  ],
+  "Overrides": [],
+  "AssetID": "acdc00000000012d:0000000000000001"
+}

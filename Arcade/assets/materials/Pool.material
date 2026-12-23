@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Pool
+shader: ''
+parameters:
+  BaseColor: [0.025, 0.47, 0.62, 1]
+  Roughness: 0.43
+  Metallic: 0.04
+  EmissiveColor: [0.012, 0.105, 0.21]
+  EmissiveIntensity: 1

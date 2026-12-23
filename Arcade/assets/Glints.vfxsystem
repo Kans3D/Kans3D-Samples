@@ -1,0 +1,18 @@
+{
+  "Version": 1,
+  "Stages": {},
+  "UserParameters": [],
+  "Seed": 27,
+  "WarmupTime": 0,
+  "WarmupTickDelta": 0.033,
+  "MaxDeltaTime": 0.1,
+  "Emitters": [
+    {
+      "Guid": "Glints",
+      "Name": "Glints",
+      "Enabled": true,
+      "Reference": "acdc00000000012d:0000000000000001",
+      "Overrides": []
+    }
+  ]
+}

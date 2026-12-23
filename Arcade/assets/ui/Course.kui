@@ -1,0 +1,728 @@
+{
+  "Version": 1,
+  "ReferenceResolution": [
+    1280,
+    720
+  ],
+  "ScaleMode": "ScaleWithScreenSize",
+  "Match": 0.5,
+  "Widgets": [
+    {
+      "ID": 999,
+      "Name": "Page",
+      "Type": "Panel",
+      "Visible": true,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0,
+          0
+        ],
+        "AnchorsMax": [
+          1,
+          1
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          0,
+          0
+        ],
+        "Size": [
+          0,
+          0
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 0,
+      "Properties": {
+        "BackgroundColor": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "Children": [
+        {
+          "ID": 1,
+          "Name": "Strip",
+          "Type": "Panel",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0
+            ],
+            "AnchorsMax": [
+              0,
+              0
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              30,
+              26
+            ],
+            "Size": [
+              482,
+              60
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 0,
+          "Properties": {
+            "BackgroundColor": [
+              0.02,
+              0.045,
+              0.13,
+              0.94
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 2,
+          "Name": "Score",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0
+            ],
+            "AnchorsMax": [
+              0,
+              0
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              52,
+              40
+            ],
+            "Size": [
+              1050,
+              41.6
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 1,
+          "Properties": {
+            "Text": "00.00    /    0 GOLD",
+            "Size": 26,
+            "Color": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 21,
+          "Name": "Badge",
+          "Type": "Panel",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0.5,
+              0.5
+            ],
+            "AnchorsMax": [
+              0.5,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              -145,
+              -174
+            ],
+            "Size": [
+              290,
+              94
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 2,
+          "Properties": {
+            "BackgroundColor": [
+              0.02,
+              0.045,
+              0.13,
+              0.94
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 3,
+          "Name": "Callout",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0.5,
+              0.5
+            ],
+            "AnchorsMax": [
+              0.5,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              -300,
+              -167
+            ],
+            "Size": [
+              600,
+              95
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 3,
+          "Properties": {
+            "Text": "3",
+            "Size": 57,
+            "Color": [
+              0.99,
+              0.78,
+              0.22,
+              1
+            ],
+            "HorizontalAlignment": "Center"
+          },
+          "Children": []
+        },
+        {
+          "ID": 20,
+          "Name": "Guide",
+          "Type": "Panel",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              1
+            ],
+            "AnchorsMax": [
+              0,
+              1
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              30,
+              -76
+            ],
+            "Size": [
+              448,
+              44
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 4,
+          "Properties": {
+            "BackgroundColor": [
+              0.02,
+              0.045,
+              0.13,
+              0.94
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 4,
+          "Name": "Help",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              1
+            ],
+            "AnchorsMax": [
+              0,
+              1
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              48,
+              -65
+            ],
+            "Size": [
+              600,
+              40
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 5,
+          "Properties": {
+            "Text": "A / D    STEER      ESC    PAUSE      M    SOUND",
+            "Size": 17,
+            "Color": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 22,
+          "Name": "PausePanel",
+          "Type": "Panel",
+          "Visible": false,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0.5,
+              0.5
+            ],
+            "AnchorsMax": [
+              0.5,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              -226,
+              -79
+            ],
+            "Size": [
+              452,
+              158
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 10,
+          "Properties": {
+            "BackgroundColor": [
+              0.02,
+              0.045,
+              0.13,
+              0.94
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 23,
+          "Name": "PauseTitle",
+          "Type": "Text",
+          "Visible": false,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0.5,
+              0.5
+            ],
+            "AnchorsMax": [
+              0.5,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              -220,
+              -52
+            ],
+            "Size": [
+              440,
+              70
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 11,
+          "Properties": {
+            "Text": "PAUSED",
+            "Size": 44,
+            "Color": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ],
+            "HorizontalAlignment": "Center"
+          },
+          "Children": []
+        },
+        {
+          "ID": 24,
+          "Name": "Resume",
+          "Type": "Text",
+          "Visible": false,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0.5,
+              0.5
+            ],
+            "AnchorsMax": [
+              0.5,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              -220,
+              16
+            ],
+            "Size": [
+              440,
+              40
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 12,
+          "Properties": {
+            "Text": "ESC  /  START     TO RESUME",
+            "Size": 19,
+            "Color": [
+              0.93,
+              0.96,
+              1,
+              1
+            ],
+            "HorizontalAlignment": "Center"
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "ID": 5,
+      "Name": "Shade",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -2100,
+          -2100
+        ],
+        "Size": [
+          4200,
+          4200
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 6,
+      "Properties": {
+        "BackgroundColor": [
+          0.035,
+          0.095,
+          0.19,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 6,
+      "Name": "Track",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -286,
+          30
+        ],
+        "Size": [
+          572,
+          10
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 7,
+      "Properties": {
+        "BackgroundColor": [
+          0.12,
+          0.21,
+          0.34,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 7,
+      "Name": "Fill",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -286,
+          30
+        ],
+        "Size": [
+          1,
+          10
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 8,
+      "Properties": {
+        "BackgroundColor": [
+          0.25,
+          0.98,
+          0.8,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 8,
+      "Name": "Loading",
+      "Type": "Text",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -320,
+          -67
+        ],
+        "Size": [
+          640,
+          75
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 9,
+      "Properties": {
+        "Text": "LOADING",
+        "Size": 39,
+        "Color": [
+          0.94,
+          0.96,
+          1,
+          1
+        ],
+        "HorizontalAlignment": "Center"
+      },
+      "Children": []
+    }
+  ]
+}

@@ -1,0 +1,761 @@
+{
+  "Version": 1,
+  "ReferenceResolution": [
+    1280,
+    720
+  ],
+  "ScaleMode": "ScaleWithScreenSize",
+  "Match": 0.5,
+  "Widgets": [
+    {
+      "ID": 999,
+      "Name": "Page",
+      "Type": "Panel",
+      "Visible": true,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0,
+          0
+        ],
+        "AnchorsMax": [
+          1,
+          1
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          0,
+          0
+        ],
+        "Size": [
+          0,
+          0
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 0,
+      "Properties": {
+        "BackgroundColor": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "Children": [
+        {
+          "ID": 1,
+          "Name": "Card",
+          "Type": "Panel",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              64,
+              -244
+            ],
+            "Size": [
+              518,
+              478
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 0,
+          "Properties": {
+            "BackgroundColor": [
+              0.035,
+              0.085,
+              0.19,
+              0.98
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 2,
+          "Name": "Band",
+          "Type": "Panel",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              64,
+              -244
+            ],
+            "Size": [
+              518,
+              7
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 1,
+          "Properties": {
+            "BackgroundColor": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 3,
+          "Name": "Sector",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              106,
+              -202
+            ],
+            "Size": [
+              465,
+              32.0
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 2,
+          "Properties": {
+            "Text": "FINISH    /    720 M",
+            "Size": 20,
+            "Color": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 4,
+          "Name": "Title",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              102,
+              -156
+            ],
+            "Size": [
+              465,
+              126.4
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 3,
+          "Properties": {
+            "Text": "LANDED",
+            "Size": 76,
+            "Color": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 5,
+          "Name": "Summary",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              106,
+              -42
+            ],
+            "Size": [
+              465,
+              41.6
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 4,
+          "Properties": {
+            "Text": "Course complete",
+            "Size": 24,
+            "Color": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 6,
+          "Name": "Record",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              106,
+              11
+            ],
+            "Size": [
+              465,
+              33.6
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 5,
+          "Properties": {
+            "Text": "A / D   or   left stick",
+            "Size": 19,
+            "Color": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 7,
+          "Name": "Launch",
+          "Type": "Button",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              104,
+              90
+            ],
+            "Size": [
+              432,
+              80
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 6,
+          "Properties": {
+            "BackgroundColor": [
+              1,
+              0.75,
+              0.16,
+              1
+            ],
+            "States": {
+              "Normal": {
+                "Color": [
+                  0.6,
+                  0.72,
+                  0.9,
+                  1
+                ]
+              },
+              "Selected": {
+                "Color": [
+                  0.32,
+                  0.96,
+                  0.8,
+                  1
+                ]
+              },
+              "Hovered": {
+                "Color": [
+                  0.99,
+                  0.8,
+                  0.27,
+                  1
+                ]
+              },
+              "Pressed": {
+                "Color": [
+                  0.8,
+                  0.62,
+                  0.2,
+                  1
+                ]
+              }
+            }
+          },
+          "Children": []
+        },
+        {
+          "ID": 8,
+          "Name": "Action",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              138,
+              114
+            ],
+            "Size": [
+              465,
+              36.800000000000004
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 7,
+          "Properties": {
+            "Text": "RETRY       /       ENTER  OR  A",
+            "Size": 23,
+            "Color": [
+              0.02,
+              0.045,
+              0.13,
+              0.94
+            ]
+          },
+          "Children": []
+        },
+        {
+          "ID": 25,
+          "Name": "Back",
+          "Type": "Text",
+          "Visible": true,
+          "Enabled": true,
+          "Rect": {
+            "AnchorsMin": [
+              0,
+              0.5
+            ],
+            "AnchorsMax": [
+              0,
+              0.5
+            ],
+            "Pivot": [
+              0,
+              0
+            ],
+            "Position": [
+              105,
+              187
+            ],
+            "Size": [
+              430,
+              32
+            ],
+            "Offsets": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "Rotation": 0,
+            "Scale": [
+              1,
+              1
+            ]
+          },
+          "SortOrder": 12,
+          "Properties": {
+            "Text": "ESC  /  B      BACK TO MENU",
+            "Size": 16,
+            "Color": [
+              0.24,
+              0.99,
+              0.8,
+              1
+            ]
+          },
+          "Children": []
+        }
+      ]
+    },
+    {
+      "ID": 9,
+      "Name": "Shade",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -2100,
+          -2100
+        ],
+        "Size": [
+          4200,
+          4200
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 8,
+      "Properties": {
+        "BackgroundColor": [
+          0.035,
+          0.095,
+          0.19,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 10,
+      "Name": "Track",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -286,
+          30
+        ],
+        "Size": [
+          572,
+          10
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 9,
+      "Properties": {
+        "BackgroundColor": [
+          0.12,
+          0.21,
+          0.34,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 11,
+      "Name": "Fill",
+      "Type": "Panel",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -286,
+          30
+        ],
+        "Size": [
+          1,
+          10
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 10,
+      "Properties": {
+        "BackgroundColor": [
+          0.25,
+          0.98,
+          0.8,
+          1
+        ]
+      },
+      "Children": []
+    },
+    {
+      "ID": 12,
+      "Name": "Loading",
+      "Type": "Text",
+      "Visible": false,
+      "Enabled": true,
+      "Rect": {
+        "AnchorsMin": [
+          0.5,
+          0.5
+        ],
+        "AnchorsMax": [
+          0.5,
+          0.5
+        ],
+        "Pivot": [
+          0,
+          0
+        ],
+        "Position": [
+          -320,
+          -67
+        ],
+        "Size": [
+          640,
+          75
+        ],
+        "Offsets": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "Rotation": 0,
+        "Scale": [
+          1,
+          1
+        ]
+      },
+      "SortOrder": 11,
+      "Properties": {
+        "Text": "LOADING",
+        "Size": 39,
+        "Color": [
+          0.94,
+          0.96,
+          1,
+          1
+        ],
+        "HorizontalAlignment": "Center"
+      },
+      "Children": []
+    }
+  ]
+}
