@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: Sample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -576,7 +579,10 @@ Entities:
         {}
       TimeScale: 1
     ScriptComponent:
-      ClassName: Sample.RibbonSource
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.RibbonSource
+          Enabled: true
   - Entity: 110
     TagComponent:
       Tag: Pedestal Mesh renderer
@@ -856,7 +862,10 @@ Entities:
       Materials:
         - 5300000000000003:0000000000000001
     ScriptComponent:
-      ClassName: Sample.RotateTorus
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.RotateTorus
+          Enabled: true
   - Entity: 116
     TagComponent:
       Tag: Pedestal Curl-noise swirl
@@ -1418,4 +1427,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: Sample.NavGallery
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.SceneNavigator
+          Enabled: true

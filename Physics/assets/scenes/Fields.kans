@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: PhysicsSample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -9620,4 +9623,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.NavFields
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.SceneNavigator
+          Enabled: true

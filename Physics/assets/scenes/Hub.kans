@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: PhysicsSample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -462,7 +465,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 107
     Parent: 106
     TagComponent:
@@ -691,7 +700,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 113
     Parent: 112
     TagComponent:
@@ -1315,7 +1330,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 118
     Parent: 117
     TagComponent:
@@ -1882,7 +1903,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 122
     Parent: 121
     TagComponent:
@@ -3263,7 +3290,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 128
     Parent: 127
     TagComponent:
@@ -5866,7 +5899,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 137
     Parent: 136
     TagComponent:
@@ -6273,7 +6312,13 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.RotateIcon
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.RotateIcon
+          Enabled: true
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 145
     Parent: 144
     TagComponent:
@@ -6505,4 +6550,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.NavHub
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.SceneNavigator
+          Enabled: true

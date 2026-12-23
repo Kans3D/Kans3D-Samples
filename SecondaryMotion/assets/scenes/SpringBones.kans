@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: Sample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -906,7 +909,10 @@ Entities:
       TeleportRotation: 90
       Enabled: true
     ScriptComponent:
-      ClassName: Sample.HeadTurn
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.HeadTurn
+          Enabled: true
   - Entity: 107
     Parent: 106
     TagComponent:
@@ -7913,7 +7919,10 @@ Entities:
       TeleportRotation: 90
       Enabled: true
     ScriptComponent:
-      ClassName: Sample.ShakeBase
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.ShakeBase
+          Enabled: true
   - Entity: 132
     Parent: 131
     TagComponent:
@@ -10784,7 +10793,10 @@ Entities:
       TeleportRotation: 90
       Enabled: true
     ScriptComponent:
-      ClassName: Sample.ShakeBase
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.ShakeBase
+          Enabled: true
   - Entity: 146
     Parent: 145
     TagComponent:
@@ -13655,7 +13667,10 @@ Entities:
       TeleportRotation: 90
       Enabled: true
     ScriptComponent:
-      ClassName: Sample.ShakeBase
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.ShakeBase
+          Enabled: true
   - Entity: 160
     Parent: 159
     TagComponent:
@@ -16453,4 +16468,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: Sample.NavSpringBones
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.SceneNavigator
+          Enabled: true

@@ -3,7 +3,7 @@ Mesh: 0482fddad6e219be:0000000000000002
 Section: 0
 VertexCount: 480
 WeldEpsilon: 9.99999975e-06
-TopologyHash: 1510182876341039615
+TopologyHash: 10697743136181772703
 RenderToSim:
   - 0
   - 1

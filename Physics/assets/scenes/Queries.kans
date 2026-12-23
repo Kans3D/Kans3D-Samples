@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: PhysicsSample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -801,7 +804,23 @@ Entities:
       Shape: {Type: Sphere, Size: [0.300000012, 0.300000012, 0.300000012], Width: 0.300000012, Depth: 0.300000012, Height: 0.300000012, Radius: 0.150000006, Segments: 24}
       Materials: [5300000000000006:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Queries
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Queries
+          Enabled: true
+          Fields:
+            Pillar: '{"type":"ref:Kans.Entity","value":{"$entity":104,"slot":0}}'
+            RayHit: '{"type":"ref:Kans.Transform","value":{"$entity":146,"slot":0}}'
+            Ghost: '{"type":"ref:Kans.Transform","value":{"$entity":147,"slot":0}}'
+            Segments: '{"type":"List<ref:Kans.Entity>","value":[{"$entity":114,"slot":0},{"$entity":115,"slot":0},{"$entity":116,"slot":0},{"$entity":117,"slot":0},{"$entity":118,"slot":0},{"$entity":119,"slot":0},{"$entity":120,"slot":0},{"$entity":121,"slot":0},{"$entity":122,"slot":0},{"$entity":123,"slot":0},{"$entity":124,"slot":0},{"$entity":125,"slot":0},{"$entity":126,"slot":0},{"$entity":127,"slot":0},{"$entity":128,"slot":0},{"$entity":129,"slot":0},{"$entity":130,"slot":0},{"$entity":131,"slot":0},{"$entity":132,"slot":0},{"$entity":133,"slot":0},{"$entity":134,"slot":0},{"$entity":135,"slot":0},{"$entity":136,"slot":0},{"$entity":137,"slot":0},{"$entity":138,"slot":0},{"$entity":139,"slot":0},{"$entity":140,"slot":0},{"$entity":141,"slot":0},{"$entity":142,"slot":0},{"$entity":143,"slot":0},{"$entity":144,"slot":0},{"$entity":145,"slot":0}]}'
+        - InstanceID: 3
+          ClassName: PhysicsSample.HighlightOverlaps
+          Enabled: true
+          Fields:
+            Targets: '{"type":"List<ref:Kans.Entity>","value":[{"$entity":106,"slot":0},{"$entity":107,"slot":0},{"$entity":108,"slot":0},{"$entity":109,"slot":0},{"$entity":110,"slot":0},{"$entity":111,"slot":0},{"$entity":112,"slot":0},{"$entity":113,"slot":0}]}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 106
     TagComponent:
       Tag: Target 0
@@ -4302,7 +4321,15 @@ Entities:
       Shape: {Type: Cube, Size: [2, 2, 2], Width: 2, Depth: 2, Height: 2, Radius: 1, Segments: 24}
       Materials: [530000000000000b:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Events
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Events
+          Enabled: true
+          Fields:
+            Screen: '{"type":"ref:Kans.UIScreenComponent","value":{"$entity":90,"slot":0}}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 150
     TagComponent:
       Tag: Ball 0
@@ -4776,7 +4803,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release6
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":0}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 151
     TagComponent:
       Tag: Ball 1
@@ -5250,7 +5287,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release7
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":1.5}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 152
     TagComponent:
       Tag: Ball 2
@@ -5724,7 +5771,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release8
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":3}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 153
     TagComponent:
       Tag: Ball 3
@@ -6198,7 +6255,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release9
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":4.5}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 154
     TagComponent:
       Tag: Ball 4
@@ -6672,7 +6739,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release10
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":6}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 155
     TagComponent:
       Tag: Ball 5
@@ -7146,7 +7223,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release11
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":7.5}'
+            Period: '{"type":"float","value":9}'
+            ActiveLayer: '{"type":"int","value":1}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.BallContacts
+          Enabled: true
   - Entity: 999
     TagComponent:
       Tag: Scene Navigator
@@ -7164,4 +7251,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.NavQueries
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.SceneNavigator
+          Enabled: true

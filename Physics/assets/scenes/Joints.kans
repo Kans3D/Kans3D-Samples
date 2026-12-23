@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: PhysicsSample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -5650,7 +5653,10 @@ Entities:
       Shape: {Type: Sphere, Size: [0.349999994, 0.349999994, 0.349999994], Width: 0.349999994, Depth: 0.349999994, Height: 0.349999994, Radius: 0.174999997, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Swing
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Swing
+          Enabled: true
   - Entity: 122
     TagComponent:
       Tag: Chain Ball Joint
@@ -6189,7 +6195,10 @@ Entities:
       Shape: {Type: Cube, Size: [1, 2, 0.100000001], Depth: 0.100000001, Height: 2, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.DoorPush
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.DoorPush
+          Enabled: true
   - Entity: 128
     TagComponent:
       Tag: Door Hinge
@@ -8435,7 +8444,12 @@ Entities:
       Shape: {Type: Sphere, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Release12
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Release
+          Enabled: true
+          Fields:
+            Delay: '{"type":"float","value":1}'
   - Entity: 146
     TagComponent:
       Tag: Label Bridge
@@ -9051,7 +9065,17 @@ Entities:
       Shape: {Type: Sphere, Size: [0.600000024, 0.600000024, 0.600000024], Width: 0.600000024, Depth: 0.600000024, Height: 0.600000024, Radius: 0.300000012, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.PendulumMotion
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.PendulumMotion
+          Enabled: true
+          Fields:
+            Anchor: '{"type":"ref:Kans.Transform","value":{"$entity":147,"slot":0}}'
+            Distance: '{"type":"ref:Kans.Transform","value":{"$entity":149,"slot":0}}'
+            Rope: '{"type":"ref:Kans.Transform","value":{"$entity":150,"slot":0}}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 149
     TagComponent:
       Tag: Distance
@@ -9301,4 +9325,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.NavJoints
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.SceneNavigator
+          Enabled: true

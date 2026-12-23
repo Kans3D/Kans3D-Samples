@@ -2034,7 +2034,15 @@ Entities:
       Shape: {Type: Cube, Size: [1.79999995, 0.600000024, 4], Width: 1.79999995, Depth: 4, Height: 0.600000024, Radius: 0.899999976, Segments: 24}
       Materials: [5300000000000005:0000000000000001]
     ScriptComponent:
-      ClassName: PhysicsSample.Driver
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.Driver
+          Enabled: true
+          Fields:
+            Camera: '{"type":"ref:Kans.Transform","value":{"$entity":101,"slot":0}}'
+        - InstanceID: 2
+          ClassName: PhysicsSample.SceneCheck
+          Enabled: true
   - Entity: 124
     Parent: 123
     TagComponent:
@@ -2276,4 +2284,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: PhysicsSample.NavVehicle
+      Entries:
+        - InstanceID: 1
+          ClassName: PhysicsSample.SceneNavigator
+          Enabled: true

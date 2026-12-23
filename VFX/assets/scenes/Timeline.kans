@@ -737,7 +737,10 @@ Entities:
         Smoke: 112
         Sparks: 106
     ScriptComponent:
-      ClassName: Sample.TimelineControls
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.TimelineControls
+          Enabled: true
   - Entity: 999
     TagComponent:
       Tag: Scene Navigator
@@ -755,4 +758,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: Sample.NavTimeline
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.SceneNavigator
+          Enabled: true

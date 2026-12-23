@@ -236,7 +236,10 @@ Entities:
       Primary: true
       FixedAspectRatio: false
     ScriptComponent:
-      ClassName: Sample.OrbitCamera
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.OrbitCamera
+          Enabled: true
   - Entity: 103
     TagComponent:
       Tag: Sun
@@ -448,7 +451,10 @@ Entities:
       LayerMask: 4294967295
       AffectMask: 2
     ScriptComponent:
-      ClassName: Sample.Gusts
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.Gusts
+          Enabled: true
   - Entity: 107
     TagComponent:
       Tag: Label Pinned flag
@@ -518,7 +524,10 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: Sample.WalkCircle
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.WalkCircle
+          Enabled: true
   - Entity: 109
     Parent: 108
     TagComponent:
@@ -1692,7 +1701,10 @@ Entities:
       Shape: {Type: Sphere, Size: [1.20000005, 1.20000005, 1.20000005], Width: 1.20000005, Depth: 1.20000005, Height: 1.20000005, Radius: 0.600000024, Segments: 24}
       Materials: [5300000000000002:0000000000000001]
     ScriptComponent:
-      ClassName: Sample.RollThrough
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.RollThrough
+          Enabled: true
   - Entity: 999
     TagComponent:
       Tag: Scene Navigator
@@ -1710,4 +1722,7 @@ Entities:
         - 1
         - 1
     ScriptComponent:
-      ClassName: Sample.NavCloth
+      Entries:
+        - InstanceID: 1
+          ClassName: Sample.SceneNavigator
+          Enabled: true
