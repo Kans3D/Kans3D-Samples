@@ -9,9 +9,15 @@ You may download, use and share them unchanged for non-commercial purposes,
 with attribution to Kans3D. You may not share modified versions, and you may
 not use them for commercial purposes.
 
-Exception: the HDR sky images (*.hdr) come from Poly Haven (https://polyhaven.com)
-and are dedicated to the public domain under CC0 1.0. They are not covered by
-the licence above.
+Exceptions, not covered by the licence above:
+
+- The HDR images studio_country_hall, overcast_soil_puresky, metro_noord and
+  rosendal_park_sunset_puresky come from Poly Haven (https://polyhaven.com) and
+  are dedicated to the public domain under CC0 1.0.
+- The models and textures in Environments/assets/models/StillLife.glb come from
+  Poly Haven and are dedicated to the public domain under CC0 1.0:
+  round_wooden_table_01, marble_bust_01, brass_vase_01, antique_ceramic_vase_01,
+  chess_set, food_apple_01, brass_goblets and book_encyclopedia_set_01.
 
 -----------------------------------------------------------------------
 
