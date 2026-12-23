@@ -117,7 +117,7 @@ Widgets:
             - 1
         SortOrder: 0
         Properties:
-          Text: Niagara-style GPU particles
+          Text: GPU particles
           Size: 16
           Color:
             - 0.815999985
@@ -158,7 +158,7 @@ Widgets:
             - 1
         SortOrder: 0
         Properties:
-          Text: Niagara 风格的 GPU 粒子
+          Text: GPU 粒子
           Size: 14
           Color:
             - 0.815999985

@@ -1,0 +1,213 @@
+Version: 1
+Name: StreamC
+Parent: 0000000000000000:0000000000000000
+Target: GPU
+Space: World
+Capacity: 262144
+Deterministic: true
+FixedBounds: null
+CullDistance: 0
+DistancePolicy: PauseSpawning
+Stages:
+  EmitterUpdate:
+  - Guid: SpawnRate
+    Script: b0a6b05789834e6d:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Rate:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 60000
+  ParticleSpawn:
+  - Guid: InitializeParticle
+    Script: 82f92b6d396e781e:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Color:
+        Kind: Literal
+        Value:
+          Type: color
+          Value:
+          - 1
+          - 1
+          - 1
+          - 1
+      Module.Lifetime:
+        Kind: DynamicInput
+        Script: b78f776a39cdf4e4:0000000000000001
+        Inputs:
+          Module.Min:
+            Kind: Literal
+            Value:
+              Type: float
+              Value: 2.5
+          Module.Max:
+            Kind: Literal
+            Value:
+              Type: float
+              Value: 5.2
+      Module.SpriteSize:
+        Kind: Literal
+        Value:
+          Type: vec2
+          Value:
+          - 0.0026
+          - 0.013
+  - Guid: ShapeLocation
+    Script: 855edced6692321f:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Radius:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.22
+  - Guid: AddVelocity
+    Script: 9f78bb98bc9effbc:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.ConeAngle:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.16
+      Module.Mode:
+        Kind: Literal
+        Value:
+          Type: int
+          Value: 2
+      Module.Speed:
+        Kind: DynamicInput
+        Script: b78f776a39cdf4e4:0000000000000001
+        Inputs:
+          Module.Min:
+            Kind: Literal
+            Value:
+              Type: float
+              Value: 1.8
+          Module.Max:
+            Kind: Literal
+            Value:
+              Type: float
+              Value: 3.2
+      Module.Velocity:
+        Kind: Literal
+        Value:
+          Type: vec3
+          Value:
+          - 0.25
+          - 0.95
+          - 0.05
+  ParticleUpdate:
+  - Guid: ParticleState
+    Script: 81ec57d7f6b9dad0:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: CurlNoiseForce
+    Script: 91b2a00000000001:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Strength:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 4.2
+      Module.Frequency:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 0.5
+      Module.Octaves:
+        Kind: Literal
+        Value:
+          Type: int
+          Value: 2
+  - Guid: Drag
+    Script: 8f387eeb2a327e78:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Drag:
+        Kind: Literal
+        Value:
+          Type: float
+          Value: 1.6
+  - Guid: SolveForcesAndVelocity
+    Script: b86ec98ca2055941:0000000000000001
+    Enabled: true
+    Inputs: {}
+  - Guid: Age colours
+    Script: 880ed147ec438c44:0000000000000001
+    Enabled: true
+    Inputs:
+      Module.Curve:
+        Kind: DataInterface
+        Binding:
+          Kind: Gradient
+          Times:
+          - 0
+          - 0.12
+          - 0.55
+          - 1
+          Values:
+          - - 0.8250000000000001
+            - 0.49500000000000005
+            - 0.165
+            - 1
+          - - 0.77
+            - 0.30250000000000005
+            - 0.044000000000000004
+            - 1
+          - - 0.49500000000000005
+            - 0.08800000000000001
+            - 0.027500000000000004
+            - 1
+          - - 0.011000000000000001
+            - 0.0
+            - 0.0
+            - 1
+Channels: []
+Attributes: []
+Renderers:
+- Guid: sprite
+  Kind: Sprite
+  Material: acdc000000000a09:0000000000000001
+  Facing: Velocity
+  Sort: EmitterOrder
+  SortAscending: false
+  CastShadows: false
+  LockedAxisEnable: false
+  LockedAxis:
+  - 0
+  - 0
+  - 1
+  Meshes: []
+  Pivot:
+  - 0.5
+  - 0.5
+  FacingVector:
+  - 0
+  - 0
+  - 1
+  AlignmentVector:
+  - 0
+  - 1
+  - 0
+  Rows: 1
+  Columns: 1
+  LightingNormal: CameraFacing
+  LightingEvaluation: PerPixel
+  Curvature: 1
+  ReceiveShadows: true
+  FrameBlending: false
+  DepthFadeDistance: 0
+  Bindings:
+    Color: Particles.Color
+    DynamicMaterialParameter: Particles.DynamicMaterialParameter
+    Position: Particles.Position
+    SpriteRotation: Particles.SpriteRotation
+    SpriteSize: Particles.SpriteSize
+    SubImageIndex: Particles.SubImageIndex
+    Velocity: Particles.Velocity
+Overrides: []
+AssetID: acdc000000000a04:0000000000000001

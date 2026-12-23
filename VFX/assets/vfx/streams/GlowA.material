@@ -1,0 +1,15 @@
+magic: KansMaterial
+version: 4
+name: GlowA
+shader: ''
+parameters:
+  BaseColor: [0, 0, 0, 1]
+  Roughness: 1
+  Metallic: 0
+  EmissiveColor: [0.03, 0.32, 1.0]
+  EmissiveIntensity: 1.5
+  VertexColorStrength: 1
+textures: {BaseColorMap: "acdc000000000801:0000000000000001", EmissiveMap: "acdc000000000801:0000000000000001"}
+render:
+  alpha_mode: additive
+  double_sided: true

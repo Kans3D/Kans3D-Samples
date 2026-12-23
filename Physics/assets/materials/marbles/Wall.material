@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Wall
+shader: ''
+parameters:
+  BaseColor: [0.1483, 0.4009, 0.4854, 1]
+  Roughness: 0.8
+  Metallic: 0
+render:
+  double_sided: true

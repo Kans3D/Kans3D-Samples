@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Mint
+shader: ''
+parameters:
+  BaseColor: [0.0177, 0.4009, 0.2176, 1]
+  Roughness: 0.3
+  Metallic: 0
+render:
+  double_sided: true

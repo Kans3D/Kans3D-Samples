@@ -1,0 +1,267 @@
+Version: 1
+Scene: Sparks
+PostProcess:
+  Exposure:
+    Mode: Manual
+    ManualEV100: 0.3
+    Compensation: 0
+    Aperture: 4
+    FocalLengthMm: 50
+    SensorHeightMm: 24
+    ShutterSeconds: 0.00800000038
+    ISO: 100
+  DepthOfField:
+    Mode: 'Off'
+    FocusTarget: 0
+    FocusDistance: 1.90142047
+    NearFocus: 3
+    FarFocus: 7
+    NearBlend: 2
+    FarBlend: 5
+    MaxCoCPercent: 1.20000005
+    BokehStrength: 0.25
+    Samples: 32
+  Bloom:
+    Enabled: true
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.22
+    Scatter: 0.699999988
+    Tint:
+    - 1
+    - 1
+    - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ''
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Fog:
+    Enabled: false
+    Density: 0.0199999996
+    HeightFalloff: 0.200000003
+    BaseHeight: 0
+    Albedo:
+    - 1
+    - 1
+    - 1
+    Extinction: 1
+    Anisotropy: 0.200000003
+    VolumetricFogDistance: 64
+    GridPixelSize: 8
+    DepthSlices: 64
+    HistoryWeight: 0.899999976
+    Noise: false
+    NoiseScale: 0.100000001
+    NoiseAmount: 0.5
+    NoiseScroll:
+    - 0.0299999993
+    - 0
+    - 0.00999999978
+    FollowWind: false
+  GlobalIllumination:
+    Method: RayTraced
+    CameraVolumeProbes:
+    - 32
+    - 16
+    - 32
+    CameraCascades: 1
+    CameraVolume: true
+    CameraVolumeSpacing: 1
+    RaysPerProbe: 192
+    ProbeUpdateBudget: 4096
+    Hysteresis: 0.970000029
+    Bounces: true
+    MaxHitLights: 8
+  AmbientOcclusion:
+    Method: RayTraced
+    BentNormals: true
+    Enabled: true
+    FullResolution: false
+    Slices: 3
+    Steps: 6
+    Radius: 1
+    Intensity: 1
+    Power: 1
+    Falloff: 0.5
+    Thickness: 0.100000001
+  Reflections:
+    Method: RayTraced
+    MaxRoughness: 0.600000024
+    HalfResolution: true
+    MaxRayDistance: 200
+    SamplesPerPixel: 1
+    ScreenSpaceFirst: true
+  ScreenSpaceReflections:
+    Enabled: false
+    HalfResolution: true
+    MaxSteps: 128
+    MaxRoughness: 0.600000024
+    Thickness: 0.150000006
+    Intensity: 1
+  Map: assets/textures/HDR/metro_noord_4k.hdr
+  Rotation: 181.879074
+  ShowSkybox: false
+  DiffuseIntensity: 0.05
+  SpecularIntensity: 0.1
+  BackgroundColor:
+  - 0.004
+  - 0.006
+  - 0.012
+Entities:
+- Entity: 13382491918751120300
+  TagComponent:
+    Tag: Prefab
+  TransformComponent:
+    Position:
+    - 0
+    - 0
+    - 0
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  PrefabInstanceComponent:
+    Prefab: 0e9f981e8990aff9:0e5d26f5b61e77e2
+    DrawOrder: 1
+    Overrides: []
+- Entity: 7882478998410793592
+  TagComponent:
+    Tag: Camera
+  TransformComponent:
+    Position:
+    - 0.620000005
+    - 1.5
+    - 1.72000003
+    Rotation:
+    - -0.142480686
+    - 0.346955299
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  CameraComponent:
+    ProjectionType: 0
+    PerspectiveFOV: 32
+    PerspectiveNearClip: 0.100000001
+    PerspectiveFarClip: 1000
+    OrthographicSize: 10
+    OrthographicNearClip: -1
+    OrthographicFarClip: 1
+    AspectRatio: 1
+    AntiAliasing: 5
+    Primary: true
+    FixedAspectRatio: false
+- Entity: 7001
+  TagComponent:
+    Tag: Spark light
+  TransformComponent:
+    Position:
+    - -0.06
+    - 1.53
+    - 0.1
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  PointLightComponent:
+    Diffuse_Intensity: &id001
+    - 1.25
+    - 0.52
+    - 0.15
+    Specular_Intensity: *id001
+    Ambient_Intensity:
+    - 0
+    - 0
+    - 0
+    Shadows:
+      Enabled: true
+      Resolution: 1024
+      ConstantBias: 1.25
+      SlopeBias: 1.75
+      NormalOffset: 0.004
+      Filter: 2
+      AngularRadius: 0.5
+      SourceRadius: 0.02
+      Cascades: 4
+      Lambda: 0.75
+      MaxDistance: 80
+      Blend: 0.1
+- Entity: 7002
+  TagComponent:
+    Tag: Window
+  TransformComponent:
+    Position:
+    - -1.6
+    - 2.1
+    - -1.1
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  PointLightComponent:
+    Diffuse_Intensity: &id002
+    - 0.7
+    - 1.35
+    - 3.4
+    Specular_Intensity: *id002
+    Ambient_Intensity:
+    - 0
+    - 0
+    - 0
+    Shadows:
+      Enabled: true
+      Resolution: 1024
+      ConstantBias: 1.25
+      SlopeBias: 1.75
+      NormalOffset: 0.004
+      Filter: 2
+      AngularRadius: 0.5
+      SourceRadius: 0.25
+      Cascades: 4
+      Lambda: 0.75
+      MaxDistance: 80
+      Blend: 0.1
+- Entity: 7003
+  TagComponent:
+    Tag: Sparks
+  TransformComponent:
+    Position:
+    - -0.06
+    - 1.52
+    - 0.1
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  ParticleSystemComponent:
+    FieldLayer: 0
+    CollisionMask: 4294967295
+    System: acdc000000000804:0000000000000001
+    AutoActivate: true
+    PreviewInEditMode: true
+    Loop: false
+    Prewarm: false
+    RandomSeed: false
+    SeedOverride: 17
+    UserParameters: {}
+    TimeScale: 1

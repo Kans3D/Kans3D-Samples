@@ -1,0 +1,4 @@
+version: 3
+source_id: acdc000000000801
+import: {importer: "", settings: {}}
+local_ids: {"texture:root": "0000000000000001"}

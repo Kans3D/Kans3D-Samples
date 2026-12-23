@@ -1,0 +1,7 @@
+version: 3
+source_id: acdc000000000803
+import:
+  importer: ''
+  settings: {}
+local_ids:
+  vfxemitter:root: 1

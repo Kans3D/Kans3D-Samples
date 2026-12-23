@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Step
+shader: ''
+parameters:
+  BaseColor: [0.7176, 0.4563, 0.3017, 1]
+  Roughness: 0.6
+  Metallic: 0
+render:
+  double_sided: true

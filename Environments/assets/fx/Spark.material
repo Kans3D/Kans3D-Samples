@@ -1,0 +1,15 @@
+magic: KansMaterial
+version: 4
+name: Spark
+shader: ''
+parameters:
+  BaseColor: [1, 1, 1, 1]
+  Roughness: 1
+  Metallic: 0
+  EmissiveColor: [1, 0.36, 0.08]
+  EmissiveIntensity: 11
+  VertexColorStrength: 1
+textures: {BaseColorMap: "acdc000000000801:0000000000000001", EmissiveMap: "acdc000000000801:0000000000000001"}
+render:
+  alpha_mode: additive
+  double_sided: true

@@ -1,0 +1,225 @@
+Version: 1
+Scene: Streams
+PostProcess:
+  Exposure:
+    Mode: Manual
+    ManualEV100: 0.0
+    Compensation: 0
+    Aperture: 4
+    FocalLengthMm: 50
+    SensorHeightMm: 24
+    ShutterSeconds: 0.00800000038
+    ISO: 100
+  DepthOfField:
+    Mode: 'Off'
+    FocusTarget: 0
+    FocusDistance: 1.90142047
+    NearFocus: 3
+    FarFocus: 7
+    NearBlend: 2
+    FarBlend: 5
+    MaxCoCPercent: 1.20000005
+    BokehStrength: 0.25
+    Samples: 32
+  Bloom:
+    Enabled: true
+    Threshold: 1
+    Knee: 0.5
+    Clamp: 65472
+    Intensity: 0.3
+    Scatter: 0.699999988
+    Tint:
+    - 1
+    - 1
+    - 1
+    HighQualityFiltering: false
+    Mode: Additive
+    DirtTexture: ''
+    DirtIntensity: 0
+  Tonemapping: ACES
+Environment:
+  Fog:
+    Enabled: false
+    Density: 0.0199999996
+    HeightFalloff: 0.200000003
+    BaseHeight: 0
+    Albedo:
+    - 1
+    - 1
+    - 1
+    Extinction: 1
+    Anisotropy: 0.200000003
+    VolumetricFogDistance: 64
+    GridPixelSize: 8
+    DepthSlices: 64
+    HistoryWeight: 0.899999976
+    Noise: false
+    NoiseScale: 0.100000001
+    NoiseAmount: 0.5
+    NoiseScroll:
+    - 0.0299999993
+    - 0
+    - 0.00999999978
+    FollowWind: false
+  GlobalIllumination:
+    Method: RayTraced
+    CameraVolumeProbes:
+    - 32
+    - 16
+    - 32
+    CameraCascades: 1
+    CameraVolume: true
+    CameraVolumeSpacing: 1
+    RaysPerProbe: 192
+    ProbeUpdateBudget: 4096
+    Hysteresis: 0.970000029
+    Bounces: true
+    MaxHitLights: 8
+  AmbientOcclusion:
+    Method: RayTraced
+    BentNormals: true
+    Enabled: true
+    FullResolution: false
+    Slices: 3
+    Steps: 6
+    Radius: 1
+    Intensity: 1
+    Power: 1
+    Falloff: 0.5
+    Thickness: 0.100000001
+  Reflections:
+    Method: RayTraced
+    MaxRoughness: 0.600000024
+    HalfResolution: true
+    MaxRayDistance: 200
+    SamplesPerPixel: 1
+    ScreenSpaceFirst: true
+  ScreenSpaceReflections:
+    Enabled: false
+    HalfResolution: true
+    MaxSteps: 128
+    MaxRoughness: 0.600000024
+    Thickness: 0.150000006
+    Intensity: 1
+  Map: ''
+  Rotation: 181.879074
+  ShowSkybox: false
+  DiffuseIntensity: 0.05
+  SpecularIntensity: 0.1
+  BackgroundColor:
+  - 0.004
+  - 0.006
+  - 0.012
+Entities:
+- Entity: 7882478998410793592
+  TagComponent:
+    Tag: Camera
+  TransformComponent:
+    Position:
+    - 0
+    - 1.05
+    - 5.2
+    Rotation:
+    - 0.03
+    - 0.0
+    - 0.0
+    Scale:
+    - 1
+    - 1
+    - 1
+  CameraComponent:
+    ProjectionType: 0
+    PerspectiveFOV: 34
+    PerspectiveNearClip: 0.100000001
+    PerspectiveFarClip: 1000
+    OrthographicSize: 10
+    OrthographicNearClip: -1
+    OrthographicFarClip: 1
+    AspectRatio: 1
+    AntiAliasing: 5
+    Primary: true
+    FixedAspectRatio: false
+- Entity: 7100
+  TagComponent:
+    Tag: StreamA
+  TransformComponent:
+    Position:
+    - -2.5
+    - 1.5
+    - -0.2
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  ParticleSystemComponent:
+    FieldLayer: 0
+    CollisionMask: 4294967295
+    System: acdc000000000b01:0000000000000001
+    AutoActivate: true
+    PreviewInEditMode: true
+    Loop: false
+    Prewarm: false
+    RandomSeed: false
+    SeedOverride: 17
+    UserParameters: {}
+    TimeScale: 1
+- Entity: 7101
+  TagComponent:
+    Tag: StreamB
+  TransformComponent:
+    Position:
+    - 2.5
+    - 0.9
+    - -0.2
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  ParticleSystemComponent:
+    FieldLayer: 0
+    CollisionMask: 4294967295
+    System: acdc000000000b02:0000000000000001
+    AutoActivate: true
+    PreviewInEditMode: true
+    Loop: false
+    Prewarm: false
+    RandomSeed: false
+    SeedOverride: 17
+    UserParameters: {}
+    TimeScale: 1
+- Entity: 7102
+  TagComponent:
+    Tag: StreamC
+  TransformComponent:
+    Position:
+    - -0.3
+    - -0.75
+    - -0.4
+    Rotation:
+    - 0
+    - 0
+    - 0
+    Scale:
+    - 1
+    - 1
+    - 1
+  ParticleSystemComponent:
+    FieldLayer: 0
+    CollisionMask: 4294967295
+    System: acdc000000000b03:0000000000000001
+    AutoActivate: true
+    PreviewInEditMode: true
+    Loop: false
+    Prewarm: false
+    RandomSeed: false
+    SeedOverride: 17
+    UserParameters: {}
+    TimeScale: 1

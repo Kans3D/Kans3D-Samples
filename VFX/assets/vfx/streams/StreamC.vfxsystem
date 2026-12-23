@@ -1,0 +1,13 @@
+Version: 1
+Stages: {}
+UserParameters: []
+Seed: 13
+WarmupTime: 0
+WarmupTickDelta: 0.0333
+MaxDeltaTime: 0.1
+Emitters:
+- Guid: Main
+  Name: Main
+  Enabled: true
+  Reference: acdc000000000a04:0000000000000001
+  Overrides: []

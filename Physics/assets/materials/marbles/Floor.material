@@ -1,0 +1,10 @@
+magic: KansMaterial
+version: 4
+name: Floor
+shader: ''
+parameters:
+  BaseColor: [0.5789, 0.3017, 0.1899, 1]
+  Roughness: 0.75
+  Metallic: 0
+render:
+  double_sided: true

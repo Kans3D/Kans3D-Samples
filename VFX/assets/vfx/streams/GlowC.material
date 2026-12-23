@@ -1,0 +1,15 @@
+magic: KansMaterial
+version: 4
+name: GlowC
+shader: ''
+parameters:
+  BaseColor: [0, 0, 0, 1]
+  Roughness: 1
+  Metallic: 0
+  EmissiveColor: [1.0, 0.36, 0.04]
+  EmissiveIntensity: 1.0
+  VertexColorStrength: 1
+textures: {BaseColorMap: "acdc000000000801:0000000000000001", EmissiveMap: "acdc000000000801:0000000000000001"}
+render:
+  alpha_mode: additive
+  double_sided: true
