@@ -23,16 +23,19 @@ public sealed class DoorPush : Script
 
 public sealed class Tumble : Script
 {
+    [Range(0, 10), Tooltip("Seconds before the doll goes limp")] public float Delay = .5f;
+    [Range(0, 600), Tooltip("Impulse down the stairs in newton seconds")] public float Push = 260;
     internal bool Released;
     protected override async void Start()
     {
-        await Wait.Seconds(.5);
+        await Wait.Seconds(Delay);
         var body = GetComponent<Ragdoll>()!;
         body.Simulate();
         Released = true;
         await Wait.FixedUpdate();
         await Wait.FixedUpdate();
-        body.AddForce("Pelvis", new Vector3(0,0,90), ForceMode.Impulse);
+        body.AddForce("Pelvis", new Vector3(0, Push * .2f, Push), ForceMode.Impulse);
+        body.AddForce("Chest", new Vector3(0, 0, Push * .5f), ForceMode.Impulse);
     }
 }
 
